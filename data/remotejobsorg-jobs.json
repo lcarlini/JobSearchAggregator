@@ -1,7 +1,393 @@
 {
-  "generatedAt": "2026-12-05T06:16:49.772Z",
+  "generatedAt": "2026-12-05T19:58:45.726Z",
   "count": 150,
   "data": [
+    {
+      "id": "9f71b9da-d8c3-4ff1-be8c-ff7de2e5412d",
+      "title": "Front-End Engineer (Mid Level) – Digital Agency | Bogota, Colombia",
+      "url": "https://remotejobs.org/remote-jobs/front-end-engineer-mid-level-digital-agency-bogota-colombia-truelogic",
+      "apply_url": "https://remotejobs.org/remote-jobs/front-end-engineer-mid-level-digital-agency-bogota-colombia-truelogic",
+      "company": {
+        "name": "Truelogic",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/2bc30cf616bdb3e327981ebbdabc39dda60953ebc503d060766006aaaada3b5d.png",
+        "website": "https://truelogic.io",
+        "url": "https://remotejobs.org/companies/truelogic"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Bogota",
+      "location_normalization": {
+        "raw": "Bogota",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "unknown",
+        "status": "unknown",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [
+          "bogota"
+        ],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "CO"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": "mid",
+        "role_family": "software-engineering",
+        "required_skills": [],
+        "mentioned_skills": [
+          "javascript",
+          "react"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "13a4ab1d-c3d1-4585-b3d0-4dd40823e5b7",
+      "direct_apply": null,
+      "description": "<h2><strong>About Truelogic</strong></h2><p>At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.</p><p>Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.</p><p>By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.</p><h2><strong>Our Client</strong></h2><p>A premier independent digital creative agency headquartered in New York, operating at the intersection of design, technology and strategy. They build world-class digital experiences for top global brands, and this role supports <strong>one of the most recognized Fortune 500 brands in the world</strong>. They are known for meticulous attention to design detail, high standards for code quality and a very collaborative work environment.</p><h2><br><strong>Job Summary</strong></h2><p>As a Creative Front-End Engineer, you will build premium, highly animated, design-driven web experiences where craft matters as much as code. You’ll turn high-end designs into pixel-perfect interfaces with smooth, performant animations and rich interactions. The ideal candidate is an autonomous, detail-oriented engineer with a strong eye for design and motion who stays on top of emerging UI trends. This is a long-term, 100% remote role from Bogota, Colombia until May-June 2027, afterwards it will be a hybrid model (2-3 days at the office per week)</p><h3><strong>Responsibilities</strong></h3><ul><li><p>Build visually stunning, highly interactive web experiences for a world-class consumer brand.</p></li><li><p>Craft smooth, high-performance animations and scroll-driven interactions.</p></li><li><p>Turn high-end Figma designs into pixel-perfect, responsive interfaces.</p></li><li><p>Build scalable, cross-browser UI components with advanced Tailwind CSS and modern CSS.</p></li><li><p>Lead front-end work independently and write clean, maintainable, well-tested code.</p></li><li><p>Optimize animation-heavy pages for performance (60fps, rendering and paint, asset loading).</p></li><li><p>Implement accessible experiences, including ARIA, keyboard navigation and reduced-motion support.</p></li><li><p>Take part in code reviews and use AI tools such as Claude Code, GitHub Copilot or Cursor in your daily workflow.</p></li></ul><h3><strong>Qualifications and Job Requirements</strong></h3><ul><li><p><strong>3+ years of front-end web development</strong>, with expert-level HTML, CSS and JavaScript.</p></li><li><p><strong>Advanced web animation experience</strong> with GSAP (including ScrollTrigger), Framer Motion, SVG animation, Canvas or WebGL/Three.js.</p></li><li><p><strong>Advanced Tailwind CSS</strong> (custom design systems, theming, complex responsive layouts) and strong modern CSS.</p></li><li><p>Proven ability to deliver <strong>pixel-perfect work from high-end designs</strong> with a strong eye for detail and motion.</p></li><li><p>Ability to work on front-end projects independently with minimal oversight.</p></li><li><p>Hands-on experience with <strong>React or Next.js</strong>.</p></li><li><p>Strong debugging and cross-browser/device testing skills.</p></li><li><p>Daily, practical use of AI development tools like Claude Code, GitHub Copilot or Cursor.</p></li><li><p><strong>Professional English</strong>, written and spoken.</p></li></ul><h3><strong>What We Offer</strong></h3><ul><li><p>The job will be based in Bogota, Colombia. 100% Remote Work until May-June 2027, afterwards it will be a hybrid model (2-3 days at the office per week)</p></li><li><p>Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings.</p></li><li><p>Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed.</p></li><li><p>Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock.</p></li><li><p>Work with Top American Companies: Grow your expertise working on innovative, high-impact projects with Industry-Leading U.S. Companies.</p></li></ul><h3><strong>Why You’ll Like Working Here</strong></h3><ul><li><p>A Culture That Values You: We prioritize well-being and work-life balance, offering engagement activities and fostering dynamic teams to ensure you thrive both personally and professionally.</p></li><li><p>Diverse, Global Network: Connect with over 600 professionals in 25+ countries, expand your network, and collaborate with a multicultural team from Latin America.</p></li><li><p>Team Up with Skilled Professionals: Join forces with senior talent. All of our team members are seasoned experts, ensuring you're working with the best in your field.</p></li></ul><p>Apply now!</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/front-end-engineer-mid-level-digital-agency-bogota-colombia-truelogic</p>",
+      "posted_at": "2026-12-04T21:01:34.555+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "75a6be49-ede2-4dd3-ba46-5a867d651ee9",
+      "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
+      "url": "https://remotejobs.org/remote-jobs/software-engineer-observability-logging-japan-singapore-supabase",
+      "apply_url": "https://remotejobs.org/remote-jobs/software-engineer-observability-logging-japan-singapore-supabase",
+      "company": {
+        "name": "Supabase",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/26ad11491325f739f8ad99a4b2e5e5d487396bdfa7952ac1401f24a222477c8e.png",
+        "website": "https://supabase.com",
+        "url": "https://remotejobs.org/companies/supabase"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Remote, APAC",
+      "location_normalization": {
+        "raw": "Remote, APAC",
+        "input": {
+          "workArrangement": "remote"
+        },
+        "scope": "restricted",
+        "status": "partial",
+        "regions": [
+          "apac"
+        ],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": "software-engineering",
+        "required_skills": [],
+        "mentioned_skills": [
+          "aws",
+          "kubernetes",
+          "sql"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "58bdebab-b544-41df-8c25-de6c7ba60723",
+      "direct_apply": null,
+      "description": "<h2><strong>About Supabase</strong></h2><p>Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.<br></p><h2><strong>About the role</strong></h2><p>Supabase needs a software engineer to help build and run our logging platform.</p><p>Observability is a platform team. We build the shared systems that let customers and engineers see what's happening across Supabase. Logging covers high-volume ingestion, processing, storage, query, APIs, and the infrastructure under them.</p><p>We're looking for someone who understands observability, cares how engineers and customers use it, and wants to solve hard problems at scale. You're comfortable in unfamiliar territory. You ask questions, make decisions, and ship. You'll learn the whole logging platform and share responsibility for how it runs and where it goes, rather than owning a single component.</p><p>Our stack includes ClickHouse, Kubernetes, AWS, and telemetry and data-processing tools. Experience with these helps, and Elixir is a nice to have. Engineering ability and willingness to learn matter most.</p><p><strong>You will</strong></p><ul><li><p>Build and run the logging platform end to end, from ingestion and processing through storage, queries, and APIs.</p></li><li><p>Improve reliability, performance, scalability, and cost.</p></li><li><p>Track down production problems across application code, infrastructure, and data systems.</p></li><li><p>Build shared capabilities so other teams can send and use telemetry on their own.</p></li><li><p>Make sure customer-facing usage numbers are accurate, and explain them when someone asks.</p></li><li><p>Improve the tools engineers use to understand and run production services.</p></li><li><p>Work with engineering teams across Supabase on shared problems.</p></li><li><p>Carry the Logs pager as part of the on-call rotation, including some holiday coverage, and make the platform easier to operate over time.</p></li><li><p>Say what you'll deliver and by when, and tell people early when that changes.</p></li></ul><p><strong>You have</strong></p><ul><li><p>Experience building and running production backend or distributed systems.</p></li><li><p>Experience with data-heavy systems, ingestion pipelines, databases, or related infrastructure.</p></li><li><p>Strong coding and debugging skills.</p></li><li><p>A solid grasp of SQL, database performance, reliability, and architectural tradeoffs.</p></li><li><p>A record of delivering real engineering work on your own.</p></li><li><p>A working understanding of observability and care about how engineers and customers use it.</p></li><li><p>Curiosity about how systems behave and how to improve them.</p></li><li><p>Clear communication and the ability to work well on a distributed team.</p></li><li><p>Willingness to learn new technologies, work across technical boundaries, and share operational ownership.</p></li></ul><p><strong>Bonus points</strong></p><ul><li><p>Elixir, Erlang, or OTP.</p></li><li><p>ClickHouse or other analytical databases.</p></li><li><p>Kubernetes, AWS, or infrastructure as code.</p></li><li><p>Direct experience building observability, telemetry, or multi-tenant data platforms.</p></li><li><p>Lowering infrastructure costs and improving performance at scale.</p></li><li><p>Making complex production systems easier for other engineers to use and run.</p></li></ul><p>The work is high-volume and multi-tenant. Your design choices show up in customer query latency, usage numbers, and on-call pages. We want engineers who find that interesting.</p><h3><strong>What We Offer</strong></h3><ul><li><p><strong>Fully Remote</strong></p><p>We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.</p></li><li><p><strong>ESOP</strong></p><p>Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.</p></li><li><p><strong>Tech Allowance</strong></p><p>Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.</p></li><li><p><strong>Health Benefits</strong></p><p>Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.</p></li><li><p><strong>Annual Off-Sites</strong></p><p>Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.</p></li><li><p><strong>Flexible Work</strong></p><p>We operate asynchronously and trust you to manage your own time. You know what needs to be done and when.</p></li><li><p><strong>Professional Development</strong></p><p>Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.</p></li></ul><h3><strong>About the Team</strong></h3><p>Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.</p><ul><li><p>~400 team members</p></li><li><p>60+ countries</p></li><li><p>20+ languages spoken</p></li><li><p>Over $1B raised (including our $500M Series F)</p></li><li><p>540,000+ community members</p></li></ul><p>We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/software-engineer-observability-logging-japan-singapore-supabase</p>",
+      "posted_at": "2026-12-04T14:52:04.353+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "e90a7fc0-b631-4ec7-8da2-03de9006be80",
+      "title": "Strategic Client Architect",
+      "url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-c86563ff8a5748c0a0971f24a0f20e6f",
+      "apply_url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-c86563ff8a5748c0a0971f24a0f20e6f",
+      "company": {
+        "name": "Wrike",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/ad2ddb7d312c103a38fa1ad876d97851ebb6bfc28db3fb15eaf1b4babcf26171.webp",
+        "website": "https://wrike.com",
+        "url": "https://remotejobs.org/companies/wrike"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Estonia - Remote",
+      "location_normalization": {
+        "raw": "Estonia - Remote",
+        "input": {},
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [
+          "EE"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "unknown",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "4760799005",
+      "direct_apply": null,
+      "description": "<p>Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.</p>\n<p>Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.</p>\n<p><strong>Our vision:  </strong>A world where everyone is free to focus on their most purposeful work, together. </p>\n<h2>About the Role:</h2>\n<p>You'll own your outcomes, from the strategies you run to the conversations that shape what we build next. A principal-level, senior overlay role operating next to the account executive, customer success manager, solutions consultant and forward deployed engineer on a named set of enterprise accounts. The role carries no sales quota and no direct reports on those accounts. The mandate is to move each account toward a deeper, platform-level partnership by running executive strategy sessions, designing and leading workshops,<br>\nbuilding the business case, and showing customers what the platform (including its AI capabilities) can do inside their own workflows.</p>\n<p>Influence is earned rather than assigned — through the quality of judgment, the artifacts left behind, and the trust of customer and partner leaders. First conversations with a customer are not where pipeline is measured; trust comes first.</p>\n<h2><strong>Your Scope:</strong></h2>\n<p>A portfolio of roughly 10-16 named enterprise accounts, with senior attention concentrated where value and momentum are greatest:</p>\n<ul>\n<li>Core overlay accounts (a smaller subset, typically 3-7) get deep, sustained engagement — standing cadences, multi-stage engagement plans, architecture sessions, renewal and expansion planning run as the senior architect.</li>\n<li>The remaining book is engaged opportunistically and escalated as signal appears — a trigger event, a competitive threat, an expansion window. </li>\n</ul>\n<p>Beyond the account book, every person in this role also owns one strategic area that extends beyond their own accounts — for example: ownership of a specific product capability or offering across the whole team, ownership of an industry vertical's narrative and positioning, or ownership of a shared internal tool or enablement motion used by peers. This second layer is treated as core to the role, not a side project — it is explicitly scored and expected to produce outcomes other teams adopt.</p>\n<h2>Your Impact:</h2>\n<ul>\n<li>Executive engagement and account strategy</li>\n<li>Own the strategic relationship with senior stakeholders across the named accounts— map organization, workflow fragmentation, competing tools and next-year priorities.</li>\n<li>Run one-to-one executive strategy sessions and onsites; turn each into a written summary, a clear next step, and a workshop scope handed to delivery teams.</li>\n<li>Shape multi-stage engagement plans and align the account team behind them; take part in renewal, expansion and competitive-evaluation planning as the senior architect.</li>\n</ul>\n<p><strong>Workshops and business case</strong></p>\n<ul>\n<li>Design and lead workshops on AI readiness, process design, tool consolidation and ways of working.</li>\n<li>Build the expansion case: map the buying committee, model ROI with conservative assumptions, size opportunity by use case.</li>\n<li>Build and pilot service offerings alongside the core product where relevant —method, packaging, scope and pricing agreed with delivery teams.</li>\n</ul>\n<p><strong>Solution design, demos and architecture</strong></p>\n<ul>\n<li>Design solutions for complex enterprise requirements and advise account teams on positioning and architecting the platform for them.</li>\n<li>Shape and maintain demo storylines and environments; join customer architecture sessions as the senior technical voice.</li>\n</ul>\n<p><strong>Executive and champion development</strong></p>\n<ul>\n<li>Develop champions into advocates; prepare them for customer panels and broker introductions to company executives.</li>\n</ul>\n<p><strong>Strategic ownership beyond the book</strong></p>\n<ul>\n<li>Lead a vertical's thought-leadership motion and convert it into qualified pipeline — or </li>\n<li>Own a named capability or offering end to end: qualification criteria, partner<br>\nrelationships, field enablement — or</li>\n<li>Build and lead adoption of a shared tool, narrative, or enablement motion used by the wider team.</li>\n</ul>\n<p><strong>Enablement and AI-driven ways of working</strong></p>\n<ul>\n<li>Train account teams on strategy-led selling; build and use AI tooling to speed up research, demos, account documentation and customer deliverables. Building a personal or team-level AI tool is a normal, expected part of this job, not a side project.</li>\n</ul>\n<p><strong>Voice of the customer</strong></p>\n<ul>\n<li>Bring structured customer feedback back to product and strategy teams; join customer research and quarterly planning.</li>\n</ul>\n<h2>Your Qualifications:</h2>\n<ul>\n<li>Experience advising senior customer leaders on technology, process and operating- model decisions, ideally across several industries.</li>\n<li>Strong facilitation — able to run a room of mixed executives and practitioners without a fixed script.</li>\n<li>Working knowledge of work management, project portfolio management and strategic portfolio management, and how AI changes planning and execution.</li>\n<li>Hands-on technical depth — able to build a demo, prototype an integration, or read an architecture diagram without an engineer in the room.</li>\n<li>Clear writing — able to turn raw transcripts, whiteboards and customer notes into summaries an executive will read and act on.</li>\n<li>Comfort operating across sales, customer success, product and marketing without formal authority. </li>\n<li>Practical, hands-on use of AI tools and agents in real sales and delivery workflows —not theoretical familiarity.</li>\n</ul>\n<p>Deepens by what the role's second layer is — one of: deep vertical domain fluency and buyer credibility; judgment about scope and when to say no on a named offering, plus partner-relationship management; or a builder's mindset applied to shared tooling for the<br>\nwider team.</p>\n<h2>Standout Qualities:</h2>\n<ul>\n<li>Experience leading an enterprise-wide platform rollout from the customer side.</li>\n<li>Experience designing and pricing workshop- or advisory-based service offerings.</li>\n<li>Experience in competitive evaluations against adjacent enterprise tools.</li>\n<li>Comfort covering multiple time zones in a single day.</li>\n</ul>\n<h2>Team Dynamics:</h2>\n<p>Regular travel to customer sites and industry events. The role works inside a small team of peers in equivalent roles, with shared frameworks, templates and lessons rather than solo ownership of method. Calls frequently cross multiple time zones depending on account geography . Prior experience with enterprise software, customer-f acing architecture, or consulting is expected as a baseline.</p>\n<h2>Benefits &#x26; Perks:</h2>\n<ul>\n<li>28 calendar days of paid vacation</li>\n<li>Sick Leave Compensation (5 Paid Uncertified Sick Days)</li>\n<li>Parental Leave: 18 Weeks Maternity / 4 Week Paternity </li>\n<li>2 Volunteer Days</li>\n<li>Health Insurance (Employees + Dependents)</li>\n<li>Life Insurance Plan</li>\n<li>Utility Allowance (30 EUR/month, subject to taxation)</li>\n<li>Fitness Plan (800 EUR/year)</li>\n<li>Full-remote &#x26; On-demand access to Co-working space</li>\n</ul>\n<p>Your recruitment buddy will be <a href=\"https://www.linkedin.com/in/lindsey-storey-3ab310163/\">Lindsey Storey</a>, Senior Recruiter.</p>\n<p>#LI-LS1</p>\n<h2><strong>Who Is Wrike and Our Culture</strong></h2>\n<p>We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.</p>\n<p><strong>Hybrid work mode</strong></p>\n<p>Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.</p>\n<p>While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.</p>\n<h3><strong>Our persona </strong></h3>\n<p><strong>💡  Smart:</strong> We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.</p>\n<p><strong>💚  Dedicated: </strong>We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!</p>\n<p><strong>🤗  Approachable:</strong> We're friendly, easy to get along with, considerate, and helpful. </p>\n<h3><strong>Our culture and Values </strong></h3>\n<p><strong>🤩 Customer-Focused</strong></p>\n<p><strong>We care about our customers. </strong>We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.</p>\n<p><strong>🤝 Collaborative</strong></p>\n<p><strong>We work as one and win together, </strong>each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.</p>\n<p><strong>🎨 Creative</strong></p>\n<p><strong>We strive to succeed through continuous innovation. </strong>It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions. </p>\n<p><strong>💪 Committed</strong></p>\n<p><strong>We believe in ownership at all levels of the organization, </strong>by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.</p>\n<p>Check out our <a href=\"https://www.linkedin.com/company/wrike/life/3fd588bf-73e8-47be-9b0a-1933d404ea88/\">LinkedIn Life Page</a>, <a href=\"https://www.wrike.com/wrike-company-culture/\">Company culture page</a>, <a href=\"https://www.instagram.com/wriketeam\">Instagram</a>, <a href=\"https://www.wrike.com/wrike-engineering/\">Wrike Engineering Team</a>, <a href=\"https://medium.com/wriketechclub\">Medium</a>, <a href=\"https://www.meetup.com/WrikeTechClub/?_cookie-check=wtgfN9ARYGPSGd3e\">Meetup.com</a>, <a href=\"https://www.youtube.com/c/wriketechclub\">Youtube</a> for a feel for what life is like at Wrike. </p>\n<p><a href=\"https://www.glassdoor.com/Overview/Working-at-Wrike-EI_IE420969.11,16.htm\">Check us out on Glassdoor.</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-c86563ff8a5748c0a0971f24a0f20e6f</p>",
+      "posted_at": "2026-12-04T13:33:37+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "d04b3ba2-38f3-4fc3-b79c-2c980b6e4014",
+      "title": "Strategic Client Architect",
+      "url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-0558d5ef211d429c967f6a4b0fb372ba",
+      "apply_url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-0558d5ef211d429c967f6a4b0fb372ba",
+      "company": {
+        "name": "Wrike",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/ad2ddb7d312c103a38fa1ad876d97851ebb6bfc28db3fb15eaf1b4babcf26171.webp",
+        "website": "https://wrike.com",
+        "url": "https://remotejobs.org/companies/wrike"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Ireland - Remote",
+      "location_normalization": {
+        "raw": "Ireland - Remote",
+        "input": {},
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [
+          "IE"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "unknown",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "4760798005",
+      "direct_apply": null,
+      "description": "<p>Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.</p>\n<p>Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.</p>\n<p><strong>Our vision:  </strong>A world where everyone is free to focus on their most purposeful work, together. </p>\n<h2>About the Role:</h2>\n<p>You'll own your outcomes, from the strategies you run to the conversations that shape what we build next. A principal-level, senior overlay role operating next to the account executive, customer success manager, solutions consultant and forward deployed engineer on a named set of enterprise accounts. The role carries no sales quota and no direct reports on those accounts. The mandate is to move each account toward a deeper, platform-level partnership by running executive strategy sessions, designing and leading workshops,<br>\nbuilding the business case, and showing customers what the platform (including its AI capabilities) can do inside their own workflows.</p>\n<p>Influence is earned rather than assigned — through the quality of judgment, the artifacts left behind, and the trust of customer and partner leaders. First conversations with a customer are not where pipeline is measured; trust comes first.</p>\n<h2><strong>Your Scope:</strong></h2>\n<p>A portfolio of roughly 10-16 named enterprise accounts, with senior attention concentrated where value and momentum are greatest:</p>\n<ul>\n<li>Core overlay accounts (a smaller subset, typically 3-7) get deep, sustained engagement — standing cadences, multi-stage engagement plans, architecture sessions, renewal and expansion planning run as the senior architect.</li>\n<li>The remaining book is engaged opportunistically and escalated as signal appears — a trigger event, a competitive threat, an expansion window. </li>\n</ul>\n<p>Beyond the account book, every person in this role also owns one strategic area that extends beyond their own accounts — for example: ownership of a specific product capability or offering across the whole team, ownership of an industry vertical's narrative and positioning, or ownership of a shared internal tool or enablement motion used by peers. This second layer is treated as core to the role, not a side project — it is explicitly scored and expected to produce outcomes other teams adopt.</p>\n<h2>Your Impact:</h2>\n<ul>\n<li>Executive engagement and account strategy</li>\n<li>Own the strategic relationship with senior stakeholders across the named accounts— map organization, workflow fragmentation, competing tools and next-year priorities.</li>\n<li>Run one-to-one executive strategy sessions and onsites; turn each into a written summary, a clear next step, and a workshop scope handed to delivery teams.</li>\n<li>Shape multi-stage engagement plans and align the account team behind them; take part in renewal, expansion and competitive-evaluation planning as the senior architect.</li>\n</ul>\n<p><strong>Workshops and business case</strong></p>\n<ul>\n<li>Design and lead workshops on AI readiness, process design, tool consolidation and ways of working.</li>\n<li>Build the expansion case: map the buying committee, model ROI with conservative assumptions, size opportunity by use case.</li>\n<li>Build and pilot service offerings alongside the core product where relevant —method, packaging, scope and pricing agreed with delivery teams.</li>\n</ul>\n<p><strong>Solution design, demos and architecture</strong></p>\n<ul>\n<li>Design solutions for complex enterprise requirements and advise account teams on positioning and architecting the platform for them.</li>\n<li>Shape and maintain demo storylines and environments; join customer architecture sessions as the senior technical voice.</li>\n</ul>\n<p><strong>Executive and champion development</strong></p>\n<ul>\n<li>Develop champions into advocates; prepare them for customer panels and broker introductions to company executives.</li>\n</ul>\n<p><strong>Strategic ownership beyond the book</strong></p>\n<ul>\n<li>Lead a vertical's thought-leadership motion and convert it into qualified pipeline — or </li>\n<li>Own a named capability or offering end to end: qualification criteria, partner<br>\nrelationships, field enablement — or</li>\n<li>Build and lead adoption of a shared tool, narrative, or enablement motion used by the wider team.</li>\n</ul>\n<p><strong>Enablement and AI-driven ways of working</strong></p>\n<ul>\n<li>Train account teams on strategy-led selling; build and use AI tooling to speed up research, demos, account documentation and customer deliverables. Building a personal or team-level AI tool is a normal, expected part of this job, not a side project.</li>\n</ul>\n<p><strong>Voice of the customer</strong></p>\n<ul>\n<li>Bring structured customer feedback back to product and strategy teams; join customer research and quarterly planning.</li>\n</ul>\n<h2>Your Qualifications:</h2>\n<ul>\n<li>Experience advising senior customer leaders on technology, process and operating- model decisions, ideally across several industries.</li>\n<li>Strong facilitation — able to run a room of mixed executives and practitioners without a fixed script.</li>\n<li>Working knowledge of work management, project portfolio management and strategic portfolio management, and how AI changes planning and execution.</li>\n<li>Hands-on technical depth — able to build a demo, prototype an integration, or read an architecture diagram without an engineer in the room.</li>\n<li>Clear writing — able to turn raw transcripts, whiteboards and customer notes into summaries an executive will read and act on.</li>\n<li>Comfort operating across sales, customer success, product and marketing without formal authority. </li>\n<li>Practical, hands-on use of AI tools and agents in real sales and delivery workflows —not theoretical familiarity.</li>\n</ul>\n<p>Deepens by what the role's second layer is — one of: deep vertical domain fluency and buyer credibility; judgment about scope and when to say no on a named offering, plus partner-relationship management; or a builder's mindset applied to shared tooling for the<br>\nwider team.</p>\n<h2>Standout Qualities:</h2>\n<ul>\n<li>Experience leading an enterprise-wide platform rollout from the customer side.</li>\n<li>Experience designing and pricing workshop- or advisory-based service offerings.</li>\n<li>Experience in competitive evaluations against adjacent enterprise tools.</li>\n<li>Comfort covering multiple time zones in a single day.</li>\n</ul>\n<h2>Team Dynamics:</h2>\n<p>Regular travel to customer sites and industry events. The role works inside a small team of peers in equivalent roles, with shared frameworks, templates and lessons rather than solo ownership of method. Calls frequently cross multiple time zones depending on account geography . Prior experience with enterprise software, customer-f acing architecture, or consulting is expected as a baseline.</p>\n<h2>Benefits &#x26; Perks:</h2>\n<ul>\n<li>25 calendar days of paid vacation</li>\n<li>Parental Leave: 26 Weeks Maternity / 4 Week Paternity </li>\n<li>2 Volunteer Days</li>\n<li>Bike-to-Work Scheme</li>\n<li>Health Insurance (Employees + Dependents)</li>\n<li>Life Insurance</li>\n<li>Income Protection</li>\n<li>Pension Scheme</li>\n</ul>\n<p>Your recruitment buddy will be <a href=\"https://www.linkedin.com/in/lindsey-storey-3ab310163/\">Lindsey Storey</a>, Senior Recruiter.</p>\n<p>#LI-LS1</p>\n<h2><strong>Who Is Wrike and Our Culture</strong></h2>\n<p>We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.</p>\n<p><strong>Hybrid work mode</strong></p>\n<p>Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.</p>\n<p>While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.</p>\n<h3><strong>Our persona </strong></h3>\n<p><strong>💡  Smart:</strong> We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.</p>\n<p><strong>💚  Dedicated: </strong>We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!</p>\n<p><strong>🤗  Approachable:</strong> We're friendly, easy to get along with, considerate, and helpful. </p>\n<h3><strong>Our culture and Values </strong></h3>\n<p><strong>🤩 Customer-Focused</strong></p>\n<p><strong>We care about our customers. </strong>We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.</p>\n<p><strong>🤝 Collaborative</strong></p>\n<p><strong>We work as one and win together, </strong>each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.</p>\n<p><strong>🎨 Creative</strong></p>\n<p><strong>We strive to succeed through continuous innovation. </strong>It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions. </p>\n<p><strong>💪 Committed</strong></p>\n<p><strong>We believe in ownership at all levels of the organization, </strong>by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.</p>\n<p>Check out our <a href=\"https://www.linkedin.com/company/wrike/life/3fd588bf-73e8-47be-9b0a-1933d404ea88/\">LinkedIn Life Page</a>, <a href=\"https://www.wrike.com/wrike-company-culture/\">Company culture page</a>, <a href=\"https://www.instagram.com/wriketeam\">Instagram</a>, <a href=\"https://www.wrike.com/wrike-engineering/\">Wrike Engineering Team</a>, <a href=\"https://medium.com/wriketechclub\">Medium</a>, <a href=\"https://www.meetup.com/WrikeTechClub/?_cookie-check=wtgfN9ARYGPSGd3e\">Meetup.com</a>, <a href=\"https://www.youtube.com/c/wriketechclub\">Youtube</a> for a feel for what life is like at Wrike. </p>\n<p><a href=\"https://www.glassdoor.com/Overview/Working-at-Wrike-EI_IE420969.11,16.htm\">Check us out on Glassdoor.</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-0558d5ef211d429c967f6a4b0fb372ba</p>",
+      "posted_at": "2026-12-04T13:33:34+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "579bb250-14a9-410f-a496-23199013eca2",
+      "title": "Strategic Client Architect",
+      "url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-17f115b1b2c4467b861677c24750d49b",
+      "apply_url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-17f115b1b2c4467b861677c24750d49b",
+      "company": {
+        "name": "Wrike",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/ad2ddb7d312c103a38fa1ad876d97851ebb6bfc28db3fb15eaf1b4babcf26171.webp",
+        "website": "https://wrike.com",
+        "url": "https://remotejobs.org/companies/wrike"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Cyprus - Remote",
+      "location_normalization": {
+        "raw": "Cyprus - Remote",
+        "input": {},
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [
+          "CY"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "unknown",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "4760795005",
+      "direct_apply": null,
+      "description": "<p>Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.</p>\n<p>Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.</p>\n<p><strong>Our vision:  </strong>A world where everyone is free to focus on their most purposeful work, together. </p>\n<h2>About the Role:</h2>\n<p>You'll own your outcomes, from the strategies you run to the conversations that shape what we build next. A principal-level, senior overlay role operating next to the account executive, customer success manager, solutions consultant and forward deployed engineer on a named set of enterprise accounts. The role carries no sales quota and no direct reports on those accounts. The mandate is to move each account toward a deeper, platform-level partnership by running executive strategy sessions, designing and leading workshops,<br>\nbuilding the business case, and showing customers what the platform (including its AI capabilities) can do inside their own workflows.</p>\n<p>Influence is earned rather than assigned — through the quality of judgment, the artifacts left behind, and the trust of customer and partner leaders. First conversations with a customer are not where pipeline is measured; trust comes first.</p>\n<h2><strong>Your Scope:</strong></h2>\n<p>A portfolio of roughly 10-16 named enterprise accounts, with senior attention concentrated where value and momentum are greatest:</p>\n<ul>\n<li>Core overlay accounts (a smaller subset, typically 3-7) get deep, sustained engagement — standing cadences, multi-stage engagement plans, architecture sessions, renewal and expansion planning run as the senior architect.</li>\n<li>The remaining book is engaged opportunistically and escalated as signal appears — a trigger event, a competitive threat, an expansion window. </li>\n</ul>\n<p>Beyond the account book, every person in this role also owns one strategic area that extends beyond their own accounts — for example: ownership of a specific product capability or offering across the whole team, ownership of an industry vertical's narrative and positioning, or ownership of a shared internal tool or enablement motion used by peers. This second layer is treated as core to the role, not a side project — it is explicitly scored and expected to produce outcomes other teams adopt.</p>\n<h2>Your Impact:</h2>\n<ul>\n<li>Executive engagement and account strategy</li>\n<li>Own the strategic relationship with senior stakeholders across the named accounts— map organization, workflow fragmentation, competing tools and next-year priorities.</li>\n<li>Run one-to-one executive strategy sessions and onsites; turn each into a written summary, a clear next step, and a workshop scope handed to delivery teams.</li>\n<li>Shape multi-stage engagement plans and align the account team behind them; take part in renewal, expansion and competitive-evaluation planning as the senior architect.</li>\n</ul>\n<p><strong>Workshops and business case</strong></p>\n<ul>\n<li>Design and lead workshops on AI readiness, process design, tool consolidation and ways of working.</li>\n<li>Build the expansion case: map the buying committee, model ROI with conservative assumptions, size opportunity by use case.</li>\n<li>Build and pilot service offerings alongside the core product where relevant —method, packaging, scope and pricing agreed with delivery teams.</li>\n</ul>\n<p><strong>Solution design, demos and architecture</strong></p>\n<ul>\n<li>Design solutions for complex enterprise requirements and advise account teams on positioning and architecting the platform for them.</li>\n<li>Shape and maintain demo storylines and environments; join customer architecture sessions as the senior technical voice.</li>\n</ul>\n<p><strong>Executive and champion development</strong></p>\n<ul>\n<li>Develop champions into advocates; prepare them for customer panels and broker introductions to company executives.</li>\n</ul>\n<p><strong>Strategic ownership beyond the book</strong></p>\n<ul>\n<li>Lead a vertical's thought-leadership motion and convert it into qualified pipeline — or </li>\n<li>Own a named capability or offering end to end: qualification criteria, partner<br>\nrelationships, field enablement — or</li>\n<li>Build and lead adoption of a shared tool, narrative, or enablement motion used by the wider team.</li>\n</ul>\n<p><strong>Enablement and AI-driven ways of working</strong></p>\n<ul>\n<li>Train account teams on strategy-led selling; build and use AI tooling to speed up research, demos, account documentation and customer deliverables. Building a personal or team-level AI tool is a normal, expected part of this job, not a side project.</li>\n</ul>\n<p><strong>Voice of the customer</strong></p>\n<ul>\n<li>Bring structured customer feedback back to product and strategy teams; join customer research and quarterly planning.</li>\n</ul>\n<h2>Your Qualifications:</h2>\n<ul>\n<li>Experience advising senior customer leaders on technology, process and operating- model decisions, ideally across several industries.</li>\n<li>Strong facilitation — able to run a room of mixed executives and practitioners without a fixed script.</li>\n<li>Working knowledge of work management, project portfolio management and strategic portfolio management, and how AI changes planning and execution.</li>\n<li>Hands-on technical depth — able to build a demo, prototype an integration, or read an architecture diagram without an engineer in the room.</li>\n<li>Clear writing — able to turn raw transcripts, whiteboards and customer notes into summaries an executive will read and act on.</li>\n<li>Comfort operating across sales, customer success, product and marketing without formal authority. </li>\n<li>Practical, hands-on use of AI tools and agents in real sales and delivery workflows —not theoretical familiarity.</li>\n</ul>\n<p>Deepens by what the role's second layer is — one of: deep vertical domain fluency and buyer credibility; judgment about scope and when to say no on a named offering, plus partner-relationship management; or a builder's mindset applied to shared tooling for the<br>\nwider team.</p>\n<h2>Standout Qualities:</h2>\n<ul>\n<li>Experience leading an enterprise-wide platform rollout from the customer side.</li>\n<li>Experience designing and pricing workshop- or advisory-based service offerings.</li>\n<li>Experience in competitive evaluations against adjacent enterprise tools.</li>\n<li>Comfort covering multiple time zones in a single day.</li>\n</ul>\n<h2>Team Dynamics:</h2>\n<p>Regular travel to customer sites and industry events. The role works inside a small team of peers in equivalent roles, with shared frameworks, templates and lessons rather than solo ownership of method. Calls frequently cross multiple time zones depending on account geography . Prior experience with enterprise software, customer-f acing architecture, or consulting is expected as a baseline.</p>\n<h2>Benefits &#x26; Perks:</h2>\n<ul>\n<li>25 working days of paid vacation</li>\n<li>Sick Leave Compensation (5 Uncertified + 10 Certified Days)</li>\n<li>Parental Leave: Fully Paid Maternity / 4 Weeks Paid Paternity</li>\n<li>2 Volunteer Days</li>\n<li>Medical Insurance (Employees + Dependents)</li>\n<li>Life Insurance (Employees)</li>\n<li>Provident Fund</li>\n<li>Hybrid Working Model</li>\n<li>School Allowance (Up to €600/month for school aged kids)</li>\n<li>Simcard w/ Unlimited Internet Access for active employees</li>\n<li>Office Lunch Allowance (via Wolt) on Wednesdays / Thursdays</li>\n<li>Work Permit, Blue Card &#x26; Naturalization Support</li>\n</ul>\n<p>Your recruitment buddy will be <a href=\"https://www.linkedin.com/in/lindsey-storey-3ab310163/\">Lindsey Storey</a>, Senior Recruiter.</p>\n<p>#LI-LS1</p>\n<h2><strong>Who Is Wrike and Our Culture</strong></h2>\n<p>We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.</p>\n<p><strong>Hybrid work mode</strong></p>\n<p>Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.</p>\n<p>While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.</p>\n<h3><strong>Our persona </strong></h3>\n<p><strong>💡  Smart:</strong> We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.</p>\n<p><strong>💚  Dedicated: </strong>We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!</p>\n<p><strong>🤗  Approachable:</strong> We're friendly, easy to get along with, considerate, and helpful. </p>\n<h3><strong>Our culture and Values </strong></h3>\n<p><strong>🤩 Customer-Focused</strong></p>\n<p><strong>We care about our customers. </strong>We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.</p>\n<p><strong>🤝 Collaborative</strong></p>\n<p><strong>We work as one and win together, </strong>each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.</p>\n<p><strong>🎨 Creative</strong></p>\n<p><strong>We strive to succeed through continuous innovation. </strong>It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions. </p>\n<p><strong>💪 Committed</strong></p>\n<p><strong>We believe in ownership at all levels of the organization, </strong>by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.</p>\n<p>Check out our <a href=\"https://www.linkedin.com/company/wrike/life/3fd588bf-73e8-47be-9b0a-1933d404ea88/\">LinkedIn Life Page</a>, <a href=\"https://www.wrike.com/wrike-company-culture/\">Company culture page</a>, <a href=\"https://www.instagram.com/wriketeam\">Instagram</a>, <a href=\"https://www.wrike.com/wrike-engineering/\">Wrike Engineering Team</a>, <a href=\"https://medium.com/wriketechclub\">Medium</a>, <a href=\"https://www.meetup.com/WrikeTechClub/?_cookie-check=wtgfN9ARYGPSGd3e\">Meetup.com</a>, <a href=\"https://www.youtube.com/c/wriketechclub\">Youtube</a> for a feel for what life is like at Wrike. </p>\n<p><a href=\"https://www.glassdoor.com/Overview/Working-at-Wrike-EI_IE420969.11,16.htm\">Check us out on Glassdoor.</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-17f115b1b2c4467b861677c24750d49b</p>",
+      "posted_at": "2026-12-04T13:33:32+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "3da58928-a4fb-45f4-8a96-fe6e6b2e1aad",
+      "title": "Strategic Client Architect",
+      "url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike",
+      "apply_url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike",
+      "company": {
+        "name": "Wrike",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/ad2ddb7d312c103a38fa1ad876d97851ebb6bfc28db3fb15eaf1b4babcf26171.webp",
+        "website": "https://wrike.com",
+        "url": "https://remotejobs.org/companies/wrike"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Czech Republic - Remote",
+      "location_normalization": {
+        "raw": "Czech Republic - Remote",
+        "input": {},
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [
+          "CZ"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "unknown",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "4760767005",
+      "direct_apply": null,
+      "description": "<p>Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.</p>\n<p>Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.</p>\n<p><strong>Our vision:  </strong>A world where everyone is free to focus on their most purposeful work, together. </p>\n<h2>About the Role:</h2>\n<p>You'll own your outcomes, from the strategies you run to the conversations that shape what we build next. A principal-level, senior overlay role operating next to the account executive, customer success manager, solutions consultant and forward deployed engineer on a named set of enterprise accounts. The role carries no sales quota and no direct reports on those accounts. The mandate is to move each account toward a deeper, platform-level partnership by running executive strategy sessions, designing and leading workshops,<br>\nbuilding the business case, and showing customers what the platform (including its AI capabilities) can do inside their own workflows.</p>\n<p>Influence is earned rather than assigned — through the quality of judgment, the artifacts left behind, and the trust of customer and partner leaders. First conversations with a customer are not where pipeline is measured; trust comes first.</p>\n<h2><strong>Your Scope:</strong></h2>\n<p>A portfolio of roughly 10-16 named enterprise accounts, with senior attention concentrated where value and momentum are greatest:</p>\n<ul>\n<li>Core overlay accounts (a smaller subset, typically 3-7) get deep, sustained engagement — standing cadences, multi-stage engagement plans, architecture sessions, renewal and expansion planning run as the senior architect.</li>\n<li>The remaining book is engaged opportunistically and escalated as signal appears — a trigger event, a competitive threat, an expansion window. </li>\n</ul>\n<p>Beyond the account book, every person in this role also owns one strategic area that extends beyond their own accounts — for example: ownership of a specific product capability or offering across the whole team, ownership of an industry vertical's narrative and positioning, or ownership of a shared internal tool or enablement motion used by peers. This second layer is treated as core to the role, not a side project — it is explicitly scored and expected to produce outcomes other teams adopt.</p>\n<h2>Your Impact:</h2>\n<ul>\n<li>Executive engagement and account strategy</li>\n<li>Own the strategic relationship with senior stakeholders across the named accounts— map organization, workflow fragmentation, competing tools and next-year priorities.</li>\n<li>Run one-to-one executive strategy sessions and onsites; turn each into a written summary, a clear next step, and a workshop scope handed to delivery teams.</li>\n<li>Shape multi-stage engagement plans and align the account team behind them; take part in renewal, expansion and competitive-evaluation planning as the senior architect.</li>\n</ul>\n<p><strong>Workshops and business case</strong></p>\n<ul>\n<li>Design and lead workshops on AI readiness, process design, tool consolidation and ways of working.</li>\n<li>Build the expansion case: map the buying committee, model ROI with conservative assumptions, size opportunity by use case.</li>\n<li>Build and pilot service offerings alongside the core product where relevant —method, packaging, scope and pricing agreed with delivery teams.</li>\n</ul>\n<p><strong>Solution design, demos and architecture</strong></p>\n<ul>\n<li>Design solutions for complex enterprise requirements and advise account teams on positioning and architecting the platform for them.</li>\n<li>Shape and maintain demo storylines and environments; join customer architecture sessions as the senior technical voice.</li>\n</ul>\n<p><strong>Executive and champion development</strong></p>\n<ul>\n<li>Develop champions into advocates; prepare them for customer panels and broker introductions to company executives.</li>\n</ul>\n<p><strong>Strategic ownership beyond the book</strong></p>\n<ul>\n<li>Lead a vertical's thought-leadership motion and convert it into qualified pipeline — or </li>\n<li>Own a named capability or offering end to end: qualification criteria, partner<br>\nrelationships, field enablement — or</li>\n<li>Build and lead adoption of a shared tool, narrative, or enablement motion used by the wider team.</li>\n</ul>\n<p><strong>Enablement and AI-driven ways of working</strong></p>\n<ul>\n<li>Train account teams on strategy-led selling; build and use AI tooling to speed up research, demos, account documentation and customer deliverables. Building a personal or team-level AI tool is a normal, expected part of this job, not a side project.</li>\n</ul>\n<p><strong>Voice of the customer</strong></p>\n<ul>\n<li>Bring structured customer feedback back to product and strategy teams; join customer research and quarterly planning.</li>\n</ul>\n<h2>Your Qualifications:</h2>\n<ul>\n<li>Experience advising senior customer leaders on technology, process and operating- model decisions, ideally across several industries.</li>\n<li>Strong facilitation — able to run a room of mixed executives and practitioners without a fixed script.</li>\n<li>Working knowledge of work management, project portfolio management and strategic portfolio management, and how AI changes planning and execution.</li>\n<li>Hands-on technical depth — able to build a demo, prototype an integration, or read an architecture diagram without an engineer in the room.</li>\n<li>Clear writing — able to turn raw transcripts, whiteboards and customer notes into summaries an executive will read and act on.</li>\n<li>Comfort operating across sales, customer success, product and marketing without formal authority. </li>\n<li>Practical, hands-on use of AI tools and agents in real sales and delivery workflows —not theoretical familiarity.</li>\n</ul>\n<p>Deepens by what the role's second layer is — one of: deep vertical domain fluency and buyer credibility; judgment about scope and when to say no on a named offering, plus partner-relationship management; or a builder's mindset applied to shared tooling for the<br>\nwider team.</p>\n<h2>Standout Qualities:</h2>\n<ul>\n<li>Experience leading an enterprise-wide platform rollout from the customer side.</li>\n<li>Experience designing and pricing workshop- or advisory-based service offerings.</li>\n<li>Experience in competitive evaluations against adjacent enterprise tools.</li>\n<li>Comfort covering multiple time zones in a single day.</li>\n</ul>\n<h2>Team Dynamics:</h2>\n<p>Regular travel to customer sites and industry events. The role works inside a small team of peers in equivalent roles, with shared frameworks, templates and lessons rather than solo ownership of method. Calls frequently cross multiple time zones depending on account geography . Prior experience with enterprise software, customer-f acing architecture, or consulting is expected as a baseline.</p>\n<h2>Benefits &#x26; Perks:</h2>\n<ul>\n<li>\n<p>5 Weeks of paid vacation</p>\n</li>\n<li>\n<p>Sick Leave Compensation</p>\n<ul>\n<li>5 Paid Uncertified Sick Days</li>\n<li>2 weeks fully paid w/ medical certificate, additional </li>\n</ul>\n</li>\n</ul>\n<ul>\n<li>4 weeks paid at 80% salary rate</li>\n<li>Parental Leave (fully paid): 18 Weeks Maternity / 4 Week Paternity</li>\n<li>2 Volunteer Days</li>\n<li>Meal Vouchers (CZK 220 per working day)</li>\n<li>Annual Prague Travel Card (Lítačka)</li>\n<li>Hybrid Working Model</li>\n<li>Benefit budget with flexible options, including a MultiSport card, Canadian Medical membership, contributions to a pension savings plan and additional choices available through Benefit Plus</li>\n</ul>\n<p>Your recruitment buddy will be <a href=\"https://www.linkedin.com/in/lindsey-storey-3ab310163/\">Lindsey Storey</a>, Senior Recruiter.</p>\n<p>#LI-LS1</p>\n<h2><strong>Who Is Wrike and Our Culture</strong></h2>\n<p>We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.</p>\n<p><strong>Hybrid work mode</strong></p>\n<p>Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.</p>\n<p>While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.</p>\n<h3><strong>Our persona </strong></h3>\n<p><strong>💡  Smart:</strong> We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.</p>\n<p><strong>💚  Dedicated: </strong>We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!</p>\n<p><strong>🤗  Approachable:</strong> We're friendly, easy to get along with, considerate, and helpful. </p>\n<h3><strong>Our culture and Values </strong></h3>\n<p><strong>🤩 Customer-Focused</strong></p>\n<p><strong>We care about our customers. </strong>We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.</p>\n<p><strong>🤝 Collaborative</strong></p>\n<p><strong>We work as one and win together, </strong>each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.</p>\n<p><strong>🎨 Creative</strong></p>\n<p><strong>We strive to succeed through continuous innovation. </strong>It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions. </p>\n<p><strong>💪 Committed</strong></p>\n<p><strong>We believe in ownership at all levels of the organization, </strong>by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.</p>\n<p>Check out our <a href=\"https://www.linkedin.com/company/wrike/life/3fd588bf-73e8-47be-9b0a-1933d404ea88/\">LinkedIn Life Page</a>, <a href=\"https://www.wrike.com/wrike-company-culture/\">Company culture page</a>, <a href=\"https://www.instagram.com/wriketeam\">Instagram</a>, <a href=\"https://www.wrike.com/wrike-engineering/\">Wrike Engineering Team</a>, <a href=\"https://medium.com/wriketechclub\">Medium</a>, <a href=\"https://www.meetup.com/WrikeTechClub/?_cookie-check=wtgfN9ARYGPSGd3e\">Meetup.com</a>, <a href=\"https://www.youtube.com/c/wriketechclub\">Youtube</a> for a feel for what life is like at Wrike. </p>\n<p><a href=\"https://www.glassdoor.com/Overview/Working-at-Wrike-EI_IE420969.11,16.htm\">Check us out on Glassdoor.</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/strategic-client-architect-wrike</p>",
+      "posted_at": "2026-12-04T13:33:30+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
     {
       "id": "7d1bdfa5-a349-4c97-ab15-2539b3bebf9e",
       "title": "Programador Java Web",
@@ -1230,6 +1616,68 @@
       "direct_apply": null,
       "description": "<p>\n  <strong>Headquarters:</strong> United States\n</p><h2><strong>About the team</strong></h2><p>The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability.</p><h2><strong>About the role</strong></h2><p>We’re looking for a platform software engineer that will work on developing the shared services and core of the platform. This is a high-impact, technical role at the center of our Cloud product, combining technical direction, scalability mindset, and operational ownership while maintaining the reliability customers expect.</p><p>You’ll work hand-in-hand with Product, Infrastructure, Security, and engineering teams across ClickHouse.</p><p>This role goes beyond engineering. As part of the platform team, you’ll help shape how new products and teams will integrate and deploy their applications in ClickHouse Cloud.</p><p><strong>What You'll Do</strong></p><ul><li><p>Build and evolve the core platform surface: shared platform services (event bus, notifications, feature flags, websockets, audit records, Customer Data Platform), internal tools, CI and testing, local developer experience, and the software factory.</p></li><li><p>Build the Customer Data Platform that captures customer events from our web applications and APIs, and make that data reliably available to the teams and systems that depend on it.</p></li><li><p>Own the integration points that let teams host and ship their code in our monorepo, so each team can own and deploy its product without rebuilding common plumbing.</p></li><li><p>Treat integrating teams as your customers, and measure success by their delivery velocity and their adoption of the platform.</p></li><li><p>Raise the bar on architecture and design through thoughtful reviews of designs and code, including those of other senior engineers.</p></li><li><p>Land cross-cutting migrations, deprecations, and contract changes across teams without stalling product delivery.</p></li><li><p>Dive into the design and code of complex areas: gateway routing, spec-driven code generation, event delivery semantics and idempotency, and multi-region rollout safety.</p></li><li><p>Define and drive API standards across the platform so the customer experience stays consistent as the number of integrating teams grows.</p></li><li><p>Build and improve Control Plane observability, and take part in incident response and investigation to improve the platform's reliability.</p></li><li><p>Systematize support, reduce toil, and build self-serve and auto-healing capabilities: golden-path templates and generators, and documentation that gets a new team integrated in days rather than weeks.</p></li><li><p>Work alongside software engineers and DevOps/Infra engineers who build and maintain the platform's infrastructure.</p></li><li><p>Help shape the platform vision and turn it into a roadmap. Sequence bets for business impact, ship fast with tight feedback loops, and write the RFCs that build cross-org consensus before big changes land.</p></li></ul><h2><strong>What you bring</strong></h2><ul><li><p>8+ years in software engineering, including 3+ years developing internal and external platforms.</p></li><li><p>Experience developing internal tools and infrastructure for other engineering teams, such as service catalogs, golden-path templates, and self-service app scaffolding.</p></li><li><p>Experience with large TypeScript/Node monorepos and the developer-experience problems that come with them: CI scale and flakiness, build and test times, local development environments, and code generation from specs.</p></li><li><p>Experience building scalable, highly available, and secure cloud infrastructure in AWS (EKS, SQS, DocumentDB, Redis, PostgreSQL, Lambda), with infrastructure as code (Terraform, Helm) and progressive delivery (Argo Rollouts or similar).</p></li><li><p>Experience with containerization and orchestration (Docker, Kubernetes), including patterns for hosting many independently deployed applications in a shared cluster.</p></li><li><p>Experience building event-driven systems (queues, event buses, notification pipelines) and a solid grasp of delivery guarantees, ordering, retries, and idempotency.</p></li><li><p>A track record of decomposing a monolith into independently deployable services without stalling product delivery.</p></li><li><p>Technical credibility to engage deeply in architecture discussions and incident investigations.</p></li><li><p>Sound execution judgment across ambiguity, parallel workstreams, risk, and long-term system health.</p></li><li><p>Strong written communication, including authoring RFCs and design docs that drive alignment across teams.</p></li></ul><h2><strong>Nice to have</strong></h2><ul><li><p>Familiarity with API platform work: OpenAPI-driven contracts, API gateways, and the shared concerns they centralize (authentication, RBAC, rate limiting, versioning, and deprecation).</p></li></ul><ul><li><p>Designed and implemented strategies for load balancing, auto-scaling, disaster recovery, and failover in cloud environments.</p></li><li><p>Experience building CI/CD at scale.</p></li><li><p>Proficiency with frontend frameworks (React).</p></li><li><p>Experience making APIs consumable by AI agents: MCP servers, CLIs, or skills generated from API specs.</p></li><li><p>Experience building or operating customer event tracking or analytics pipelines.</p></li><li><p>Experience with ClickHouse.</p></li><li><p>Previous experience developing analytics or data-intensive applications.</p></li></ul><h2><strong>Why This Role</strong></h2><ul><li><p>Shape how every feature team in ClickHouse Cloud develops, ships, and integrates with the others.</p></li><li><p>Operate with ownership, autonomy, and speed while keeping the company lean.</p></li><li><p>Work on problems that touch every product in the platform, with a direct line from your work to the delivery velocity of the whole engineering organization</p></li></ul><h2>Compensation</h2><p>The compensation range listed for this role applies to roles based in the United States. Compensation for roles in other regions varies by location. This range reflects what we reasonably and in good faith believe to be the minimum and maximum pay for this role at the time of posting. Actual compensation may be higher or lower than the amounts listed, and the range may be subject to future adjustments. An individual's placement within the range will depend on various factors.<br></p><h3><strong>Perks</strong></h3><ul><li><p><strong>Flexible work environment</strong> - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.</p></li><li><p><strong>Healthcare</strong> - Employer contributions towards your healthcare.</p></li><li><p><strong>Equity in the company</strong> - Every new eligible team member who joins our company receives equity.</p></li><li><p><strong>Time off</strong> - Flexible time off in the US, generous entitlement in other countries.</p></li><li><p><strong>A USD$500 Home office setup </strong>if you’re a remote employee.</p></li><li><p><strong>Global Gatherings </strong>– We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.</p></li></ul><h3>Culture - We All Shape It</h3><p>As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.</p><p>Are you interested in finding out more about our culture? Learn more about our values <a href=\"https://clickhouse.com/company/careers\">here</a>. Check out our<a href=\"https://clickhouse.com/blog\"> blog posts</a> or follow us on <a href=\"https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true\">LinkedIn</a> to find out more about what’s happening at ClickHouse.</p><h3>Equal Opportunity &#x26; Privacy</h3><p>ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.</p><p>Please see <a href=\"https://clickhouse.com/legal/applicant-privacy-notice\">here</a> for our Privacy Statement.</p><p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/sr-software-engineer-control-plane-platform-clickhouse</p>",
       "posted_at": "2026-12-04T09:40:04+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "70ab7c10-c7c6-45cc-835c-9de74c5676c5",
+      "title": "Strategic Client Architect",
+      "url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-2cea989cb29041df95534f511edba1ec",
+      "apply_url": "https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-2cea989cb29041df95534f511edba1ec",
+      "company": {
+        "name": "Wrike",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/ad2ddb7d312c103a38fa1ad876d97851ebb6bfc28db3fb15eaf1b4babcf26171.webp",
+        "website": "https://wrike.com",
+        "url": "https://remotejobs.org/companies/wrike"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "US - Remote",
+      "location_normalization": {
+        "raw": "US - Remote",
+        "input": {},
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [
+          "US"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "unknown",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "4760321005",
+      "direct_apply": null,
+      "description": "<p>Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.</p>\n<p>Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.</p>\n<p><strong>Our vision:  </strong>A world where everyone is free to focus on their most purposeful work, together. </p>\n<h2>About the Role:</h2>\n<p>You'll own your outcomes, from the strategies you run to the conversations that shape what we build next. A principal-level, senior overlay role operating next to the account executive, customer success manager, solutions consultant and forward deployed engineer on a named set of enterprise accounts. The role carries no sales quota and no direct reports on those accounts. The mandate is to move each account toward a deeper, platform-level partnership by running executive strategy sessions, designing and leading workshops,<br>\nbuilding the business case, and showing customers what the platform (including its AI capabilities) can do inside their own workflows.</p>\n<p>Influence is earned rather than assigned — through the quality of judgment, the artifacts left behind, and the trust of customer and partner leaders. First conversations with a customer are not where pipeline is measured; trust comes first.</p>\n<h2><strong>Your Scope:</strong></h2>\n<p>A portfolio of roughly 10-16 named enterprise accounts, with senior attention concentrated where value and momentum are greatest:</p>\n<ul>\n<li>Core overlay accounts (a smaller subset, typically 3-7) get deep, sustained engagement — standing cadences, multi-stage engagement plans, architecture sessions, renewal and expansion planning run as the senior architect.</li>\n<li>The remaining book is engaged opportunistically and escalated as signal appears — a trigger event, a competitive threat, an expansion window. </li>\n</ul>\n<p>Beyond the account book, every person in this role also owns one strategic area that extends beyond their own accounts — for example: ownership of a specific product capability or offering across the whole team, ownership of an industry vertical's narrative and positioning, or ownership of a shared internal tool or enablement motion used by peers. This second layer is treated as core to the role, not a side project — it is explicitly scored and expected to produce outcomes other teams adopt.</p>\n<h2>Your Impact:</h2>\n<ul>\n<li>Executive engagement and account strategy</li>\n<li>Own the strategic relationship with senior stakeholders across the named accounts— map organization, workflow fragmentation, competing tools and next-year priorities.</li>\n<li>Run one-to-one executive strategy sessions and onsites; turn each into a written summary, a clear next step, and a workshop scope handed to delivery teams.</li>\n<li>Shape multi-stage engagement plans and align the account team behind them; take part in renewal, expansion and competitive-evaluation planning as the senior architect.</li>\n</ul>\n<p><strong>Workshops and business case</strong></p>\n<ul>\n<li>Design and lead workshops on AI readiness, process design, tool consolidation and ways of working.</li>\n<li>Build the expansion case: map the buying committee, model ROI with conservative assumptions, size opportunity by use case.</li>\n<li>Build and pilot service offerings alongside the core product where relevant —method, packaging, scope and pricing agreed with delivery teams.</li>\n</ul>\n<p><strong>Solution design, demos and architecture</strong></p>\n<ul>\n<li>Design solutions for complex enterprise requirements and advise account teams on positioning and architecting the platform for them.</li>\n<li>Shape and maintain demo storylines and environments; join customer architecture sessions as the senior technical voice.</li>\n</ul>\n<p><strong>Executive and champion development</strong></p>\n<ul>\n<li>Develop champions into advocates; prepare them for customer panels and broker introductions to company executives.</li>\n</ul>\n<p><strong>Strategic ownership beyond the book</strong></p>\n<ul>\n<li>Lead a vertical's thought-leadership motion and convert it into qualified pipeline — or </li>\n<li>Own a named capability or offering end to end: qualification criteria, partner<br>\nrelationships, field enablement — or</li>\n<li>Build and lead adoption of a shared tool, narrative, or enablement motion used by the wider team.</li>\n</ul>\n<p><strong>Enablement and AI-driven ways of working</strong></p>\n<ul>\n<li>Train account teams on strategy-led selling; build and use AI tooling to speed up research, demos, account documentation and customer deliverables. Building a personal or team-level AI tool is a normal, expected part of this job, not a side project.</li>\n</ul>\n<p><strong>Voice of the customer</strong></p>\n<ul>\n<li>Bring structured customer feedback back to product and strategy teams; join customer research and quarterly planning.</li>\n</ul>\n<h2>Your Qualifications:</h2>\n<ul>\n<li>Experience advising senior customer leaders on technology, process and operating- model decisions, ideally across several industries.</li>\n<li>Strong facilitation — able to run a room of mixed executives and practitioners without a fixed script.</li>\n<li>Working knowledge of work management, project portfolio management and strategic portfolio management, and how AI changes planning and execution.</li>\n<li>Hands-on technical depth — able to build a demo, prototype an integration, or read an architecture diagram without an engineer in the room.</li>\n<li>Clear writing — able to turn raw transcripts, whiteboards and customer notes into summaries an executive will read and act on.</li>\n<li>Comfort operating across sales, customer success, product and marketing without formal authority. </li>\n<li>Practical, hands-on use of AI tools and agents in real sales and delivery workflows —not theoretical familiarity.</li>\n</ul>\n<p>Deepens by what the role's second layer is — one of: deep vertical domain fluency and buyer credibility; judgment about scope and when to say no on a named offering, plus partner-relationship management; or a builder's mindset applied to shared tooling for the<br>\nwider team.</p>\n<h2>Standout Qualities:</h2>\n<ul>\n<li>Experience leading an enterprise-wide platform rollout from the customer side.</li>\n<li>Experience designing and pricing workshop- or advisory-based service offerings.</li>\n<li>Experience in competitive evaluations against adjacent enterprise tools.</li>\n<li>Comfort covering multiple time zones in a single day.</li>\n</ul>\n<h2>Team Dynamics:</h2>\n<p>Regular travel to customer sites and industry events. The role works inside a small team of peers in equivalent roles, with shared frameworks, templates and lessons rather than solo ownership of method. Calls frequently cross multiple time zones depending on account geography . Prior experience with enterprise software, customer-f acing architecture, or consulting is expected as a baseline.</p>\n<h2><strong>Benefits &#x26; Perks:</strong></h2>\n<ul>\n<li>Flexible Time Off (FTO)</li>\n<li>Company 401(k) Match</li>\n<li>Parental Leave: 18 Weeks Maternity / 4 Week Paternity </li>\n<li>2 Volunteer Days</li>\n<li>Health Insurance (Employees + Dependents)</li>\n<li>Disability (STD, LTD) &#x26; Life Insurance Plans</li>\n<li>Working from Home Allowance ($40 / Monthly)</li>\n<li>$500 Working from Home home office set-up Stipend</li>\n</ul>\n<p>Your recruitment buddy will be <a href=\"https://www.linkedin.com/in/lindsey-storey-3ab310163/\">Lindsey Storey</a>, Senior Recruiter.</p>\n<p>#LI-LS1</p>\n<p><em>The range below reflects the total on-target earnings (including base salary and performance-based bonus potential) for this full-time position and applies to all U.S. locations, excluding benefits and other incentives. The final offer within this range will consider factors such as the role, seniority level, geographic location, and employment contract type. An individual’s work location, unique skills, experience, and relevant educational background will also influence the final offer. For tailored compensation details based on your preferred location, please discuss with your recruiter during the hiring process.</em></p>\n<p>Total compensation pay range</p>\n<p>$180,000—$200,000 USD</p>\n<h2><strong>Who Is Wrike and Our Culture</strong></h2>\n<p>We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.</p>\n<p><strong>Hybrid work mode</strong></p>\n<p>Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.</p>\n<p>While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.</p>\n<h3><strong>Our persona </strong></h3>\n<p><strong>💡  Smart:</strong> We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.</p>\n<p><strong>💚  Dedicated: </strong>We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!</p>\n<p><strong>🤗  Approachable:</strong> We're friendly, easy to get along with, considerate, and helpful. </p>\n<h3><strong>Our culture and Values </strong></h3>\n<p><strong>🤩 Customer-Focused</strong></p>\n<p><strong>We care about our customers. </strong>We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.</p>\n<p><strong>🤝 Collaborative</strong></p>\n<p><strong>We work as one and win together, </strong>each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.</p>\n<p><strong>🎨 Creative</strong></p>\n<p><strong>We strive to succeed through continuous innovation. </strong>It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions. </p>\n<p><strong>💪 Committed</strong></p>\n<p><strong>We believe in ownership at all levels of the organization, </strong>by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.</p>\n<p>Check out our <a href=\"https://www.linkedin.com/company/wrike/life/3fd588bf-73e8-47be-9b0a-1933d404ea88/\">LinkedIn Life Page</a>, <a href=\"https://www.wrike.com/wrike-company-culture/\">Company culture page</a>, <a href=\"https://www.instagram.com/wriketeam\">Instagram</a>, <a href=\"https://www.wrike.com/wrike-engineering/\">Wrike Engineering Team</a>, <a href=\"https://medium.com/wriketechclub\">Medium</a>, <a href=\"https://www.meetup.com/WrikeTechClub/?_cookie-check=wtgfN9ARYGPSGd3e\">Meetup.com</a>, <a href=\"https://www.youtube.com/c/wriketechclub\">Youtube</a> for a feel for what life is like at Wrike. </p>\n<p><a href=\"https://www.glassdoor.com/Overview/Working-at-Wrike-EI_IE420969.11,16.htm\">Check us out on Glassdoor.</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/strategic-client-architect-wrike-2cea989cb29041df95534f511edba1ec</p>",
+      "posted_at": "2026-12-04T09:33:05+00:00",
       "is_translated": false,
       "original_language": null
     },
@@ -2748,6 +3196,79 @@
       "original_language": null
     },
     {
+      "id": "1b781433-44c3-4a69-a734-355d04092a8d",
+      "title": "Software Engineer, Trust & Safety",
+      "url": "https://remotejobs.org/remote-jobs/software-engineer-trust-safety-global-hr-solutions-amp-employment-tools-for-distributed-teams",
+      "apply_url": "https://remotejobs.org/remote-jobs/software-engineer-trust-safety-global-hr-solutions-amp-employment-tools-for-distributed-teams",
+      "company": {
+        "name": "Global Hr Solutions &amp; Employment Tools For Distributed Teams",
+        "logo_url": null,
+        "website": "https://notion.so",
+        "url": "https://remotejobs.org/companies/global-hr-solutions-amp-employment-tools-for-distributed-teams"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "San Francisco, California",
+      "location_normalization": {
+        "raw": "San Francisco, California",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "restricted",
+        "status": "partial",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [
+          "san francisco"
+        ],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "US"
+        ],
+        "allowed_subdivisions": [
+          "US-CA"
+        ],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": "software-engineering",
+        "required_skills": [],
+        "mentioned_skills": [
+          "nodejs",
+          "react",
+          "typescript"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "17338911-9313-4146-90f5-abd9fa5a17b0",
+      "direct_apply": null,
+      "description": "<h2>Who We Are</h2><p>Notion is the collaborative AI workspace where teams and agents <a href=\"https://www.youtube.com/watch?v=vkpYpWfEK5s\">think together</a>. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.</p><p>Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.</p><h2>About the Role:</h2><p>Millions of people use Notion — and this number is increasing every day. That means millions of people, from students to large enterprises, trust us to keep their data secure and private, and we value this more than anything. We want to keep earning trust, while also continuing to amaze our users with the tools they can build in Notion.</p><p><br>We’re looking for a software engineer with an investigative mindset who enjoys digging into data, understanding attacker behavior, and turning findings into scalable defenses. This role combines hands-on investigation, data analysis, and software engineering to make Notion safer without adding unnecessary friction for legitimate users.<br></p><p><br>This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. </p><h2>What You'll Achieve:</h2><ul><li><p>Build scalable, AI-powered systems to detect, investigate, and mitigate risks across Notion, including phishing, spam, objectionable content, scraping, private API abuse, account takeover, and other forms of fraud and abuse.</p></li><li><p>Build product safeguards, including authentication and account protections, that make Notion safe and secure by default, helping more people and teams trust Notion for their most important work while supporting growth across consumers and enterprise customers.</p></li><li><p>Protect Notion AI and agent workflows from token fraud, AI misuse, and emerging threats by building detection and mitigation systems.</p></li><li><p>Partner across Trust &#x26; Safety, Engineering, Security, Legal, Data, and Product to make trust, privacy, and security a core part of how Notion scales.</p></li></ul><h2>Skills You'll Need to Bring: </h2><ul><li><p>You have 3+ years of software engineering experience building or securing products.</p></li><li><p>Domain expertise and investigative mindset: You have hands-on experience detecting, investigating, and mitigating fraud, abuse, or attacks targeting users and products. You’re comfortable digging into data and logs to uncover patterns, understand attacker behavior, and turn findings into production detections, tools, and automated defenses.</p></li><li><p>Ownership and initiative: You thrive in a fast-moving, unstructured environment and are comfortable taking ownership of ambiguous problems. You act with a bias toward action and focus on results.</p></li><li><p>Team player: You put business outcomes ahead of individual priorities, collaborate across functions to accomplish shared goals, and help those around you learn and grow.</p></li><li><p>You don’t need to be an AI expert, but you’re curious and willing to adopt AI tools to work smarter and deliver better results.</p></li></ul><h2>Nice to Haves:</h2><ul><li><p>Experience using AI (LLMs and/or classical ML) to solve trust or security problems at scale.</p></li><li><p>Experience applying data science or statistical analysis to large datasets to uncover abuse patterns, develop detection signals, and measure effectiveness, including precision, recall, and false-positive rates.</p></li><li><p>Familiarity with parts of our technology stack: React, TypeScript, Node.js, Postgres, Dynamo, Memcached.<br><br></p></li></ul><p>We hire talented and passionate people from a variety of backgrounds because we want our global employee base to represent the wide diversity of our customers. If you’re excited about a role but your past experience doesn’t align perfectly with every bullet point listed in the job description, we still encourage you to apply. If you’re a builder at heart, share our company values, and enthusiastic about making software toolmaking ubiquitous, we want to hear from you.<br><br></p><p>Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation made due to a disability, please let your recruiter know.<br><br>Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco and New York, the estimated base salary range for this role is $170,000 - $230,000 per year.<br><br></p><p>By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s <a href=\"https://notion.notion.site/Notion-Global-Recruiting-Privacy-Policy-fc3eb4e829354a26a2bb6fd5e289b550?pvs=74\">Global Recruiting Privacy Policy</a> and <a href=\"https://notion.notion.site/Ashby-AI-Bias-Audit-2b0efdeead05803bbbfae159ec86c528\">NYLL 144</a>.</p><p>#LI-Onsite</p><h2>A Note on AI</h2><p>You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.</p><h2>Equal Opportunity &#x26; Accommodations</h2><p>We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know.</p><p>Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/software-engineer-trust-safety-global-hr-solutions-amp-employment-tools-for-distributed-teams</p>",
+      "posted_at": "2026-12-03T21:10:21.235+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
       "id": "27e54769-4538-4931-8042-46286725f799",
       "title": "Senior Android Software Engineer, Consumer Engineering",
       "url": "https://remotejobs.org/remote-jobs/senior-android-software-engineer-consumer-engineering-reddit-ba2a447ddba84d708f406bb2e56ddce1",
@@ -3009,544 +3530,6 @@
       "direct_apply": null,
       "description": "<p><strong>Headquarters:</strong> Remote Canada | Remote United States</p>\n<p>BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.</p>\n<p>Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.</p>\n<p>The Role</p>\n<p>As a Software Development Manager for Platform Shared Services at BeyondTrust, you will lead the engineering team that builds and operates our cloud-native Workload Credentials management solution (secrets and credentials for machines, services, and CI/CD pipelines), and the shared platform services it runs on. You will own delivery, operations, and people development for , working with product managers, architects, program managers, and other engineering leaders. You will hire and grow engineers, set the technical bar for a multi-tenant SaaS service that customers trust with their most sensitive credentials, and advocate for engineering excellence.</p>\n<p>What You’ll Do</p>\n<ul>\n<li>Own the full lifecycle of the team's services, from design and delivery through on-call and operations, for Workload Credentials management and shared platform components that must be always on.</li>\n<li>Hire, coach, and grow software engineers, give clear and regular feedback, and build a team that runs well without you in the room.</li>\n<li>Drive predictable delivery with measurable outcomes: plan, scope, and track work, so commitments are met and risks surface early.</li>\n<li>Partner with architects and senior engineers on the design of highly scalable, resilient services, APIs, and orchestration, and stay close enough to the code to weigh trade-offs.</li>\n<li>Turn the product roadmap into an execution plan, treat shared services as products, and keep internal and external customer needs in front of the team.</li>\n<li>Set and hold engineering standards for testing, code review, security, and observability, and use DORA metrics to drive improvement.</li>\n<li>Build collaboration with product, UX, SRE, security, and other platform teams across globally distributed locations.</li>\n<li>Communicate progress, risks, and decisions clearly to stakeholders and leadership.</li>\n</ul>\n<p>What You’ll Bring</p>\n<p>The ideal candidate will be proficient in several of the following skills and disciplines.</p>\n<ul>\n<li>Bachelor's degree (or equivalent experience) in Engineering, Computer Science, or related fields.</li>\n<li>8+ years of software development experience delivering and supporting enterprise-ready, cloud-based systems.</li>\n<li>2+ years managing software engineering teams, including hiring, performance management, and career development.</li>\n<li>Hands-on background with Go in production environments. Proficiency with C# or other object-oriented languages is a plus.</li>\n<li>Experience building API services, distributed systems, and scalable microservices architectures on a major cloud provider (AWS preferred).</li>\n<li>Experience with Infrastructure as Code (IaC), continuous integration, and product release in an agile environment.</li>\n<li>Experience leading teams that use AI-assisted, agentic development tools such as Claude Code, and foster their effective and responsible adoption.</li>\n<li>Excellent communication, organizational, and leadership skills.</li>\n</ul>\n<p>Nice To Have</p>\n<ul>\n<li>Prior experience with security or secrets management solutions.</li>\n<li>Experience delivering multi-tenant SaaS products and event-driven architectures.</li>\n<li>Strong observability and reliability experience in cloud environments, including metrics, logs, tracing, and incident workflows.</li>\n<li>Familiarity with modern JavaScript frameworks such as Angular or React, and end-to-end testing tools such as Cypress, Playwright, or Selenium.</li>\n<li>A track record of building a strong written culture.</li>\n<li>Authored or contributed to open-source projects.</li>\n</ul>\n<p>Who You Are</p>\n<ul>\n<li>You are a force-multiplier who increases the impact of a team through clear direction, feedback loops, and lightweight structure.</li>\n<li>You develop talent, invest in growth, and create opportunities for engineers to expand their scope.</li>\n<li>You are curious and keep up with technology trends, including AI, applying them thoughtfully to improve productivity and execution.</li>\n<li>You operate well in ambiguity, adapting quickly to shifting priorities while staying focused on outcomes.</li>\n<li>You take initiative, remove roadblocks for the team, and coordinate across teams to drive outcomes.</li>\n<li>You hold high standards and continuously raise the bar for product quality, operational excellence, and engineering practices.</li>\n<li>You have strong engineering fundamentals and resilient system design instincts.</li>\n<li>You balance speed and risk, make data-informed decisions, and communicate trade-offs clearly.</li>\n</ul>\n<p>Better Together</p>\n<p>Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.</p>\n<p>We take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.</p>\n<p>About Us</p>\n<p>BeyondTrust is the global identity security leader protecting Paths to Privilege™. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.</p>\n<p>BeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.</p>\n<p>Learn more at <a href=\"http://www.beyondtrust.com/\">www.beyondtrust.com</a>. </p>\n<p>#LI-BS1</p>\n<p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/software-development-manager-beyondtrust</p>",
       "posted_at": "2026-12-03T18:32:18+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "02484ede-752b-4ff1-af8b-cf5276dea67e",
-      "title": "Senior Full-Stack Engineer",
-      "url": "https://remotejobs.org/remote-jobs/senior-full-stack-engineer-mercury-58cec3b99e2848afafb1c95e6b9bc3bd",
-      "apply_url": "https://remotejobs.org/remote-jobs/senior-full-stack-engineer-mercury-58cec3b99e2848afafb1c95e6b9bc3bd",
-      "company": {
-        "name": "Mercury",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/04e4837191b821d9920f39ff6ef0989bfd2ae419d02bc94e990dc1295a685c0e.jpeg",
-        "website": "https://mercury.com",
-        "url": "https://remotejobs.org/companies/mercury"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Anywhere in the World",
-      "location_normalization": {
-        "raw": "Anywhere in the World",
-        "input": {},
-        "scope": "worldwide",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "senior",
-        "role_family": "software-engineering",
-        "required_skills": [],
-        "mentioned_skills": [
-          "react",
-          "typescript"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><strong>Headquarters:</strong> San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States</p>\n<p>Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the <em>trim tab</em> emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the <em>trim tab</em> simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor. </p>\n<p>At Mercury, we are committed to crafting an exceptional banking* experience for startups. Our team is passionately focused on ensuring our product not only meets but anticipates the needs of our customers.</p>\n<p>Our product engineering group is growing and we’re looking to hire <strong>senior full-stack engineers</strong>. We’re a team of pragmatic, product-minded engineers motivated by the desire to create lovable products that rescue our customers from frustrating, expensive legacy industry tools. </p>\n<p><strong>As part of this role, you will:</strong></p>\n<ul>\n<li>Feel a strong sense of product ownership and actively seek responsibility – we often self-organize on small/medium projects, and we want someone excited to help shape and build Mercury’s future.</li>\n<li>Work in an autonomous environment on a close-knit team, with a “startup within a startup” feel.</li>\n<li>Partner closely with designers and product leaders to ship lovable experiences. We want to transcend the status quo for banking and fintech software, and many of our customers are startups and appreciate our slick, magical designs.</li>\n<li>Join a team of experienced product engineers within one of our Mercury product groups such as Banking, Experiences, Expansion, or Risk. </li>\n</ul>\n<p><strong>The ideal candidate for the role:</strong></p>\n<ul>\n<li>Has 3-7 years of <strong>full-stack</strong> development experience, with knowledge of or excitement to learn Haskell, React, TypeScript, and Redux.</li>\n<li>Empathizes with users and can channel their perspective to build lovable products.</li>\n<li>Can balance tradeoffs and find creative solutions to accomplish goals.</li>\n<li>Actively incorporates AI tools into their workflow and is excited about leveraging them to amplify their impact — whether that's accelerating development, improving code quality, or finding creative solutions to hard problems.</li>\n<li>Communicates and collaborates effectively with peers and cross-functional counterparts.</li>\n</ul>\n<p>If this role interests you, we invite you to explore our public demo at <a href=\"https://demo.mercury.com\">demo.mercury.com</a>. </p>\n<p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p>\n<p>Mercury values diversity &#x26; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p>\n<p>#LI-DNI</p>\n<p><strong>Total Rewards</strong><br>\nThe total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p>\n<p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p>\n<p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p>\n<p>US employees (any location):</p>\n<p>$166,600—$208,300 USD</p>\n<p>Canadian employees (any location):</p>\n<p>$157,400—$196,800 CAD</p>\n<p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-full-stack-engineer-mercury-58cec3b99e2848afafb1c95e6b9bc3bd</p>",
-      "posted_at": "2026-12-03T18:32:06+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "e6f3d2af-a2ef-4a55-b077-660dcc761a61",
-      "title": "Solutions Architect - Retail",
-      "url": "https://remotejobs.org/remote-jobs/solutions-architect-retail-databricks-b5bd1163c8d84d6391875b41a8428a47",
-      "apply_url": "https://remotejobs.org/remote-jobs/solutions-architect-retail-databricks-b5bd1163c8d84d6391875b41a8428a47",
-      "company": {
-        "name": "Databricks",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/b56ea53a506587f00a897caa88e3235b6f3643cad75bf652ea8cdbd2dd0b70a4.jpeg",
-        "website": "https://databricks.com",
-        "url": "https://remotejobs.org/companies/databricks"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Anywhere in the World",
-      "location_normalization": {
-        "raw": "Anywhere in the World",
-        "input": {},
-        "scope": "worldwide",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [
-          "aws",
-          "python",
-          "sql"
-        ],
-        "preferred_skills": [
-          "aws"
-        ],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p>\n  <strong>Headquarters:</strong> Chicago, Illinois; Florida; Northeast - United States; Remote - Georgia; Remote - Massachusetts; Remote - New York; Southeast - United States; Tennessee\n</p><h2><strong>Solutions Architect (L5)</strong></h2><p><strong>FEQ128R146</strong></p><p><strong>The Role</strong></p><p><strong><br></strong>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain.</p><p><strong>The Impact You Will Have</strong></p><ul>\n<li>Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and consumption growth</li>\n<li>Lead complex architecture discussions — designing scalable, production-grade solutions spanning data engineering, ML/AI, and real-time analytics</li>\n<li>Serve as a trusted technical advisor to customer architects, engineering leads, and Directors</li>\n<li>Drive technical wins in competitive scenarios by demonstrating Databricks’ differentiation through custom-built solutions</li>\n<li>Develop and declare an emerging technical specialization (archetype) — becoming a go-to resource for your team in that domain</li>\n<li>Orchestrate cross-functional resources (DSAs, SSAs, Partners) to deliver comprehensive solutions for complex customer needs</li>\n<li>Influence product direction by providing structured feedback on customer requirements and competitive gaps</li>\n</ul><p><strong>What We Look For</strong></p><ul>\n<li>6+ years in solutions architecture, data engineering, technical pre-sales, or a senior hands-on technical role</li>\n<li>Strong coding proficiency in Python and SQL — you must demonstrate live coding, debugging, and solution-building skills</li>\n<li>Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms</li>\n<li>Proficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialization in one area (e.g., real-time/streaming, ML/AI, data governance, migrations)</li>\n<li>Proven ability to lead architecture discussions with senior technical stakeholders — whiteboarding, design reviews, and trade-off analysis</li>\n<li>Experience with production deployments on public cloud (AWS, Azure, or GCP), including infrastructure, security, and governance considerations</li>\n<li>Track record of driving platform adoption and consumption growth within accounts</li>\n<li>Excellent communication skills — able to translate complex architectures into business value for both technical and executive audiences</li>\n<li>Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)</li>\n</ul><p><strong>Nice to Have:</strong></p><ul>\n<li>Databricks certifications (Data Engineer, ML, Platform)</li>\n<li>Experience with competitive platforms (Snowflake, AWS native services, Azure Synapse) — understanding the landscape you'll position against</li>\n<li>Background in a data/AI company or cloud provider</li>\n<li>Industry domain expertise (Financial Services, Healthcare, Retail, Media, etc.)</li>\n</ul><p><strong>Interview Process:</strong> Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Live Coding Assessment → Build, Demo, Pitch! Presentation → Reference Check</p><p><strong>Pay Range Transparency</strong></p><p>Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=\"https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf\">here</a>.<br></p><p>Local Pay Range</p><p>$180,000—$247,500 USD</p><p><strong>About Databricks</strong></p><p>Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&#x26;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p><p><strong>Our Commitment to Diversity and Inclusion</strong></p><p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p><p><strong>Compliance</strong></p><p><strong>If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</strong></p><p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/solutions-architect-retail-databricks-b5bd1163c8d84d6391875b41a8428a47</p>",
-      "posted_at": "2026-12-03T18:30:56+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "9f155a64-89c4-47fd-aa5d-e29828ebe7da",
-      "title": "Frontend Software Engineer",
-      "url": "https://remotejobs.org/remote-jobs/frontend-software-engineer-amplemarket",
-      "apply_url": "https://remotejobs.org/remote-jobs/frontend-software-engineer-amplemarket",
-      "company": {
-        "name": "Amplemarket",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/156cf09be831fa75f08961d20449153759d1836bc8a076500c3567b24b425c39.jpeg",
-        "website": "https://fermatslibrary.com",
-        "url": "https://remotejobs.org/companies/amplemarket"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "EMEA,  LATAM",
-      "location_normalization": {
-        "raw": "EMEA,  LATAM",
-        "input": {},
-        "scope": "restricted",
-        "status": "partial",
-        "regions": [
-          "emea",
-          "latam"
-        ],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": "software-engineering",
-        "required_skills": [],
-        "mentioned_skills": [
-          "javascript",
-          "postgresql",
-          "react",
-          "ruby"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><strong>What is <a href=\"https://jobicy.com/company/amplemarket\">Amplemarket</a> all about?</strong></p>\n<p>Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.</p>\n<p>In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach out in the most relevant way. You can't do this with 5 different data/sales enablement point solutions that don't share the same data schema and barely communicate with each other. Amplemarket is the all-in-one compound solution that enables this.</p>\n<p>Our AI-powered sales platform helps B2B companies generate more opportunities thanks to our advanced lead generation engine, hyper-personalized sequencing, omnichannel outreach, and AI-powered smart actions. We are backed by Y Combinator, and we are powering the sales teams at some of the fastest-growing companies in the world like Deel, Moveworks, H1 and Vanta.</p>\n<hr>\n<p><strong>Important Notice: Beware of Recruitment Scams</strong></p>\n<p>It has come to our attention that there are fraudulent activities targeting job seekers, where individuals are impersonating Amplemarket by using fake profiles, domains, and emails.<br>\nPlease be informed that Amplemarket always uses our main domain (amplemarket.com) for all hiring and recruitment purposes. Any communication or offer not originating from an amplemarket.com email address should be regarded as suspicious.</p>\n<ul>\n<li>We will never request personal financial information (such as bank account details) during the initial application or interview process.</li>\n<li>Our hiring process does not involve transferring money or making payments of any kind to secure a position.</li>\n</ul>\n<p>Amplemarket is not responsible for any loss or damage incurred as a result of job scams or fraudulent activity by third parties misusing our company name.</p>\n<p>If you have any doubts about the legitimacy of a job opportunity with Amplemarket, please contact our HR department directly.</p>\n<p>We advise you to verify the authenticity of any job-related communications claiming to be from Amplemarket. If you have any concerns or doubts, please contact us directly through our official channels.</p>\n<p>Your security is our priority. Thank you for your vigilance and understanding.</p>\n<hr>\n<p><strong>Frontend engineers build the interface that connects people to Amplemarket.</strong></p>\n<p>The three co-founders have an engineering background (João, Luís and Mica studied Physics &#x26; Computer Science at university) and deeply value the work that engineers are responsible for.</p>\n<p>Our main goal is to build a sales platform that helps companies grow. Our product requires us to solve a myriad of difficult engineering problems very diverse in nature: from working on NLP models that can extract information from a thread of emails to scaling an elasticsearch cluster holding terabytes of data.</p>\n<p>We are deeply aware of the importance of our tool to our customers and look for people that share that vision.</p>\n<p>Among other things, our stack includes:</p>\n<p>Ruby on Rails, React, PostgreSQL, Elasticsearch, Redis</p>\n<p><strong>We don't require you to have experience in our stack to apply.</strong></p>\n<p>Our customers use Amplemarket on a daily basis. We turn TB of data easily accessible through great UIs. We empower our users to engage with their prospects in the most personalized way. Luckily, you are reading this, and when you join Amplemarket will have even more jaw-dropping features.</p>\n<p>As an early member of the engineering team, you will build new user experiences and product features that are critical to our customers. You will work cross-functionally in a fullstack team and in close collaboration with product, design, customer success, support, and sales functions.</p>\n<p><strong>You will:</strong></p>\n<ul>\n<li>Work directly with the co-founders</li>\n<li>Have lots of autonomy and impact</li>\n<li>Ship new features every week</li>\n<li>Design and conceive new product experiences and interfaces</li>\n<li>Enhance Amplemarket’s product usability and solve technical issues</li>\n<li>Collaborate with our backend developers to enhance the user experience</li>\n<li>Collaborate with our support engineers and customer support representatives to understand our customers' needs</li>\n<li>Work independently as well as in small teams to develop the best product on the market</li>\n<li>Create visual/interactive content in HTML, CSS and JavaScript (we use React.js)</li>\n<li>Rapidly iterate on design prototypes and working applications</li>\n<li>Collaborate with experienced software engineers in the design, development and maintenance stages of the product</li>\n</ul>\n<p><strong>About you:</strong></p>\n<ul>\n<li>You have experience designing and maintaining complex/large/growing UIs</li>\n<li>When implementing new features, you make suggestions and work closely with designers to improve the end result for the user</li>\n<li>You have attention to detail and keep an artist’s eye in regards to the output of your work</li>\n<li>You’re always looking into ways to reuse components and have a consistent design language across the product</li>\n<li>You strive to use best practices and always test the software that you deliver</li>\n</ul>\n<p><strong>Some more about Amplemarket:</strong></p>\n<ul>\n<li>We are a post-Series A start-up</li>\n<li>Backed by YCombinator</li>\n<li>Strong technical founding team from MIT and IST (also founders of <a href=\"https://fermatslibrary.com/\">https://fermatslibrary.com/</a>)</li>\n<li>Fast growing startup with product market fit</li>\n<li>Great team spirit</li>\n</ul>\n<p><strong>We offer:</strong></p>\n<ul>\n<li>Nice work environment</li>\n<li>Competitive Salary</li>\n<li>Health Insurance</li>\n<li>Stock Options</li>\n<li>Annual Company Trip in a secret location</li>\n<li>and more!</li>\n</ul>\n<hr>\n<p>Amplemarket is committed to creating an inclusive employee experience for all.</p>\n<p>Regardless of race, gender, religion, sexual orientation, age, disability, or if you’re parenting the next generation of innovators, we firmly believe that what truly matters is how your skills, knowledge and personality fit our company. So bring your best professional version of yourself, and apply - we'd like to hear from you!</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/frontend-software-engineer-amplemarket</p>",
-      "posted_at": "2026-12-03T16:35:11+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "c641acfe-069c-4f64-8e07-1b07441e7b84",
-      "title": "Engineering Manager",
-      "url": "https://remotejobs.org/remote-jobs/engineering-manager-amplemarket",
-      "apply_url": "https://remotejobs.org/remote-jobs/engineering-manager-amplemarket",
-      "company": {
-        "name": "Amplemarket",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/156cf09be831fa75f08961d20449153759d1836bc8a076500c3567b24b425c39.jpeg",
-        "website": "https://fermatslibrary.com",
-        "url": "https://remotejobs.org/companies/amplemarket"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "location_normalization": {
-        "raw": "EMEA,  LATAM,  Canada,  USA",
-        "input": {},
-        "scope": "restricted",
-        "status": "partial",
-        "regions": [
-          "emea",
-          "latam"
-        ],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "CA",
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "manager",
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [
-          "postgresql",
-          "react",
-          "ruby"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><strong>What is <a href=\"https://jobicy.com/company/amplemarket\">Amplemarket</a> all about?</strong></p>\n<p>Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.</p>\n<p>In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach out in the most relevant way. You can't do this with 5 different data/sales enablement point solutions that don't share the same data schema and barely communicate with each other. Amplemarket is the all-in-one compound solution that enables this.</p>\n<p>Our AI-powered sales platform helps B2B companies generate more opportunities thanks to our advanced lead generation engine, hyper-personalized sequencing, omnichannel outreach, and AI-powered smart actions. We are backed by Y Combinator, and we are powering the sales teams at some of the fastest-growing companies in the world like Deel, Moveworks, H1 and Vanta.</p>\n<hr>\n<p><strong>This position is available for candidates based in EMEA, LATAM or North America.</strong></p>\n<p><strong>Important Notice: Beware of Recruitment Scams</strong></p>\n<p>It has come to our attention that there are fraudulent activities targeting job seekers, where individuals are impersonating Amplemarket by using fake profiles, domains, and emails.<br>\nPlease be informed that Amplemarket always uses our main domain (amplemarket.com) for all hiring and recruitment purposes. Any communication or offer not originating from an amplemarket.com email address should be regarded as suspicious.</p>\n<ul>\n<li>We will never request personal financial information (such as bank account details) during the initial application or interview process.</li>\n<li>Our hiring process does not involve transferring money or making payments of any kind to secure a position.</li>\n</ul>\n<p>Amplemarket is not responsible for any loss or damage incurred as a result of job scams or fraudulent activity by third parties misusing our company name.</p>\n<p>If you have any doubts about the legitimacy of a job opportunity with Amplemarket, please contact our HR department directly.</p>\n<p>We advise you to verify the authenticity of any job-related communications claiming to be from Amplemarket. If you have any concerns or doubts, please contact us directly through our official channels.</p>\n<p>Your security is our priority. Thank you for your vigilance and understanding.</p>\n<hr>\n<p><strong>Software engineers build the core of Amplemarket.</strong></p>\n<p>The three co-founders have an engineering background (João, Luís and Mica studied Physics &#x26; Computer Science at university) and deeply value the work that engineers are responsible for.</p>\n<p>Our main goal is to build a sales platform that helps companies grow. Our product requires us to solve a myriad of difficult engineering problems very diverse in nature: from working on NLP models that can extract information from a thread of emails, to scaling an elasticsearch cluster holding terabytes of data.</p>\n<p>We are deeply aware of the importance of our tool to our customers and look for people that share that vision.</p>\n<p>Among other things, our stack includes: Ruby on Rails, React, PostgreSQL, Elasticsearch, Redis</p>\n<p><strong>We don't require you to have experience in our stack to apply.</strong></p>\n<p>However, it's important to note that while this position primarily focuses on people and process management, there is a significant technical aspect we expect from candidates. The ideal candidate should possess the ability to work hands-on with the codebase when necessary, providing technical guidance, troubleshooting complex issues, and ensuring the overall quality and efficiency of our engineering efforts.</p>\n<p>This role involves leading greenfield projects from the ground up, building new products that leverage Large Language Models and modern AI technologies, with meaningful ownership over both execution and technical direction.</p>\n<p><strong>Main Responsibilities:</strong></p>\n<ul>\n<li>Report directly to the founders</li>\n<li>Provide leadership and mentorship to other engineers on the team</li>\n<li>Plan engineering sprints</li>\n<li>Recruit a robust team of engineers that are among the best in the industry, from outreach to closing</li>\n<li>Empower the engineering team to achieve a high level of technical productivity and quality</li>\n<li>Manage an excellent team of engineers, helping to develop their careers with stretch projects and excellent feedback</li>\n<li>Contribute to engineering-wide initiatives as part of the engineering management team</li>\n</ul>\n<p><strong>Some more about Amplemarket:</strong></p>\n<ul>\n<li>We are a post-Series A start-up</li>\n<li>Backed by YCombinator</li>\n<li>Strong technical founding team from MIT and IST (also founders of <a href=\"https://fermatslibrary.com/\">https://fermatslibrary.com/</a>)</li>\n<li>Fast growing startup with product market fit</li>\n<li>Great team spirit</li>\n</ul>\n<p><strong>We offer:</strong></p>\n<ul>\n<li>Nice work environment</li>\n<li>Competitive Salary</li>\n<li>Health Insurance</li>\n<li>Stock Options</li>\n<li>Annual Company Trip in a secret location</li>\n<li>and more</li>\n</ul>\n<hr>\n<p>Amplemarket is committed to creating an inclusive employee experience for all.</p>\n<p>Regardless of race, gender, religion, sexual orientation, age, disability, or if you’re parenting the next generation of innovators, we firmly believe that what truly matters is how your skills, knowledge and personality fit our company. So bring your best professional version of yourself, and apply - we'd like to hear from you!</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/engineering-manager-amplemarket</p>",
-      "posted_at": "2026-12-03T16:35:04+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "57f952fe-3f92-47e3-9ef1-191ed095f63d",
-      "title": "Senior Software Engineer II, Agentic Apps",
-      "url": "https://remotejobs.org/remote-jobs/senior-software-engineer-ii-agentic-apps-kit",
-      "apply_url": "https://remotejobs.org/remote-jobs/senior-software-engineer-ii-agentic-apps-kit",
-      "company": {
-        "name": "Kit",
-        "logo_url": null,
-        "website": null,
-        "url": "https://remotejobs.org/companies/kit"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "USA Only",
-      "location_normalization": {
-        "raw": "USA Only",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "senior",
-        "role_family": "software-engineering",
-        "required_skills": [],
-        "mentioned_skills": [
-          "react",
-          "ruby"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><strong>Headquarters:</strong> Remote</p>\n<p><a href=\"https://kit.com/\">Kit</a> is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform.<br>\n<br>\nMore importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent and 100% remote.<br>\n<br>\nWe are proud to have built a product that our customers love, and we look for people who have enthusiasm and belief in our mission, vision, and values to join our team. We're also embracing AI thoughtfully — both in how we build and how we hire to ensure our team is adaptable, innovative, and ready for what's next.</p>\n<h2><strong>The role</strong></h2>\n<p>Creators use Kit's <a href=\"https://kit.com/apps\">first-party apps and integrations</a> to connect Kit to the rest of their business. Today we build and maintain these apps by hand, with help from an agency partner. That doesn't scale. We're looking for a Senior Software Engineer II to own app delivery and maintenance end to end, so a small team can support creators of every size.</p>\n<p>You'll be the first engineer on the Apps squad. Your focus is shipping high quality apps at a high pace, and maintaining them to an industry-best standard. To get there, you'll take a systems-level view and build on Kit's coding agent. You'll work closely with our AI Developer Experience squad, which builds the coding agent. You'll own the creator experience of every app you build, and you're free to improve Kit's platform when that makes those apps better.</p>\n<p>This is a full-time IC role for an AI-first, product-minded, full-stack engineer who has shipped agent workflows to production and judges them by reliable outcomes, not lines of code. You combine technical depth with leadership and extreme ownership. You take input from Partnerships, Product, and Design to help shape the \"what,\" and you own the \"how.\" You thrive in ambiguity, take initiative without waiting for permission, and elevate everyone around you through your generosity and optimism.</p>\n<p>We're excited about first-party apps because they let creators do more with Kit than Kit does on its own. Our own apps should just work, and set the bar for every app built on Kit.</p>\n<h2><strong>Your support system</strong></h2>\n<p>You'll report to <a href=\"https://www.linkedin.com/in/imjohnbo/\"><strong>John Bohannon</strong></a>, <strong>Senior Engineering Manager</strong> for the Ecosystem and Apps squads. You'll collaborate closely with a <strong>Partnerships Manager, Product Manager, Product Designer, and engineers on the Ecosystem squad</strong>. You'll also work closely with our <strong>AI Developer Experience</strong> squad on Kit's coding agent, and with a contractor who helps maintain our apps.</p>\n<p>The Apps squad works as a sibling to Ecosystem. You'll set its rhythms, collaborate with our Partnerships Manager on which apps to build next, and join Ecosystem's cycle planning.</p>\n<p>A peer onboarding buddy will help you learn our systems and codebase, and you'll have engineers across Kit for support and mentorship.</p>\n<h2><strong>What you'll do</strong></h2>\n<ul>\n<li>\n<p><strong>First Week:</strong> Set up your local environment and merge your first production code. Meet the team through Get To Know You's. Start the app handover with the contractor who maintains them today. Watch the recorded app walkthroughs and read the runbooks for our most-used apps.</p>\n</li>\n<li>\n<p><strong>First Month:</strong> Audit our first-party apps and integrations, starting with the apps that need the most maintenance. Measure what each app costs to maintain, including partner app reviews like those at Google, Meta, and Shopify. Learn how Kit's API, OAuth, and App Store support creators from small to large. Fix bugs and support escalations in the apps you now own. Learn how Kit's coding agent works with the AI Developer Experience squad.</p>\n</li>\n<li>\n<p><strong>First Three Months:</strong> Adapt Kit's coding agent to build your first apps and maintain existing ones. Give it the context, guardrails, and evals it needs. Turn what you learn into shared pieces every app can use, like a reusable load test, infrastructure automation, and app manifests. Write runbooks that let others work on any app. Drive each app's maintenance toward zero human time with the coding agent.</p>\n</li>\n<li>\n<p><strong>First Six Months:</strong> Ship new apps at a steady pace. Take over the rest of the app catalog and apply the coding agent to its maintenance. Show that one engineer with agents can maintain many apps at high quality. Define the metrics and dashboards for agent-built apps: launches, reliability, time to fix, and revenue impact. Share how agents build and maintain our apps, for example in a Lunch &#x26; Learn.</p>\n</li>\n<li>\n<p><strong>First Year:</strong> Kit ships more high-quality apps, faster, and the coding agent handles more of the routine builds and fixes, with you steering the system. The legacy integration model is retired. You use catalog metrics to recommend where the Apps squad invests next. You and the AI Developer Experience squad improve the coding agent together, so other Kit engineers benefit too.</p>\n</li>\n</ul>\n<h2><strong>What will S.E.T. you up for success</strong></h2>\n<p><strong>Skills</strong></p>\n<ul>\n<li>\n<p>Expert in agentic AI development. You've built agent workflows that ship and maintain production code, with evals, guardrails, and human review.</p>\n</li>\n<li>\n<p>Strong in APIs, including OAuth, webhooks, and integrations with third-party platforms. Fluent in Ruby on Rails, or able to ramp into it fast. Full-stack, with React where an app needs it.</p>\n</li>\n<li>\n<p>Ship well-tested, performant, accessible code, whether you or an agent writes it. Set the quality bar and build the tests, evals, and reviews that hold agents to it.</p>\n</li>\n<li>\n<p>Set up dashboards, alerts, and load tests that find problems across many apps early.</p>\n</li>\n<li>\n<p>Measure each app's maintenance cost, and make the team's open capacity for new apps easy to see.</p>\n</li>\n<li>\n<p>Communicate clearly across Engineering, Product, Design, and Partnerships.</p>\n</li>\n<li>\n<p>Align others on goals, trade-offs, and success criteria without formal authority.</p>\n</li>\n</ul>\n<p><strong>Experiences</strong></p>\n<ul>\n<li>\n<p>Led a major cross-team initiative from ambiguous requirements to delivery, partnering with senior leaders across functions, with measurable business impact</p>\n</li>\n<li>\n<p>Built agents or tools that measurably improved how a team ships software, not only how much code it writes</p>\n</li>\n<li>\n<p>Took ownership of a codebase someone else built, with thin documentation, and made it maintainable</p>\n</li>\n<li>\n<p>Independently managed a large project, such as a migration or deprecation that required customers or partners to move</p>\n</li>\n</ul>\n<p><strong>Traits</strong></p>\n<ul>\n<li>\n<p>Create leverage, not only features. Invest in reusable systems that make your team and others faster.</p>\n</li>\n<li>\n<p>Judge AI work by outcomes, like launches and reliability, not by the volume of code or PRs. Share what works and what the risks are.</p>\n</li>\n<li>\n<p>Own everything you and your agents produce, from code to PR descriptions. Know the details well enough to stand behind every line, and don't leave reviewers or readers to do the work.</p>\n</li>\n<li>\n<p>Lead work without waiting for a formal role or permission.</p>\n</li>\n<li>\n<p>Make reversible product decisions on your own, and know when to pull in cross-functional stakeholders like Product, Design, Partnerships, and Support.</p>\n</li>\n<li>\n<p>Break big, ambiguous problems into steps that you and others can deliver.</p>\n</li>\n<li>\n<p>Write docs that let others work on any app, so the work doesn't depend on one person.</p>\n</li>\n<li>\n<p>Put creator outcomes ahead of features.</p>\n</li>\n<li>\n<p>Share work in progress and the reasons behind trade-offs. Give and ask for direct feedback.</p>\n</li>\n</ul>\n<p><strong>Nice to Haves</strong></p>\n<ul>\n<li>\n<p>You will stand out if you have:</p>\n<ul>\n<li>\n<p>Built AI tools that other developers use, such as MCP servers, agent skills, or eval suites</p>\n</li>\n<li>\n<p>Built integrations with creator-economy platforms</p>\n</li>\n<li>\n<p>Directed the work of contractors or an agency partner</p>\n</li>\n<li>\n<p>Shared your work through talks, blog posts, or open-source contributions</p>\n</li>\n</ul>\n</li>\n</ul>\n<h2><strong>What won't set you up for success</strong></h2>\n<ul>\n<li>\n<p>Needing established processes, full consensus, or permission before you move forward</p>\n</li>\n<li>\n<p>Wanting a large team of engineering peers on your own team from day one</p>\n</li>\n<li>\n<p>Preferring to stay heads-down in code over shaping what to build with Partnerships, Product, and Design</p>\n</li>\n<li>\n<p>Preferring greenfield work over inheriting and improving legacy code</p>\n</li>\n<li>\n<p>Building each app by hand when a shared system could serve many</p>\n</li>\n<li>\n<p>Measuring AI success by code volume instead of shipped, reliable apps</p>\n</li>\n<li>\n<p>Avoiding direct feedback, whether giving or receiving it</p>\n</li>\n</ul>\n<h2><strong>Working hours and location</strong></h2>\n<p>We're 100% remote with team members across the globe. We work mostly on East Coast time—so if you're based on the West Coast of the United States, Europe, or Asia, you might have a few early mornings or late evenings. We do our best to keep things reasonable, but a little time zone juggling comes with the territory.</p>\n<h2><strong>Compensation + perks + benefits</strong></h2>\n<p>Kit has standardized salaries based on position, no matter where you live. For this role, we’re hiring at our level P4 ($186,000/year). Level is determined based on experience and our interview process.</p>\n<h2><strong>Perks + benefits include:</strong></h2>\n<ul>\n<li>\n<p><a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7454911054947688448/\">Profit Sharing</a></p>\n</li>\n<li>\n<p>Kit equity</p>\n</li>\n<li>\n<p>401k with a 5% match</p>\n</li>\n<li>\n<p>We cover up to $2,280 per month toward medical premiums, with dental and vision premiums fully covered. We offer Health Insurance plans through Aetna</p>\n</li>\n<li>\n<p>$2,000 equipment allowance for your first two years, $1,000 budget every following two years. Company-provided laptops are issued to every Kit team member and are not included in the equipment budget</p>\n</li>\n<li>\n<p>Individual learning + development budget ($3,500/year)</p>\n</li>\n<li>\n<p>Creator meetup budget ($50/month) to connect with creators over coffee, lunch, or other in-person meetups</p>\n</li>\n<li>\n<p>Gender affirming benefits</p>\n</li>\n<li>\n<p>Childcare benefit up to $3,000 annually through JOON</p>\n</li>\n<li>\n<p>Twenty (20) days of paid time off during each year of employment</p>\n</li>\n<li>\n<p>Paid paid vacation: An after-tax bonus of $1,000 for taking five consecutive days of vacation where you’re fully unplugged from work</p>\n</li>\n<li>\n<p>Ten (10) paid holidays a year</p>\n</li>\n<li>\n<p>Two weeks of paid sick time each year, including mental health + well being days</p>\n</li>\n<li>\n<p>Twelve (12) weeks paid parental leave and flexible scheduling in your child’s first year</p>\n</li>\n<li>\n<p>Up to six weeks of paid bereavement leave, medical leave, and disaster after six months of employment, two weeks of each paid leave in your first six months</p>\n</li>\n<li>\n<p>Winter Break Closure: Kit closes for a week at the end of December, giving everyone a collective break to enjoy the holiday season. <em>Essential support services remain available, with teams coordinating to ensure coverage during this period</em></p>\n</li>\n<li>\n<p>Four-week, paid sabbatical after five years with the team</p>\n</li>\n<li>\n<p>Fantastic in-person or virtual retreats with the team twice a year</p>\n</li>\n</ul>\n<h2><strong>How to apply</strong></h2>\n<p>We usually receive a large number of applications, and our goal is to follow up with you within two weeks. You’ll hear from us either way. Here’s what you can expect from the rest of our hiring process:</p>\n<ol>\n<li>\n<p>Phone screen with our recruiter (30 min)</p>\n</li>\n<li>\n<p>Hiring manager interview (45 min)</p>\n</li>\n<li>\n<p>Take-home assignment</p>\n</li>\n<li>\n<p>Technical interview (75 min)</p>\n</li>\n<li>\n<p>Technical execution and leadership/collaboration interview (60 min)</p>\n</li>\n</ol>\n<p>We’ll keep you informed through every step. To get started, complete this application, including a cover letter and answers to the questions on the next page. We read every single application, and your cover letter and responses help put your experience into context.</p>\n<p><strong>Kit is an equal opportunity employer</strong></p>\n<p>We value diversity in all of its forms. Research tells us that applicants who are female or non-binary, as well as applicants who are people of color, are less likely to apply for roles they do not feel 100% qualified for. If you think you meet more than 50% of our requirements but fewer than 100% of them, please apply.</p>\n<p>We’re imperfect communicators, so think of our job postings as the starting point for discussion rather than proof that you shouldn’t apply.</p>\n<p>Kit does not discriminate on the basis of race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, sexual orientation, gender identity or any other reason prohibited by law in provision of employment opportunities and benefits.</p>\n<p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-software-engineer-ii-agentic-apps-kit</p>",
-      "posted_at": "2026-12-03T16:20:33+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "357697e3-5239-4db7-b3f6-0430e9a57d0a",
-      "title": "Sr. Software Engineer-1 (REMOTE)",
-      "url": "https://remotejobs.org/remote-jobs/sr-software-engineer-1-remote-instructure",
-      "apply_url": "https://remotejobs.org/remote-jobs/sr-software-engineer-1-remote-instructure",
-      "company": {
-        "name": "Instructure",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/b1baf375890f33b94a295c2228babc4ce7170ec4138257d5e5decdc61a947491.jpeg",
-        "website": "https://instructure.com",
-        "url": "https://remotejobs.org/companies/instructure"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "US-REMOTE",
-      "location_normalization": {
-        "raw": "US-REMOTE",
-        "input": {
-          "workArrangement": "remote"
-        },
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "remote",
-        "allowed_countries": [
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "worksite_countries": [
-          "US"
-        ],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "senior",
-        "role_family": "software-engineering",
-        "required_skills": [],
-        "mentioned_skills": [
-          "aws",
-          "nodejs",
-          "typescript"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": "4c1d17ad-80cc-4f21-862b-002882f3558d",
-      "direct_apply": null,
-      "description": "<p><strong>At Instructure</strong>, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers.<br>We do this by giving smart, creative, passionate people opportunities to create awesome. And that's where you come in:</p><p>We're looking for a senior full-stack engineer to lead development of modern web experiences and services used globally by educators and learners. You'll work across the stack from elegant, accessible UIs to resilient backend services, and you'll help us scale safely across regions and time zones. This person should be located in the US, and be able to travel on occasion to meet with other team members in person.</p><h2>What you will do:</h2><p>    - Design, build, and own production features in Node.js, TypeScript, and AWS.</p><p>    - Model data and ship performant Postgres queries (migrations, indexing, connection mgmt, query optimization).</p><p>    - Architect multiregion deployments: traffic routing, latency budgets, failover/DR, config &#x26; secrets, and rollout strategies.</p><p>    - Build for international audiences: i18n/l10n pipelines, time-zone correctness, and data residency considerations.</p><p>    - Instrument services with logs/metrics/traces (OpenTelemetry or similar) and drive incident ready observability.</p><p>    - Champion accessibility (WCAG aware UI), testing (unit/integration/e2e), CI/CD, and code reviews.</p><p>    - Mentor peers, collaborate with Product/Design, and contribute to technical direction.</p><h2>What you will need to know/have</h2><p>    - 5+ years of professional software engineering experience, including significant time in TypeScript and [Node.js](http://node.js/).</p><p>    - Product-oriented mindset, with the ability to create and iterate on both Greenfield features, and features that millions of learners rely on each day.</p><p>    - Strong Postgres chops (schema design, query tuning, migrations, understanding of transactions and isolation).</p><p>    - Security mindset (authN/Z, OAuth/OIDC, secrets, OWASP), plus familiarity with FERPA/GDPR implications in edtech.</p><p>    - Excellent communication, product sense, and a bias for shipping.</p><h2>It would be a bonus if you also had:</h2><p>    - Experience with building LMS tools, especially Canvas</p><p>    - A passion for continuing education and lifelong learning.</p><p><strong>Get in on all the awesome at Instructure!</strong></p><p>We offer competitive, meaningful benefits in every country where we operate. While they vary by location, here's a general idea of what you can expect:</p><ul><li><p>Competitive compensation, plus all full-time employees participate in our ownership program - because everyone should have a stake in our success.</p></li><li><p>Flexible work culture.  Our remote, hybrid and in-office collaboration spaces vary by role, team and location.</p></li><li><p>Generous time off, including local holidays and our annual “Dim the Lights” period in late December, when teams are encouraged to step back and recharge based on departmental needs.</p></li><li><p>Comprehensive wellness programs and mental health support</p></li><li><p>Learning and development resources, including professional development tools and tuition reimbursement, to support your growth</p></li><li><p>The technology and tools you need to do your best work </p></li><li><p>Motivosity employee recognition program</p></li><li><p>A culture rooted in inclusivity, support, and meaningful connection</p></li></ul><p>We believe in hiring great people and treating them right. The more diverse we are, the better our ideas and outcomes.</p><p>Instructure is an Equal Opportunity Employer. We comply with applicable employment and anti-discrimination laws in every country where we operate.</p><p>All employees must pass a background check as part of the hiring process. To help protect our teams and systems, we’ve implemented identity verification measures. Candidates may be asked to verify their legal name, current physical location, and provide a valid contact number and residential address, in accordance with local data privacy laws.</p><p>Any attempt to misrepresent personal or professional information will result in disqualification.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/sr-software-engineer-1-remote-instructure</p>",
-      "posted_at": "2026-12-03T14:52:08.254+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "8645bcae-f735-4379-add7-97e82bef64a1",
-      "title": "Engineering Team Lead",
-      "url": "https://remotejobs.org/remote-jobs/engineering-team-lead-aweber-19f4b0d4363245c5839af562688b19c3",
-      "apply_url": "https://remotejobs.org/remote-jobs/engineering-team-lead-aweber-19f4b0d4363245c5839af562688b19c3",
-      "company": {
-        "name": "AWeber",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/3f5b541020617179172f78a380997890d94489b222896c722c1824cd249a5125.webp",
-        "website": "https://aweber.com",
-        "url": "https://remotejobs.org/companies/aweber"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "USA",
-      "location_normalization": {
-        "raw": "USA",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "lead",
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [
-          "aws",
-          "javascript",
-          "python",
-          "react",
-          "typescript"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><strong>We're currently hiring for remote team members in the following states: DC, DE, GA, MA, MD, NC, NH, NJ, OH, PA, SC, UT, and VA.</strong></p><p>We're <a href=\"https://jobicy.com/company/aweber\">AWeber</a>, a remote‑first company that helps small businesses around the world form meaningful connections with their customers and grow their businesses using our marketing communication software. We are fanatical about small businesses and we hope you are too!</p><p>At AWeber, agentic development is core to how we build. Our engineers spend most of their time designing agents and agentic engineering systems, reviewing agent‑generated work for quality and correctness, and coordinating that work across the codebase. As an Engineering Team Lead, you build a small team of engineers who do exactly that into a high‑performing, healthy, well‑functioning group, and you lead them from inside the work.</p><p>This is a player‑coach role. You run 1:1s, grow careers, own hiring and reviews for your team, and own its delivery and quality bar. You also stay hands‑on: designing solutions, reviewing agent output on the risky paths, and shipping the hard parts yourself. We are not looking for someone who leaves the code behind. We are looking for the senior engineer other people already rely on, who leads and grows a team without losing their own hands on the keyboard. Your mission is to help a capable, curious group ship work the org can trust, move quickly without cutting corners, and consistently finish what they start.</p><p>On any given day, you could be found reviewing an agent‑generated pull request on a risky path and coaching the engineer on how they verified it, running a 1:1 that turns someone's recurring frustration into an owned initiative, interviewing a candidate and sharpening how your team evaluates new hires, pairing for an hour to unblock a stalled migration, deciding what comes off the plate so your team is not underwater, or carrying your team's priorities into a cross‑team engineering forum.</p><h2>You'll thrive as an Engineering Team Lead if you</h2><ul>\n<li>Lead from inside the work, stay hands‑on in the code, and measure success by your team's output and growth rather than your own.</li>\n<li>Have a bias to action, turning recurring problems into owned, dated, shipped solutions instead of letting good ideas recirculate.</li>\n<li>Treat verification and trust as the real throughput limit in an AI‑first org, and hold the line on quality without stalling momentum.</li>\n<li>Make people decisions and difficult trade‑offs with care, and own the outcomes.</li>\n<li>Establish standards and inspire others, not just through your own expertise but through mentorship and advocacy.</li>\n<li>Default to open, transparent communication, and adapt your message to engineers, peers, product partners, and leadership.</li>\n<li>Stay calm and steady when priorities compete, and keep your team oriented on what matters most.</li>\n<li>Stay a forever learner, and grow the people around you.</li>\n</ul><h2>Required skills and qualifications</h2><ul>\n<li>7+ years in hands‑on software engineering roles, with real depth on the backend (Python) or the front end (React, TypeScript, or modern JavaScript frameworks), and the judgment to review and improve both engineers' and agent‑generated code.</li>\n<li>1+ year in a technical lead, team lead, or hands‑on project management role, with a track record of mentoring and growing engineers. We are open to a strong first‑time people manager who has been a de facto lead.</li>\n<li>Experience owning a team's delivery: setting direction, breaking down ambiguous work, holding people accountable to commitments, and driving projects to done.</li>\n<li>Demonstrated ability to design solutions with AI development tools and coding assistants, and to raise a team's standard for reviewing agent‑generated work.</li>\n<li>Strong experience across our stack: Python, React, and TypeScript, plus databases, caching strategies, UNIX development tools, and deploying to AWS or other cloud infrastructure.</li>\n<li>Readiness to own the people work of a lead: performing reviews, interviewing and evaluating candidates, and developing careers.</li>\n<li>A track record of turning recurring problems into owned, shared solutions, and of managing projects cross‑functionally to deadline in a fast‑paced environment.</li>\n<li>Excellent written and verbal communication, with a proven ability to inspire and mentor engineers across experience levels.</li>\n</ul><h2>Preferred qualifications</h2><ul>\n<li>Experience leading delivery in a high‑volume agentic or AI‑assisted codebase, including the verification, trust, and code‑review challenges that come with it.</li>\n<li>Experience in a remote‑first, asynchronous engineering culture.</li>\n<li>Background in one of our domains: email or marketing SaaS, web platforms, backend services, or front‑end at scale.</li>\n<li>Familiarity with application monitoring, metrics, performance tuning, and scaling web applications, plus Test Driven Development, release management, and QA practices you can champion across a team.</li>\n<li>Experience with vendor relationship management for software, services, or external consultants.</li>\n<li>A record of developing others' AI and agentic capability through working sessions, documentation, or reusable patterns.</li>\n<li>Experience running a team through a migration or platform shift without stalling delivery, and an understanding of open source contribution and licensing.</li>\n</ul><p><strong>AWeber Benefits</strong></p><ul>\n<li>100% Remote - <a href=\"https://blog.aweber.com/culture/not-going-back-to-the-office.htm\">we're not going back to the office and here's why</a>.</li>\n<li>Strong culture that supports flexibility, entrepreneurialism, and collaboration. Think we should be doing something different? Share your feedback! We’re looking for you to add your AWesomeness to our culture.</li>\n<li>We have some other pretty cool benefits to make your life easier:</li>\n<ul>\n<li>100% Company Paid PPO medical, dental, vision insurance (spousal and domestic partner benefits available).</li>\n<li>4-7 weeks of paid time off and holidays (based on tenure).</li>\n<li>4 week paid sabbatical (based on tenure).</li>\n<li>401K retirement plan with 4% company match.</li>\n<li>Company Profit Share.</li>\n<li>Home office equipment and internet stipend.</li>\n<li>Tuition reimbursement, conferences, and learning opportunities.</li>\n<li>Gym Memberships Reimbursement. </li>\n<li>Company Paid Short Term Disability Insurance.</li>\n<li>Company Paid Life Insurance.</li>\n<li>Additional Supplemental Benefits (Long Term Disability, Critical Illness, and Additional Life Insurance).</li>\n</ul>\n</ul><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/engineering-team-lead-aweber-19f4b0d4363245c5839af562688b19c3</p>",
-      "posted_at": "2026-12-03T13:41:47+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "2d8565b4-9afe-443c-85fb-1ae19c9072b5",
-      "title": "Senior CloudOps Engineer (Network Engineer)",
-      "url": "https://remotejobs.org/remote-jobs/senior-cloudops-engineer-network-engineer-wrike",
-      "apply_url": "https://remotejobs.org/remote-jobs/senior-cloudops-engineer-network-engineer-wrike",
-      "company": {
-        "name": "Wrike",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/ad2ddb7d312c103a38fa1ad876d97851ebb6bfc28db3fb15eaf1b4babcf26171.webp",
-        "website": "https://wrike.com",
-        "url": "https://remotejobs.org/companies/wrike"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Estonia - Remote",
-      "location_normalization": {
-        "raw": "Estonia - Remote",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "remote",
-        "allowed_countries": [
-          "EE"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "senior",
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [
-          "aws",
-          "kubernetes",
-          "python",
-          "terraform"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": "4759123005",
-      "direct_apply": null,
-      "description": "<p>Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.</p>\n<p>Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.</p>\n<p><strong>Our vision:  </strong>A world where everyone is free to focus on their most purposeful work, together. </p>\n<h2><strong>About the Role:</strong></h2>\n<p>As a CloudOps Engineer at Wrike, you have advanced skills in supporting cloud and on-prem data center infrastructure with security in mind. You know how to work with containers, networking, monitoring, automation, and debugging a reasonably complex infrastructure. You feel comfortable defining your own work based on the team OKRs. You can also help others do so when necessary. You are used to proposing meaningful improvements to the existing infrastructure in alignment with architects and tech leads, and you can drive the execution</p>\n<p>In this specific role, you will take ownership of the design, implementation, and lifecycle management of our <strong>Network Infrastructure</strong> across hybrid environments. You bring deep, hands-on expertise in architecting resilient network topologies, configuring core routing and switching, managing firewalls, and securing connectivity between cloud providers and on-premise data centers.</p>\n<h2>Your Impact: </h2>\n<ul>\n<li>Keep our infrastructure and company information safe with reliable network security</li>\n<li>Keep our services running smoothly and fast for users around the clock</li>\n<li>Managing the Wrike product infrastructure</li>\n<li>Implementing reliable solutions to ensure a product uptime SLA of 99.9%</li>\n<li>Working with GCP, AWS and other cloud providers in the IaC paradigm</li>\n<li>Introducing and supporting new infrastructure services</li>\n<li>Actively participating in incident response and management, including on-call duties</li>\n<li>Developing and maintaining professional connections within and outside of the team</li>\n</ul>\n<h2>Your Qualifications: </h2>\n<ul>\n<li>Juniper/Cisco devices underlying network infra</li>\n<li>Kubernetes and ArgoCD</li>\n<li>Nginx, HAproxy and Istio for load balancing</li>\n<li>GCP, AWS and Cloudflare are our main cloud providers</li>\n<li>Puppet, Ansible and Terraform for defining everything as a code</li>\n<li>Python to automate everything</li>\n<li>Prometheus (VictoriaMetrics) and Zabbix for monitoring</li>\n<li>Graylog, Logstash, Fluentd for logging</li>\n<li>Jenkins and Gitlab-CI for building pipelines</li>\n<li>Upper Intermediate English skills</li>\n</ul>\n<h2>Standout Qualities: </h2>\n<ul>\n<li>Experience with working with enterprise-grade infrastructure and SaaS solutions</li>\n<li>Profound knowledge of network technologies, data transmission protocols, network architecture, and equipment</li>\n<li>Experience working with BGP, OSPF, EVPN, STP, IPsec protocols</li>\n<li>Familiarity with Linux, iptables, Nginx, HAproxy, and keepalive</li>\n<li>Understanding of information security principles and the ability to apply them to network architecture</li>\n<li>Sufficient scripting skills in Python/Bash or other scripting languages</li>\n<li>Strong analytical abilities and problem-solving skills</li>\n</ul>\n<h2>Team Dynamics: </h2>\n<ul>\n<li>Your manager will be Dmitrii Vlasov, SysOps Team Lead </li>\n<li>We have two dozen folks in the SysOps Department, consisting of four teams distributed in Prague, Nicosia, Rennes and Tallinn</li>\n</ul>\n<h2>Our Work Style:</h2>\n<ul>\n<li>Scrum based processes (daily standups, biweekly plannings, quarterly plannings)</li>\n<li>Hybrid mode (1-2 days per week)</li>\n<li><strong>On-call shifts in production and development environments</strong></li>\n</ul>\n<h2>What’s Next?</h2>\n<ul>\n<li>Introduction Call with a Recruiter</li>\n<li>Technical interview</li>\n<li>Cultural interview</li>\n</ul>\n<h2><strong>Benefits &#x26; Perks:</strong></h2>\n<ul>\n<li>28 calendar days of paid vacation</li>\n<li>Sick Leave Compensation (5 Paid Uncertified Sick Days)</li>\n<li>Parental Leave: 18 Weeks Maternity / 4 Week Paternity </li>\n<li>2 Volunteer Days</li>\n<li>Health Insurance (Employees + Dependents)</li>\n<li>Life Insurance Plan</li>\n<li>Utility Allowance (30 EUR/month, subject to taxation)</li>\n<li>Fitness Plan (800 EUR/year)</li>\n<li>Full-remote &#x26; On-demand access to Co-working space</li>\n</ul>\n<p>Your recruitment buddy will be <a href=\"https://www.linkedin.com/in/alexandravorobyova/\">Alexandra Vorobyova</a>, Lead Recruiter.<br>\n<br>\n<br>\n#LI-AV1</p>\n<h2><strong>Who Is Wrike and Our Culture</strong></h2>\n<p>We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.</p>\n<p><strong>Hybrid work mode</strong></p>\n<p>Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.</p>\n<p>While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.</p>\n<h3><strong>Our persona </strong></h3>\n<p><strong>💡  Smart:</strong> We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.</p>\n<p><strong>💚  Dedicated: </strong>We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!</p>\n<p><strong>🤗  Approachable:</strong> We're friendly, easy to get along with, considerate, and helpful. </p>\n<h3><strong>Our culture and Values </strong></h3>\n<p><strong>🤩 Customer-Focused</strong></p>\n<p><strong>We care about our customers. </strong>We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.</p>\n<p><strong>🤝 Collaborative</strong></p>\n<p><strong>We work as one and win together, </strong>each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.</p>\n<p><strong>🎨 Creative</strong></p>\n<p><strong>We strive to succeed through continuous innovation. </strong>It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions. </p>\n<p><strong>💪 Committed</strong></p>\n<p><strong>We believe in ownership at all levels of the organization, </strong>by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.</p>\n<p>Check out our <a href=\"https://www.linkedin.com/company/wrike/life/3fd588bf-73e8-47be-9b0a-1933d404ea88/\">LinkedIn Life Page</a>, <a href=\"https://www.wrike.com/wrike-company-culture/\">Company culture page</a>, <a href=\"https://www.instagram.com/wriketeam\">Instagram</a>, <a href=\"https://www.wrike.com/wrike-engineering/\">Wrike Engineering Team</a>, <a href=\"https://medium.com/wriketechclub\">Medium</a>, <a href=\"https://www.meetup.com/WrikeTechClub/?_cookie-check=wtgfN9ARYGPSGd3e\">Meetup.com</a>, <a href=\"https://www.youtube.com/c/wriketechclub\">Youtube</a> for a feel for what life is like at Wrike. </p>\n<p><a href=\"https://www.glassdoor.com/Overview/Working-at-Wrike-EI_IE420969.11,16.htm\">Check us out on Glassdoor.</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-cloudops-engineer-network-engineer-wrike</p>",
-      "posted_at": "2026-12-03T09:48:31+00:00",
       "is_translated": false,
       "original_language": null
     },
