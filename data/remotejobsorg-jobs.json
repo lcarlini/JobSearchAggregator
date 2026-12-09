@@ -1,7 +1,148 @@
 {
-  "generatedAt": "2026-12-08T17:47:17.112Z",
+  "generatedAt": "2026-12-09T03:19:09.097Z",
   "count": 150,
   "data": [
+    {
+      "id": "a01d5407-167c-4c4f-a810-ddc446fb7920",
+      "title": "Field Engineering Platform & Automation Architect, Principal",
+      "url": "https://remotejobs.org/remote-jobs/field-engineering-platform-automation-architect-principal-matillion",
+      "apply_url": "https://remotejobs.org/remote-jobs/field-engineering-platform-automation-architect-principal-matillion",
+      "company": {
+        "name": "Matillion",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/e9854889da296cac67a8749247a045adafbd59e5a4564d1f20fec201b51f1899.png",
+        "website": "https://matillion.com",
+        "url": "https://remotejobs.org/companies/matillion"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Denver, CO",
+      "location_normalization": {
+        "raw": "Denver, CO",
+        "input": {
+          "workArrangement": "remote"
+        },
+        "scope": "unknown",
+        "status": "unknown",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [
+          "co",
+          "denver"
+        ],
+        "work_arrangement": "remote",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "US"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": "principal",
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [
+          "aws",
+          "golang",
+          "python",
+          "sql",
+          "terraform"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "ff8f175a-6963-40a1-af99-63cd7a7cc598",
+      "direct_apply": null,
+      "description": "<p><strong>Are you ready to shape the future of data?</strong></p>\n<p>Matillion is the company behind <a href=\"https://www.maia.ai/\">Maia</a>, the AI Data Automation platform.<br>\n<br>\nIn the AI economy, demand for data is exploding. Manual data engineering can’t keep up. Maia fixes that by combining 15 years of data expertise with agentic AI to eliminate the manual work that slows data teams down. Organisations like Cisco, DocuSign, and Slack are already using it to deliver real business impact, faster.</p>\n<p>We started in Manchester and now we’re global - with teams across the UK, US and India.</p>\n<p>We are driven, curious, energetic people who move fast, think big and hold ourselves to a high standard. We’re here to make a dent in the universe bigger than ourselves. And we’re looking for people who want to be part of it.</p>\n<p dir=\"ltr\"><strong>About the role</strong></p>\n<p dir=\"ltr\">Every Matillion demo, workshop and proof of concept runs on infrastructure someone has to architect and own. This role is that someone. You'll design and run the cloud and data-platform footprint behind Field Engineering, build the automation that lets every Solutions Architect deliver a polished demo without learning the plumbing, and step in on strategic accounts when the technical problem gets hard.</p>\n<p dir=\"ltr\">This is a hands-on Solutions Architect role with a platform-engineering core. Most of your time goes to engineering and architecture, with the rest spent alongside customers and the technical field team. You might be an SA or SE with deep cloud and platform skills, or a platform engineer who enjoys customer work.</p>\n<h2>What you'll do</h2>\n<p dir=\"ltr\"><em>Architect and own the platform</em></p>\n<ul>\n<li>Design and administer the team's AWS, Azure and GCP environments, including security posture, access controls and hardening.</li>\n<li>Run our Snowflake, Databricks, Redshift and BigQuery environments, and architect new demo environments as platforms and features launch.</li>\n<li>Manage the user lifecycle across clouds and data platforms, and own spend: monitor, forecast and keep budgets under control.</li>\n<li>Partner with IT and Security on reviews, access policy and provisioning gaps.</li>\n</ul>\n<p dir=\"ltr\"><em>Build the automation</em></p>\n<ul>\n<li>Own and extend the framework that stands up workshop and demo environments (Snowflake and Maia Foundation), including bulk provisioning of 100+ seats across Matillion Labs US/EU and persona-based workshops.</li>\n<li>Develop the FE Command Center (Streamlit hosted in Snowflake, with Okta authentication and role-based access) and the n8n workflows behind it.</li>\n<li>Build the framework for personalized, prospect-specific demo content, and keep demo \"knowledge layers\" current (SAP, Workday, ServiceNow, Oracle EBS, Dynamics 365).</li>\n<li>Use Claude, Maia agents and MCP integrations to automate infrastructure and enablement work.</li>\n<li>Treat automation as shipped software: versioned, tested and documented so others can extend it.</li>\n</ul>\n<p dir=\"ltr\"><em>Work with customers and the field</em></p>\n<ul>\n<li>Be the escalation point for complex infrastructure, connectivity and architecture issues: Oracle RAC/SCAN, SAP, MongoDB, CDC and streaming internals (LogMiner, Debezium, JDBC), cloud networking and security.</li>\n<li>Lead technical investigations such as cost and credit forensics, environment health checks and security reviews, and build the environments behind proofs of concept. Write the root-cause analyses and raise reproducible defects with Product and Engineering.</li>\n<li>Run workshops and author demo content for flagship events like Snowflake Summit, turning new product features into demo-ready material quickly.</li>\n<li>Enable Solutions Architects and Partner Solutions Architects with environments, templates, reference pipelines and runbooks. Mentor on solution design and data engineering practice, teach new capabilities (like Git integration and CI/CD with DataOps), and be the go-to for sellers' technical questions.</li>\n</ul>\n<h2>What you bring</h2>\n<ul>\n<li>7+ years in solutions architecture, sales engineering, data engineering or cloud/platform engineering, with customer-facing experience.</li>\n<li>Hands-on administration of at least two of AWS, Azure and GCP (IAM, networking, security groups, cost management).</li>\n<li>Working knowledge of two or more of Snowflake, Databricks, Redshift and BigQuery, including account and user administration.</li>\n<li>Experience building internal automation: Python and SQL at minimum, plus workflow tools (n8n or similar) and lightweight apps (Streamlit or similar).</li>\n<li>Strong data engineering foundations: dimensional modeling, ELT/ETL design, CDC concepts, data quality.</li>\n<li>Experience with identity and access concepts (Okta/SSO, RBAC) and working with IT and Security teams.</li>\n<li>Comfort presenting and teaching, live and in writing, including clear incident and root-cause write-ups.</li>\n</ul>\n<p dir=\"ltr\"><em>Strongly preferred</em></p>\n<ul>\n<li>Infrastructure-as-code and CI/CD (Terraform or similar, Git-based workflows)</li>\n<li>Applying LLMs and agents to real operational workflows (MCP, prompt and agent design, testing AI automation)</li>\n<li>Matillion or comparable data integration experience</li>\n<li>Oracle, SAP or other enterprise source systems, and replication tooling like Debezium</li>\n<li>Conference or community speaking</li>\n</ul>\n<p>At Matillion, we are committed to providing compensation in line with market standards based on the role, job family, job level, and country. This role’s estimated annual salary range is $138,824 - $208,236. Because this role is eligible for variable pay in the form of sales commissions, your total annual on-target annual earnings will be between $198,320 - $297,480. The final salary will be based on your relevant skills, experience, and qualifications demonstrated in the hiring process.</p>\n<p><strong>More about Matillion</strong></p>\n<p>We operate a flexible working culture that promotes work-life balance, with benefits including:</p>\n<ul>\n<li>Company Equity</li>\n<li>25 days PTO</li>\n<li>5 days paid volunteering leave</li>\n<li>Health Insurance</li>\n<li>Life Insurance</li>\n<li>Access to mental health support</li>\n<li>401k</li>\n</ul>\n<p><strong>Your Safety</strong></p>\n<p>Matillion recruiters will only contact you from @matillion.com email addresses. We occasionally work with trusted recruiting partners; they will always tell you they are working on our behalf. We will never ask for money, fees, or bank details at any point in the hiring process. If something feels off, trust that instinct. Don't click any links. Go straight to <a href=\"https://matillion.com/careers\">matillion.com/careers</a> to verify open roles or reach us at <a href=\"mailto:talent@matillion.com\">talent@matillion.com</a>.</p>\n<p><strong>Want to know more?</strong></p>\n<p>Don't tick every box? Apply anyway. We hire for potential, not just experience. A member of our Talent Acquisition team will be in touch.<br>\n<br>\nCannot find a suitable role right now? We still want to hear from you. Drop us a line at <a href=\"mailto:talent@matillion.com\">talent@matillion.com.</a></p>\n<p>Find out more about life on #TeamGreen <a href=\"https://www.matillion.com/careers\">here</a>. </p>\n<p><em>Matillion is an equal opportunity employer. We celebrate diversity and we are committed to creating an inclusive environment for all of our team. Matillion prohibits discrimination and harassment of any type. Matillion does not discriminate on the basis of race, colour, religion, age, sex, national origin, disability status, genetics, sexual orientation, gender identity or expression, or any other characteristic protected by law. </em></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/field-engineering-platform-automation-architect-principal-matillion</p>",
+      "posted_at": "2026-12-08T17:22:22.677+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "245f246c-7707-4a63-b795-0770c870f6c5",
+      "title": "NAS Migration Engineer",
+      "url": "https://remotejobs.org/remote-jobs/nas-migration-engineer-qualysoft",
+      "apply_url": "https://remotejobs.org/remote-jobs/nas-migration-engineer-qualysoft",
+      "company": {
+        "name": "Qualysoft",
+        "logo_url": null,
+        "website": "https://qualysoft.com",
+        "url": "https://remotejobs.org/companies/qualysoft"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Budapest",
+      "location_normalization": {
+        "raw": "Budapest",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "HU"
+        ],
+        "allowed_subdivisions": [
+          "HU-BU"
+        ],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "unknown",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "06c3cd8a-2991-4257-ba6a-420b45221587",
+      "direct_apply": null,
+      "description": "<p>Founded in 1999 in Vienna, the Qualysoft Group is a manufacturer-independent IT consulting and services company, which successfully provides support for its international customers with the aim of boosting their competitiveness and economic efficiency through innovative IT solutions.</p>\n<p>Its focus is on financial services providers, telecommunications companies, the automotive industry and energy service providers. Over 400 employees in 6 subsidiaries work together to ensure state of the art solutions for our clients.</p>\n<p>We are looking for new colleagues in Qualysoft teams for diverse projects providing continuous learning opportunities. Our common goal is to provide honesty, development and a stable background while getting to know the latest technologies. We are waiting for your application for the position below!</p>\n<h3><strong>About the Role: </strong></h3>\n<p>We are looking for an experienced NAS Migration Engineer to join a global infrastructure migration team. The role focuses on leading and executing NAS storage migrations as part of a large-scale storage infrastructure refresh.</p>\n<p>This is a hands-on technical position combining strong NetApp and UNIX/Linux expertise with migration planning, troubleshooting and technical team coordination. Migration activities typically take place every two weeks, with occasional weekend execution windows to minimize business disruption.</p>\n<h2>Responsibilities:</h2>\n<ul>\n<li>Lead the technical execution of NAS migrations, including planning, preparation and cutover activities.</li>\n<li>Analyse migration scope, identify dependencies and ensure all prerequisites are completed before migration.</li>\n<li>Perform pre- and post-migration checks, validate results and coordinate the resolution of outstanding issues.</li>\n<li>Provide technical direction and support to a small offshore engineering team.</li>\n<li>Troubleshoot NetApp and UNIX/Linux-related issues, analyse logs and act as the technical escalation point.</li>\n<li>Maintain and improve migration runbooks and Bash scripts to automate routine tasks and reporting.</li>\n<li>Coordinate change approvals, stakeholder communications and migration schedules.</li>\n<li>Maintain close collaboration with Storage Engineering and Storage Operations teams to ensure smooth handovers.</li>\n</ul>\n<h2>Requirements:</h2>\n<ul>\n<li>Strong hands-on experience administering NetApp NAS environments.</li>\n<li>Solid knowledge of NFS, including mount configuration, share access and permissions troubleshooting.</li>\n<li>Familiarity with SMB/DFS access and file-sharing environments.</li>\n<li>Strong UNIX/Linux administration and troubleshooting skills.</li>\n<li>Good Bash scripting skills, including script development and automation.</li>\n<li>Previous experience with storage or large-scale infrastructure migrations.</li>\n<li>Experience working in a structured, change-controlled enterprise environment.</li>\n<li>Ability to provide technical leadership, coordinate tasks and support a distributed engineering team.</li>\n<li>Strong communication and stakeholder management skills.</li>\n<li>Willingness to provide on-call coverage one weekend per month.</li>\n</ul>\n<h2>Advantages:</h2>\n<ul>\n<li>Experience with SAN, GPFS or ECS environments.</li>\n<li>Exposure to both file-based and block-based migration approaches.</li>\n<li>Experience working with globally distributed teams across different time zones.</li>\n<li>Proficiency in Microsoft Excel for migration scope analysis, tracking and reporting.</li>\n</ul>\n<p><strong>Why we think you will love working here:</strong></p>\n<p>With us you count as a person, our doors are always open.</p>\n<p>We live the Qualysoft Team Spirit and stand for transparency!</p>\n<p>Fresh wind and new ideas are welcome, because standstill is a foreign word at Qualysoft.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/nas-migration-engineer-qualysoft</p>",
+      "posted_at": "2026-12-08T14:28:23.291+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
     {
       "id": "26ef7014-b0a8-48f5-a516-a7155182cf43",
       "title": "CRM Practice Lead",
@@ -1338,6 +1479,84 @@
       "direct_apply": null,
       "description": "<p>Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.</p>\n<p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p>\n<p><strong>Role</strong><br>\nWe are looking for a Senior Security Automation Engineer, AI &#x26; Business Processes to join our team. This is a remote within the US role, reporting to the VP, Information Security Engineering in the Corporate Security department. As a senior contributor, you will design, build, and maintain AI-driven automation that streamlines security business processes across Corporate Security. You will partner with process owners to reduce manual effort, shorten cycle times, and improve consistency.</p>\n<p><strong>What you’ll do (Role Expectations)</strong></p>\n<ul>\n<li>Design, build, and maintain AI-driven automations for corporate security business processes, including intake, assessments, approvals, evidence collection, and reporting</li>\n<li>Partner with process owners to map current workflows, identify and prioritize automation opportunities, and measure results in hours saved, cycle time, and quality</li>\n<li>Deliver automations end to end in Corporate Security domains areas, such as Supply Chain Risk Management, Exception Management, Risk Assessments, approval workflows, evidence collection, and reporting</li>\n<li>Integrate AI agents and LLM-based workflows with security, risk, procurement, and ticketing systems through APIs and orchestration platforms</li>\n<li>Build guardrails into every automation, including human review points, output validation, access controls, and documentation, so results are accurate, auditable, and secure</li>\n</ul>\n<p><strong>Who You Are (Success Profile)</strong></p>\n<ul>\n<li>You thrive in ambiguity, comfortably charting a path forward in dynamic environments and viewing ambiguity as an opportunity to build meaningful and impactful solutions.</li>\n<li>You act like an owner, pairing high-level strategy with hands-on execution and operating with deep integrity to deliver high-quality outcomes.</li>\n<li>You are a problem-solver who is energized by complex challenges and actively seeks out solutions, knowing that tackling the hardest problems delivers the most significant impact.</li>\n<li>You are a high-trust collaborator, cultivating trust through candid, respectful feedback and dedicated partnership for the collective team.</li>\n<li>You are driven by innovation, guided by a deep technical curiosity to continuously seek scalable, secure, and modern ways to accelerate transformation through technology.</li>\n</ul>\n<p><strong>What We’re Looking for (Minimum Qualifications)</strong></p>\n<ul>\n<li>Hands-on experience building AI solutions, such as LLM-based workflows, AI agents, and prompt engineering, beyond general familiarity with AI</li>\n<li>6+ years of experience in security engineering, security automation, GRC engineering, or a related field, including automation you delivered into production and maintained</li>\n<li>Working knowledge of corporate security business processes, such as risk assessments, exception handling, or supplier security reviews, sufficient to turn them into automated workflows</li>\n<li>Hands-on experience building automation with Python or a similar language, workflow or orchestration platforms, and API integrations</li>\n<li>Strong communication skills, with a record of working with process owners across security, and cross-functional teams to define requirements and report measurable outcomes</li>\n</ul>\n<p><strong>What Will Make You Stand Out (Preferred Qualifications)</strong></p>\n<ul>\n<li>Proven ability to leverage AI technologies and workflows to drive measurable operational efficiency</li>\n<li>Experience automating a security risk or compliance program at enterprise scale, such as a supply chain risk management program</li>\n<li>Experience building on GRC, risk management, or enterprise workflow platforms in a large organization</li>\n<li>Experience securing AI systems, including defenses against prompt injection, safe handling of sensitive data, and evaluation of model output quality</li>\n</ul>\n<p>#LI-AJ1 #LI-Remote</p>\n<p>Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.</p>\n<p>The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.</p>\n<p>Base Pay Range</p>\n<p>$134,000—$167,500 USD</p>\n<p>At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p>\n<p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p>\n<ul>\n<li>Various health plans</li>\n<li>Time off plans for vacation and sick time</li>\n<li>Parental leave options</li>\n<li>Retirement options</li>\n<li>Education reimbursement</li>\n<li>In-office perks, and more!</li>\n</ul>\n<p>Learn more about Zscaler's hybrid working model and benefits <a href=\"https://www.zscaler.com/candidate-resource-hub\">here</a>.</p>\n<p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p>\n<p>Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf\"><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p>\n<p>Pay Transparency</p>\n<p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p>\n<p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-security-automation-engineer-ai-business-processes-zscaler</p>",
       "posted_at": "2026-12-07T22:13:04+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "dcf0a74b-b38c-4ffd-8a92-6089b3f67860",
+      "title": "[Job - 32939] Software/System Architect, Mexico City (Ciudad de Mexico)",
+      "url": "https://remotejobs.org/remote-jobs/job-32939-softwaresystem-architect-mexico-city-ciudad-de-mexico-ciampt",
+      "apply_url": "https://remotejobs.org/remote-jobs/job-32939-softwaresystem-architect-mexico-city-ciudad-de-mexico-ciampt",
+      "company": {
+        "name": "Ci&amp;t",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/015d00bac444f562bc70e5ae52df8dd08878aad513823426dee265b15da0ccf0.png",
+        "website": "https://ciandt.com",
+        "url": "https://remotejobs.org/companies/ciampt"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Mexico City",
+      "location_normalization": {
+        "raw": "Mexico City",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "unknown",
+        "status": "unknown",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [
+          "mexico city"
+        ],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "MX"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [
+          "aws",
+          "kubernetes",
+          "terraform"
+        ],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": [
+          {
+            "text": "30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy",
+            "maximum_years": null,
+            "minimum_years": 30,
+            "classification": "mentioned"
+          }
+        ]
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "251cb26b-faf3-495f-842a-bc5b77ab39c2",
+      "direct_apply": null,
+      "description": "<p>At CI&#x26;T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.</p>\n<p>With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data &#x26; AI, Martech and Business strategy.</p>\n<p>We are 8,000 CI&#x26;Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.</p>\n<p>Join CI&#x26;T to help a global medical technology company design solutions that fit its enterprise architecture across Latin America. You'll be part of a regional IT architecture team, turning business needs into end-to-end technical solutions, guiding them through architecture governance and making sure what gets built matches what was approved.<br>\nThis role suits someone who enjoys connecting business goals with technology, works well with Enterprise Architecture and engineering teams, and can explain trade-offs clearly to both technical and business audiences.</p>\n<p><strong>The role requires occassional visits to the client's offices in Mexico City, potentially on a weekly basis. </strong></p>\n<p><strong>Responsibilities</strong><br>\n• Translate business requirements into technical requirements and architecture, defining how the components come together into an end-to-end solution.<br>\n• Lead solution design: application architecture, technology stack, integrations and required components.<br>\n• Keep solutions aligned with Enterprise Architecture, applying corporate principles, standards, reference architectures and the target architecture.<br>\n• Define or guide integration patterns (APIs, contracts, events and microservices) together with Integration Architecture and Engineering.<br>\n• Assess dependencies and impacts on other applications, platforms and programs.<br>\n• Look for reuse first: check existing capabilities, applications, platforms and patterns before introducing new components.<br>\n• Document architecture decisions and trade-offs, including risks, mitigations, non-functional requirements and implementation considerations.<br>\n• Take solutions through architecture governance: submit designs for review and approval, and seek formal approval when exceptions to standards are needed.<br>\n• Provide technical oversight during delivery, so the implementation stays consistent with the approved architecture and Enterprise Architecture standards.</p>\n<p><strong>Requirements</strong></p>\n<p>• Fluent English (written and spoken) and Spanish.<br>\n• Bachelor's degree in Computer Science, Software or Systems Engineering, or a related field, or equivalent experience.<br>\n• 5+ years in software engineering, cloud and architecture, with at least 2 years designing solutions as a Solution Architect or in a similar role in enterprise environments.<br>\n• Proven experience designing end-to-end solutions and turning business requirements into architecture.<br>\n• Experience working within Enterprise Architecture practices: principles, standards, reference and target architectures, and architecture review boards.<br>\n• Strong Microsoft Azure knowledge at design level: networking, identity and access (Entra ID, RBAC), compute, containers and platform services. Working knowledge of AWS.<br>\n• Solid knowledge of integration: REST APIs and API contracts (OpenAPI), API management, event-driven architecture and messaging, and microservices.<br>\n• Enough hands-on understanding of infrastructure as code (Terraform), containers and Kubernetes, container registries and CI/CD pipelines (GitLab, Bitbucket) to review designs and oversee delivery teams.<br>\n• Ability to define and document non-functional requirements: security, availability, performance, scalability, observability and cost.<br>\n• Clear architecture documentation: Architecture Decision Records (ADRs), C4/UML or ArchiMate diagrams, solution design documents.<br>\n• Experience giving technical oversight to delivery teams, including third-party vendors.<br>\n• Strong communication skills, with the ability to explain trade-offs to technical and business audiences.</p>\n<p>#LI-LO1</p>\n<p>Collaboration is our superpower, diversity unites us, and excellence is our standard. </p>\n<p>We value diverse identities and life experiences, fostering a diverse, inclusive, and safe work environment. We encourage applications from diverse and underrepresented groups to our job positions.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/job-32939-softwaresystem-architect-mexico-city-ciudad-de-mexico-ciampt</p>",
+      "posted_at": "2026-12-07T19:28:20.152+00:00",
       "is_translated": false,
       "original_language": null
     },
@@ -3298,231 +3517,6 @@
       "direct_apply": null,
       "description": "<p><strong>Headquarters:</strong> Remote, UK</p>\n<p>Veriforce is the fastest-growing SaaS-technology and services company in the global supply chain risk management market. We help industry-leading companies create and maintain operating cultures and work environments that optimize safety, promote sustainability, and foster collaboration across a broad spectrum of internal and external stakeholders. What separates Veriforce from the rest is our people. We hire growth-minded individuals that team well and continuously look for new, better ways of solving business challenges. If this sounds compelling, keep reading.<br>\n<br>\n<strong>The Role You'll Play</strong><br>\n<br>\nVeriforce is looking for an experienced full stack developer to help design and build applications for our SaaS platform. You'll join a growing team of talented front-end, back-end and DevOps engineers and help expand our software-as-a-service offerings.<br>\n<br>\n<strong>This is a primarily remote role. You'll come to our London office once a month to meet the team in person, take part in planning and collaboration sessions, and build strong working relationships with colleagues across the business.</strong></p>\n<h2>What that means day-to-day:</h2>\n<p>• Participate as a key member of a small, collaborative full-stack engineering team.<br>\n• Develop, maintain, and enhance applications using C# (.NET Core and .NET Framework).<br>\n• Design, develop, optimize, and support relational databases, including SQL Server, PostgreSQL, MySQL, and Azure SQL Database, ensuring scalability, performance, and reliability.<br>\n• Collaborate with the team to build and enhance microservices and RESTful APIs using C# and .NET Core, and user interfaces using React, Redux, TypeScript, and/or React Native.<br>\n• Utilize AI-assisted development tools, such as Microsoft Copilot and similar technologies, to improve development efficiency and code quality.<br>\n• Work within a Docker-based containerized environment.<br>\n• Embrace agile principles of transparency, collaboration, continuous improvement, and rapid iteration.<br>\n• Break complex features into manageable, reviewable, and deployable components.<br>\n• Communicate effectively with both technical and non-technical stakeholders.<br>\n• Investigate, diagnose, and resolve issues methodically and efficiently.<br>\n• Utilize modern software engineering tools and practices, including source control, project boards, package managers, build systems, command-line tooling, and API testing tools.<br>\n• Demonstrate a strong understanding of web and distributed systems concepts, including HTTP, REST, microservices architecture, and modern browser technologies.<br>\n• Conduct thoughtful code reviews and actively participate in peer review processes.<br>\n• Produce clean, maintainable, well-documented, and testable code.<br>\n• Develop and maintain meaningful automated tests to ensure application quality and reliability.<br>\n• Champion best practices related to APIs, cloud services, microservices, containerization, and AI-assisted development across the organization.</p>\n<h2>What you’ll need to be successful:</h2>\n<p>• Strong experience developing applications using C# (.NET Core and .NET Framework).<br>\n• Strong expertise with SQL Server, PostgreSQL, MySQL, and Azure SQL Database, including database design, query optimization, indexing strategies, performance tuning, and troubleshooting.<br>\n• Experience designing and building microservices and RESTful APIs using C# and .NET Core.<br>\n• Hands-on experience leveraging AI productivity and development tools in day-to-day work, such as Microsoft Copilot, GitHub Copilot, Claude, ChatGPT, or similar AI-assisted technologies.<br>\n• Strong front-end development experience with React, Redux, and TypeScript; exposure to React Native for mobile application development is an asset.</p>\n<h2>What you’ll get in return:</h2>\n<p>We want you to be able to do your best work here. We emphasize providing many ways to support our team to do their best work and below are some of the perks and benefits we offer:<br>\n <br>\n<strong>Personal Health &#x26; Wellbeing / Benefits</strong><br>\n<br>\n>🍼 Enhanced Parental Leave<br>\n<br>\n>🌴Generous annual leave, with the option to buy additional days<br>\n<br>\n>🏥 Healthcare Plan<br>\n<br>\n>💟 Annual Giving Day – an extra day to give back to yourself or your community<br>\n<br>\n>🚲 Cycle-to-work Scheme<br>\n<br>\n> 🚗 EV Salary Sacrifice Scheme<br>\n<br>\n<br>\n<strong>Future Planning</strong><br>\n<br>\n>💰Pension scheme with employer contributions<br>\n<br>\n>🧬 Life Assurance – 3X base salary<br>\n<br>\n>💸 Rewards Program – access to discounts and cashback <br>\n<br>\n>🏫 LinkedIn Learning License for upskilling &#x26; development<br>\n<br>\n<br>\n<strong>Embracing AI at Veriforce</strong><br>\n<br>\nAs part of our commitment to innovation and continuous improvement, we're actively embedding AI tools and ways of working across the business. We encourage all employees to explore how AI can enhance productivity, improve decision-making, streamline processes, and create value for our customers.<br>\n<br>\nThe effective adoption and use of AI will form part of role expectations and will be considered as part of regular objective reviews and performance conversations. We're looking for individuals who are curious, adaptable, and excited about leveraging technology to work smarter and drive better outcomes.<br>\n<br>\n<br>\n<strong>Interested but don’t feel you meet all the requirements?</strong><br>\n<br>\nOur recruitment team assesses and reviews all applications against the role and business needs. We believe in people having transferable and soft skills and want you to know that we do consider where an individual might not meet all the criteria, but have the aptitude and capability, nonetheless. Our priority is to ensure we set people up for success. We will make a final call based on our determining whether we can offer the necessary support to upskill or provide the developmental support needed for you to get the best out of this opportunity with us!<br>\n<br>\n<strong>Bring Your Whole Self to Work.</strong><br>\n<br>\nWe are proudly an equal-opportunity employer. We are committed to ensuring that no candidate is discriminated against because of gender identity and expression, race, disability, ethnicity, sexual orientation, age, colour, region, creed, national origin, or sex. We are dedicated to growing a diverse team while continuing to create an inclusive environment where everyone feels safe and empowered to be themselves.<br>\n<br>\n<strong>What you can expect if you apply:</strong></p>\n<ul>\n<li>A response to your application within 15 working days</li>\n<li>An interview process consisting of:</li>\n<li>An initial discovery call with the recruiter</li>\n<li>A first stage interview via Microsoft Teams </li>\n<li>Additional interview (likely face to face) with the stakeholders you’ll be working with closely in the role</li>\n<li>We’re keen to ensure our hiring process allows you to be at your best, so if you need us to make any adjustments, please just let us know.</li>\n</ul>\n<p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react?utm_source=rss&#x26;utm_medium=feed&#x26;utm_campaign=remote-full-stack-programming-jobs</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/software-developer-netcore-and-react-veriforce</p>",
       "posted_at": "2026-12-06T14:20:05+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "876ece1a-5e24-46a2-9b02-736740f4f4fa",
-      "title": "Forward Deployed Engineer",
-      "url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-intermedia",
-      "apply_url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-intermedia",
-      "company": {
-        "name": "Intermedia",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/bdfa1f0c779bb8f0bde6e1792433bd2efa3ef845cc33fc79892252468645d1d0.png",
-        "website": null,
-        "url": "https://remotejobs.org/companies/intermedia"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "USA Only",
-      "location_normalization": {
-        "raw": "USA Only",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [
-          "javascript",
-          "python"
-        ],
-        "preferred_skills": [
-          "aws"
-        ],
-        "experience_requirements": [
-          {
-            "text": "2+ years of hands-on experience",
-            "maximum_years": null,
-            "minimum_years": 2,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p>\n  <strong>Headquarters:</strong> United States\n</p><p><strong>About the Role<br></strong><br></p><p>Intermedia is looking for a Forward Deployed Engineer (FDE) to join our AI FDE team and help accelerate the adoption and business impact of AI across the organization.<br><br></p><p>In this role, you will work directly with business and technical teams to identify high-value opportunities for AI, rapidly prototype solutions, and help move successful concepts into production. You will operate at the intersection of business problems, AI technology, software engineering, and process transformation—turning ambiguous needs into practical solutions that deliver measurable value.<br><br></p><p>Unlike a traditional software engineering role, you will spend significant time embedded with stakeholders, understanding workflows and business challenges before determining how technology should solve them. You will combine technical skills with strong business judgment, moving quickly from discovery and experimentation to working prototypes and scalable solutions.<br><br></p><p>You will collaborate closely with AI Engineers, Data Scientists, Product, Security, Legal, IT, and operational leaders to ensure AI solutions are useful, scalable, secure, and aligned with Intermedia's standards for responsible AI.</p><h2>What you will be doing:</h2><ul><li>Partner directly with business teams to understand workflows, pain points, and opportunities where AI can improve productivity, customer experience, decision-making, or operational effectiveness.</li><li>Translate ambiguous business problems into clearly defined AI use cases, technical requirements, and executable solutions.</li><li>Rapidly prototype and develop AI-powered applications, workflows, integrations, and automations.</li><li>Build solutions using large language models (LLMs), APIs, prompt engineering, workflow automation, and lightweight software development.</li><li>Develop working prototypes using technologies such as Python, JavaScript, PowerShell, APIs, ChatGPT, and automation platforms.</li><li>Integrate AI capabilities with existing enterprise applications, data sources, APIs, and business workflows.</li><li>Design and implement prompt-based and LLM-powered solutions for use cases such as summarization, knowledge retrieval, content generation, workflow automation, and decision support.</li><li>Apply Retrieval-Augmented Generation (RAG) and related techniques where appropriate to connect AI applications with enterprise knowledge and data.</li><li>Conduct rapid experiments to determine technical feasibility, validate assumptions, and demonstrate business value before larger investments are made.</li><li>Partner with core AI and engineering teams to transition successful prototypes into scalable, production-ready solutions.</li><li>Evaluate AI tools, models, and technical approaches and recommend solutions based on effectiveness, scalability, security, cost, and business requirements.</li><li>Map existing workflows and redesign processes to take advantage of AI rather than simply automating inefficient processes.</li><li>Identify opportunities to reuse and scale successful AI solutions across teams, functions, and use cases.</li><li>Develop reusable components, templates, prompts, implementation patterns, and documentation that accelerate future AI deployments.</li><li>Test and evaluate AI outputs for accuracy, relevance, consistency, and appropriate behavior.</li><li>Gather user feedback and usage data to continuously improve deployed solutions.</li><li>Help business users understand the capabilities, limitations, and appropriate use of AI technologies.</li><li>Ensure solutions follow Intermedia standards for security, privacy, risk management, compliance, and responsible AI.</li><li>Document technical solutions, implementation decisions, lessons learned, and reusable best practices.</li><li>Stay current with emerging AI technologies and proactively identify opportunities to apply them to meaningful business problems.</li></ul><h2>What you will bring to the role:</h2><ul><li>2+ years of hands-on experience developing or implementing AI-powered solutions, including experience with generative AI or large language models.</li><li>Experience building applications, prototypes, automations, or workflows using modern AI technologies.</li><li>Strong proficiency in at least one programming or scripting language such as Python or JavaScript.</li><li>Hands-on experience working with LLMs and generative AI platforms or APIs.</li><li>Experience with prompt engineering and developing structured approaches for improving AI-generated outputs.</li><li>Understanding of APIs, data structures, integrations, and modern application architectures.</li><li>Ability to rapidly prototype technical solutions and iterate based on stakeholder and user feedback.</li><li>Demonstrated ability to understand complex business processes and translate business requirements into practical technical solutions.</li><li>Strong problem-solving skills and comfort working on ambiguous problems where the solution is not predetermined.</li><li>Ability to communicate technical concepts clearly to business stakeholders and business requirements clearly to technical teams.</li><li>Strong customer-service orientation and ability to build trusted relationships with stakeholders.</li><li>Ability to balance speed and experimentation with appropriate consideration for security, privacy, reliability, and scalability.</li><li>Experience working collaboratively across engineering, product, business, security, or other cross-functional teams.</li><li>Strong written communication and documentation skills.</li><li>Ability to manage multiple initiatives and priorities in a fast-paced environment.</li></ul><p>Bonus Skills</p><ul><li>Experience with Retrieval-Augmented Generation (RAG), embeddings, vector databases, semantic search, or enterprise knowledge systems.</li><li>Experience developing AI agents, agentic workflows, conversational AI, or AI assistants.</li><li>Familiarity with agentic AI concepts such as tool/function calling, orchestration, planning, memory, and multi-step workflows.</li><li>Experience integrating AI solutions with enterprise applications, APIs, databases, or SaaS platforms.</li><li>Experience with workflow automation technologies such as Power Automate, Azure Logic Apps, or similar platforms.</li><li>Experience with cloud platforms such as AWS or Azure.</li><li>Familiarity with Git, CI/CD, software development lifecycle practices, and modern development environments.</li><li>Experience evaluating LLM outputs and developing approaches for testing AI quality, reliability, and performance.</li><li>Familiarity with AI security, governance, privacy, responsible AI, or model-risk practices.</li><li>Experience with process improvement methodologies such as Lean or Six Sigma.</li><li>Experience working in SaaS, communications, contact center, or other enterprise technology environments.</li><li>Experience helping transition AI prototypes or proofs of concept into production solutions.</li><li>Experience creating reusable technical documentation, implementation guides, or self-service resources.</li></ul><h2>Diversity, Inclusion, and Equal Opportunity</h2><p>We hire, promote, and compensate employees based on their ability to perform their job responsibilities, without regard to race, color, creed, religion, sex, gender, marital status, national origin, ancestry, age, citizenship, physical or mental disability, sexual orientation, or any other basis protected by applicable law (collectively referred to in our Code of Conduct as “Protected Classes”). We do not tolerate employment discrimination in the workplace, and we are committed to making reasonable accommodations for identified disabilities or other limitations as required by all applicable laws. We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.</p><p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&#x26;utm_medium=feed&#x26;utm_campaign=remote-full-stack-programming-jobs</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/forward-deployed-engineer-intermedia</p>",
-      "posted_at": "2026-12-06T13:40:04+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "1667880d-829a-458b-8a71-be422773ecf4",
-      "title": "Senior Fullstack Software Developer",
-      "url": "https://remotejobs.org/remote-jobs/senior-fullstack-software-developer-intermedia",
-      "apply_url": "https://remotejobs.org/remote-jobs/senior-fullstack-software-developer-intermedia",
-      "company": {
-        "name": "Intermedia",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/bdfa1f0c779bb8f0bde6e1792433bd2efa3ef845cc33fc79892252468645d1d0.png",
-        "website": null,
-        "url": "https://remotejobs.org/companies/intermedia"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Europe Only",
-      "location_normalization": {
-        "raw": "Europe Only",
-        "input": {},
-        "scope": "restricted",
-        "status": "partial",
-        "regions": [
-          "europe"
-        ],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "senior",
-        "role_family": "software-engineering",
-        "required_skills": [],
-        "mentioned_skills": [
-          "angular",
-          "csharp",
-          "dotnet",
-          "javascript",
-          "nodejs",
-          "react",
-          "typescript"
-        ],
-        "preferred_skills": [
-          "aws"
-        ],
-        "experience_requirements": [
-          {
-            "text": "7+ years of experience",
-            "maximum_years": null,
-            "minimum_years": 7,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><strong>Headquarters:</strong> Portugal</p>\n<p><strong>About the Role</strong> </p>\n<p>Intermedia is looking for a talented <strong>Fullstack Developer</strong> to join our <strong>DevEngineering</strong> team. In this role you will deliver features end-to-end—building backend services that compute and expose live operational metrics, and frontend experiences that visualize those metrics in real time for contact center supervisors and leaders. This is a great match if you are a motivated self-starter who’s able to dig into complex code across the stack, collaborate closely with team members, and ship solutions that directly impact our business and its customers.</p>\n<p>While <strong>primarily remote</strong>, this role requires occasional visits to the office in Coimbra or in Aveiro. We plan to open an office in Porto in the future. This approach gives team members the flexibility to work remotely while also coming together in the office for collaboration and teamwork.</p>\n<h2>What You Will Be Doing:</h2>\n<ul>\n<li>Develop high-quality code that is scalable, readable, and adheres to company standards. </li>\n<li>Build and evolve frontend dashboards and backend APIs/services that support live updates and near-real-time data.</li>\n<li>Analyze and improve the efficiency, scalability, and stability of existing systems. </li>\n<li>Collaborate with stakeholders to define system requirements, integrate business logic, and refine technical solutions. </li>\n<li>Troubleshoot, debug, and upgrade existing software. </li>\n<li>Document development processes, code changes and other technical information.</li>\n</ul>\n<h2>What You Will Bring to the Role:</h2>\n<ul>\n<li>Bachelor’s Degree in Computer Science, or equivalent field and 7+ years of experience. </li>\n<li>Frontend experience with JavaScript/TypeScript technologies such as <strong>NodeJS, Angular/AngularJS, React</strong>, etc. </li>\n<li>Backend experience with <strong>.NET technologies</strong>, including <strong>C#</strong> and <strong>ASP.NET / ASP.NET Core</strong>.</li>\n<li>Excellent communication, presentation and written skills. </li>\n<li>A working understanding of Agile and some of its frameworks such as Scrum/SaFE/LeSS.</li>\n<li>Passion for coaching those with less experience in areas of need and view that as a great opportunity</li>\n</ul>\n<p><strong>Bonus Skills</strong></p>\n<ul>\n<li>Experience working on AI-powered products, assistants, virtual agents, or builder-style applications.</li>\n<li>Familiarity with design systems, component libraries, and highly reusable frontend platforms.</li>\n<li>Experience with cloud environments such as Azure or AWS in globally distributed products.</li>\n</ul>\n<h2>Diversity, Inclusion, and Equal Opportunity</h2>\n<p><em>We hire, promote, and compensate employees based on their ability to perform their job responsibilities, without regard to race, color, creed, religion, sex, gender, marital status, national origin, ancestry, age, citizenship, physical or mental disability, sexual orientation, or any other basis protected by applicable law (collectively referred to in our Code of Conduct as “Protected Classes”). We do not tolerate employment discrimination in the workplace, and we are committed to making reasonable accommodations for identified disabilities or other limitations as required by all applicable laws. We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status</em></p>\n<p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer?utm_source=rss&#x26;utm_medium=feed&#x26;utm_campaign=remote-full-stack-programming-jobs</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-fullstack-software-developer-intermedia</p>",
-      "posted_at": "2026-12-06T13:20:05+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "ab3e0204-cb08-4628-ac75-5e1d593601b0",
-      "title": "Senior Software Developer",
-      "url": "https://remotejobs.org/remote-jobs/senior-software-developer-karmak-inc",
-      "apply_url": "https://remotejobs.org/remote-jobs/senior-software-developer-karmak-inc",
-      "company": {
-        "name": "Karmak, Inc.",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/1d0819ea5e8859d1203d4e4f61f0ccfdd78c78434404b66bb02be21b62b14669.webp",
-        "website": null,
-        "url": "https://remotejobs.org/companies/karmak-inc"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "United States",
-      "location_normalization": {
-        "raw": "United States",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "senior",
-        "role_family": "software-engineering",
-        "required_skills": [],
-        "mentioned_skills": [
-          "csharp",
-          "dotnet"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "3-5 years of experience",
-            "maximum_years": 5,
-            "minimum_years": 3,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": 110000,
-      "salary_max": 130000,
-      "salary_text": "USD 110,000–130,000/year",
-      "salary_source_text": "USD 110000 - 130000",
-      "salary_currency": "USD",
-      "salary_period": "year",
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p>Ready to put your career in drive? At <strong>Karmak Inc.</strong>, we're powering the commercial transportation industry with smart tech and serious impact. From truck dealerships to service shops, our software helps keep the heavy-duty world running smoothly.</p>\n<p>If you're into innovative solutions, collaborative teams, and tech that makes a real difference-let's talk</p>\n<h2>Position Summary</h2>\n<p>Develop high quality software in a collaborative, Agile team environment. Mentor more junior team members and provide expert guidance and advice.</p>\n<h2>Essential Functions</h2>\n<ul>\n<li>Work on a collaborative mid-size team of Software Developers delivering consistent, high-quality software</li>\n<li>Create accurate, unambiguous designs for new computer software and/or updates to existing software</li>\n<li>Guide estimation of software development tasks</li>\n<li>Create efficient, high quality, readable code, unit tests, and documentation</li>\n<li>Proven ability to be accountable on roadmap deliverables within quality process and standards</li>\n<li>Diagnose and design system/software and performance issues</li>\n</ul>\n<h2>Knowledge, Skills and Abilities</h2>\n<ul>\n<li>Bachelor's Degree in Computer Science or equivalent, relevant experience</li>\n<li>3-5 years of experience building web-based VB.NET/C# .NET applications using Microsoft Visual Studio</li>\n<li>Experience in an Agile/Scrum environment a plus</li>\n<li>Experience building enterprise applications with WinForms</li>\n<li>Experience designing, developing, and deploying applications on the Microsoft Azure platform a plus</li>\n<li>Experience building applications for any of the following areas a plus: Point of Sale, Accounting, Inventory management, Sales management, Trucking or automotive service management, Customer Relationship Management</li>\n</ul>\n<p><strong><em>Karmak is committed to creating a diverse and inclusive work environment, and is an equal opportunity employer.</em></strong></p>\n<p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-software-developer-karmak-inc</p>",
-      "posted_at": "2026-12-06T13:01:55+00:00",
       "is_translated": false,
       "original_language": null
     },
@@ -6983,6 +6977,80 @@
       "original_language": null
     },
     {
+      "id": "ede2a8f4-5ca8-4c5d-a5c2-9239e5e35240",
+      "title": "BI Developer",
+      "url": "https://remotejobs.org/remote-jobs/bi-developer-qualysoft",
+      "apply_url": "https://remotejobs.org/remote-jobs/bi-developer-qualysoft",
+      "company": {
+        "name": "Qualysoft",
+        "logo_url": null,
+        "website": "https://qualysoft.com",
+        "url": "https://remotejobs.org/companies/qualysoft"
+      },
+      "category": {
+        "name": "Data Science",
+        "slug": "data-science"
+      },
+      "location": "Bucharest",
+      "location_normalization": {
+        "raw": "Bucharest",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "unknown",
+        "status": "unknown",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [
+          "bucharest"
+        ],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "RO"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": [
+          {
+            "text": "25 years of experience in software engineering, established in Vienna, Austria",
+            "maximum_years": null,
+            "minimum_years": 25,
+            "classification": "mentioned"
+          }
+        ]
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "0fb9225c-5eea-49f7-a258-010b88dab145",
+      "direct_apply": null,
+      "description": "<p><strong>About Qualysoft</strong></p>\n<p>·        25 years of experience in software engineering, established in Vienna, Austria</p>\n<p>·        Active in Romania since 2007, with office in central Bucharest (Bd. Iancu de Hunedoara 54B)</p>\n<p>·        Delivering End to End IT Consulting Services  - From Team Augmentation and Dedicated Teams to Custom Software Development </p>\n<p>·        We deliver scalable enterprise systems, intelligent automation frameworks, and digital transformation platforms</p>\n<p>·        Cross-industry experience by sustaining global players in BSFI (Banking, financial services and insurance), Telecom,Retail &#x26; E-commerce, Energy and Utilities, Automotive, Manufacturing, Logitics, High Tech</p>\n<p>·        Global Presence: Switzerland, Germany, Austria, Sweden, Hungary, Slovakia, Serbia, Romania, and Indonesia</p>\n<p>·        International team of 500+ software engineers</p>\n<p>·        Strategic partnerships: Microsoft Cloud Certified Partner, Tricentis Solutions Partner in Test Automation and Test Management, Creatio Exclusive Partner, Doxee Implementation Partner</p>\n<p>·        Powered by cutting-edge technologies: AI, Data &#x26; Analytics, Cloud, DevOps, IoT, and Test Automation.</p>\n<p>·        Project beneficiaries ranging from large-scale enterprises to startups</p>\n<p>·        Stable growth and revenue increase year over year, a resilient organisation in volatile IT market conditions</p>\n<p>·        Quality-first mindset, culture of innovation, and long-term client partnerships</p>\n<p>·        Global and local reach – trusted by key industry players in Europe and the US</p>\n<p><strong> </strong></p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Develop, maintain and enhance BI applications using Qlik Sense, QlikView and Qlik NPrinting.</li>\n<li>Design and implement dashboards and reports for recurring and ad-hoc business requirements.</li>\n<li>Develop and maintain data marts, logical and physical data models.</li>\n<li>Contribute to BI solution design and data architecture.</li>\n<li>Perform unit, integration and user acceptance testing (UAT) to ensure data accuracy and reliability.</li>\n<li>Optimize ETL processes, dashboard performance and database queries.</li>\n<li>Monitor data quality and identify opportunities for continuous improvement.</li>\n<li>Collaborate with business stakeholders, DWH teams and project teams to deliver scalable BI solutions.</li>\n<li>Provide technical and functional support to business users.</li>\n<li>Drive process automation and operational efficiency through AI-powered tools, including Microsoft Copilot.</li>\n<li>Ensure compliance with internal standards, data confidentiality and GDPR requirements.</li>\n<li>Contribute to knowledge sharing and onboarding of new team members.</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>Develop, maintain and enhance BI applications using Qlik Sense, QlikView and Qlik NPrinting.</li>\n<li>Design and implement dashboards and reports for recurring and ad-hoc business requirements.</li>\n<li>Develop and maintain data marts, logical and physical data models.</li>\n<li>Contribute to BI solution design and data architecture.</li>\n<li>Perform unit, integration and user acceptance testing (UAT) to ensure data accuracy and reliability.</li>\n<li>Optimize ETL processes, dashboard performance and database queries.</li>\n<li>Monitor data quality and identify opportunities for continuous improvement.</li>\n<li>Collaborate with business stakeholders, DWH teams and project teams to deliver scalable BI solutions.</li>\n<li>Provide technical and functional support to business users.</li>\n<li>Drive process automation and operational efficiency through AI-powered tools, including Microsoft Copilot.</li>\n<li>Ensure compliance with internal standards, data confidentiality and GDPR requirements.</li>\n<li>Contribute to knowledge sharing and onboarding of new team members.</li>\n</ul>\n<p><strong>    What We Offer</strong></p>\n<p><strong> </strong></p>\n<p>·        Premium medical package</p>\n<p>·        Lunch Tickets &#x26; Pluxee Card</p>\n<p>·        Bookster subscription</p>\n<p>·        13th salary/yearly bonuses</p>\n<p>·        Enterprise job security with a startup mentality (diverse &#x26; engaging environment, international exposure, flat hierarchy) under the stability of a secure multinational</p>\n<p>·        A supportive culture (we value ownership, autonomy, and healthy work-life balance) with great colleagues, team events and activities</p>\n<p>·        Flexible working program and openness to remote work</p>\n<p>·        Collaborative mindset – employees shape their own benefits, tools, team events and internal practices</p>\n<p>·        Diverse opportunities in Software Development with international exposure</p>\n<p>·        Flexibility to choose projects aligned with your career path and technical goals</p>\n<p>·        Access to leading learning platforms, courses, and certifications (Pluralsight, Udemy, Microsoft, Google Cloud)</p>\n<p>·        Career growth &#x26; learning – mentorship programs, certifications, professional development opportunities, and above-market salary</p>\n<p><strong>*We are an equal opportunity employer and value diversity. All employment decisions are made without regard to age, gender, disability, race, ethnicity, religion, sexual orientation, or any other protected characteristic. We encourage applicants from all backgrounds to apply.*</strong></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/bi-developer-qualysoft</p>",
+      "posted_at": "2026-12-08T13:59:30.511+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
       "id": "910ad9df-be7d-41f3-9e53-dd407834e28d",
       "title": "Architect, Software Development",
       "url": "https://remotejobs.org/remote-jobs/architect-software-development-nextgen-healthcare",
@@ -10378,86 +10446,6 @@
       "direct_apply": null,
       "description": "<p>Our client, a growing federal technology and cloud services contractor, is seeking a remote <strong>Senior AI Software Engineer</strong> to design, build, and deploy production-grade generative and agentic AI solutions supporting scientific, environmental, and federal government initiatives.</p>\n<p>This is an opportunity to work at the forefront of applied artificial intelligence, developing solutions that move beyond experimentation and proof of concept into reliable, scalable, real-world applications.</p>\n<p>You will build intelligent applications, integrate large language models (LLMs), develop retrieval-augmented generation (RAG) solutions, create agentic workflows, and deploy cloud-native AI services that solve complex operational and scientific challenges.</p>\n<p>The ideal candidate is an experienced, hands-on software engineer with a passion for AI who can take solutions from initial concept and architecture through development, testing, deployment, and ongoing optimization.</p>\n<h2>What You Will Do</h2>\n<h2>Generative AI &#x26; Agentic AI Development</h2>\n<ul>\n<li>\n<p>Design, develop, and deploy production-grade generative and agentic AI applications.</p>\n</li>\n<li>\n<p>Integrate large language models into applications and automated workflows using APIs and SDKs.</p>\n</li>\n<li>\n<p>Develop agentic AI workflows incorporating tool calling, orchestration, and multi-step reasoning.</p>\n</li>\n<li>\n<p>Implement prompt engineering, structured outputs, function calling, and model integration techniques.</p>\n</li>\n<li>\n<p>Evaluate emerging AI technologies and translate new capabilities into practical software solutions.</p>\n</li>\n</ul>\n<h2>RAG &#x26; Knowledge Engineering</h2>\n<ul>\n<li>\n<p>Design and implement retrieval-augmented generation (RAG) architectures.</p>\n</li>\n<li>\n<p>Develop data ingestion, document processing, chunking, embedding, vector search, and retrieval pipelines.</p>\n</li>\n<li>\n<p>Build knowledge-based AI solutions that enable intelligent retrieval across technical documentation and complex datasets.</p>\n</li>\n<li>\n<p>Integrate vector databases and semantic search capabilities into enterprise applications.</p>\n</li>\n<li>\n<p>Apply AI technologies to scientific, environmental, geospatial, and other mission-focused data.</p>\n</li>\n</ul>\n<h2>Software Engineering &#x26; Cloud Deployment</h2>\n<ul>\n<li>\n<p>Develop production-quality Python applications, APIs, and backend services.</p>\n</li>\n<li>\n<p>Build scalable services that expose AI capabilities to internal applications and downstream systems.</p>\n</li>\n<li>\n<p>Deploy and operate AI applications within AWS, Azure, or Google Cloud environments.</p>\n</li>\n<li>\n<p>Implement CI/CD pipelines and Infrastructure as Code to support reliable and repeatable deployments.</p>\n</li>\n<li>\n<p>Develop AI-driven analytics and automation solutions that improve operational efficiency, reporting, and decision-making.</p>\n</li>\n<li>\n<p>Write clean, tested, maintainable, and well-documented software.</p>\n</li>\n<li>\n<p>Participate in architecture discussions, technical design reviews, and code reviews.</p>\n</li>\n</ul>\n<h2>AI Quality, Security &#x26; Responsible AI</h2>\n<ul>\n<li>\n<p>Evaluate and optimize AI application accuracy, retrieval quality, latency, cost, and reliability.</p>\n</li>\n<li>\n<p>Implement monitoring, logging, observability, and automated evaluation capabilities.</p>\n</li>\n<li>\n<p>Develop guardrails, output-validation mechanisms, and human oversight capabilities.</p>\n</li>\n<li>\n<p>Implement responsible AI practices supporting transparency, security, privacy, and auditability.</p>\n</li>\n<li>\n<p>Ensure AI solutions align with applicable federal security and compliance requirements.</p>\n</li>\n<li>\n<p>Collaborate with architects, data engineers, scientists, and business stakeholders to deliver mission-focused solutions.</p>\n</li>\n</ul>\n<h2>What You Will Bring</h2>\n<h2>Required Qualifications</h2>\n<ul>\n<li>\n<p>Bachelor's degree in Computer Science, Engineering, Artificial Intelligence, or a related technical discipline, or equivalent practical experience.</p>\n</li>\n<li>\n<p>8+ years of professional software development experience, including delivering and supporting production applications.</p>\n</li>\n<li>\n<p>Strong hands-on programming experience with <strong>Python</strong>.</p>\n</li>\n<li>\n<p>Hands-on experience designing and developing applications using <strong>large language models and generative AI</strong>.</p>\n</li>\n<li>\n<p>Experience integrating LLMs through APIs and SDKs, including prompt design, function calling, tool calling, or structured outputs.</p>\n</li>\n<li>\n<p>Experience building <strong>retrieval-augmented generation (RAG)</strong> or knowledge-based AI solutions.</p>\n</li>\n<li>\n<p>Experience with embeddings, vector databases, semantic search, and information retrieval.</p>\n</li>\n<li>\n<p>Experience developing APIs and backend services using FastAPI, Flask, or comparable frameworks.</p>\n</li>\n<li>\n<p>Hands-on experience deploying applications and AI services within AWS, Azure, or Google Cloud Platform.</p>\n</li>\n<li>\n<p>Experience developing AI solutions within federal or other regulated environments where security, privacy, and compliance are important.</p>\n</li>\n<li>\n<p>Experience with CI/CD pipelines and Infrastructure as Code.</p>\n</li>\n<li>\n<p>Strong software engineering fundamentals, including automated testing, Git, code reviews, and technical documentation.</p>\n</li>\n<li>\n<p>Strong analytical, problem-solving, and communication skills.</p>\n</li>\n<li>\n<p>Ability to obtain and maintain a U.S. Government security clearance.</p>\n</li>\n</ul>\n<h2>Preferred Qualifications</h2>\n<ul>\n<li>\n<p>Hands-on experience building agentic AI systems and multi-step AI workflows.</p>\n</li>\n<li>\n<p>Experience with AI development and orchestration frameworks such as LangChain, LlamaIndex, or comparable technologies.</p>\n</li>\n<li>\n<p>Experience with managed cloud AI platforms, including Amazon Bedrock, Azure OpenAI, or Google Vertex AI.</p>\n</li>\n<li>\n<p>Experience with Amazon SageMaker or other cloud-based machine learning platforms.</p>\n</li>\n<li>\n<p>Experience implementing LLM evaluation, monitoring, observability, and guardrails.</p>\n</li>\n<li>\n<p>Experience applying AI to scientific, environmental, geospatial, weather, or Earth observation datasets.</p>\n</li>\n<li>\n<p>Experience with Docker, Kubernetes, or other containerization and orchestration technologies.</p>\n</li>\n<li>\n<p>Familiarity with classical machine learning techniques and frameworks such as PyTorch or scikit-learn.</p>\n</li>\n<li>\n<p>Familiarity with federal security frameworks and standards, including NIST and FedRAMP.</p>\n</li>\n<li>\n<p>Relevant cloud, artificial intelligence, or machine learning certifications.</p>\n</li>\n</ul>\n<h2>Work Environment</h2>\n<ul>\n<li>\n<h2>Fully remote work environment.</h2>\n</li>\n<li>\n<h2>No travel required.</h2>\n</li>\n</ul>\n<h2>Security Clearance Requirements</h2>\n<ul>\n<li>Ability to obtain and maintain a U.S. Government security clearance.</li>\n</ul>\n<p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-ai-software-engineer-generative-agentic-ai-select-source-solutions</p>",
       "posted_at": "2026-12-02T05:21:53+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "2ae4c6e8-b492-4597-b3d7-69d4c88adff9",
-      "title": "Analytics Engineer",
-      "url": "https://remotejobs.org/remote-jobs/analytics-engineer-industrial-electric-manufacturing",
-      "apply_url": "https://remotejobs.org/remote-jobs/analytics-engineer-industrial-electric-manufacturing",
-      "company": {
-        "name": "Industrial Electric Manufacturing",
-        "logo_url": null,
-        "website": "https://iemfg.com",
-        "url": "https://remotejobs.org/companies/industrial-electric-manufacturing"
-      },
-      "category": {
-        "name": "Data Science",
-        "slug": "data-science"
-      },
-      "location": "US - Remote",
-      "location_normalization": {
-        "raw": "US - Remote",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "remote",
-        "allowed_countries": [
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [
-          "python",
-          "sql"
-        ],
-        "mentioned_skills": [
-          "sql"
-        ],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "4–6 years of experience",
-            "maximum_years": 6,
-            "minimum_years": 4,
-            "classification": "mentioned"
-          },
-          {
-            "text": "4–6 years of experience in analytics engineering, data engineering, or BI development, including ownership of production data models",
-            "maximum_years": 6,
-            "minimum_years": 4,
-            "classification": "required"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": "4526002009",
-      "direct_apply": null,
-      "description": "<p>At IEM, we’re not just building innovative electrical distribution systems, we’re shaping the future. IEM is dedicated to delivering world-class solutions for complex power needs. After 75 years, we continue to push the boundaries of what’s possible. Whether you’re an experienced professional or just starting out, you’ll have the opportunity to contribute, grow, and make a lasting impact on industries that power the world’s most dynamic markets.</p><p><strong>Location: US - Remote</strong></p><p><strong>Reports To: Data Platform Manager</strong></p><p><strong>Salary Range: $140,000 - $160,000</strong></p><p><strong>Position Summary:</strong></p><p>The Analytics Engineer sits at the heart of IEM's modern data stack, turning raw source data into the clean, well-modeled, business-ready datasets that power Tableau dashboards, executive decisions, and self-service analytics across Finance, Production, Supply Chain, and Engineering. Working primarily in dbt and Snowflake, you own the transformation layer between ingestion and the BI surface: staging models, intermediate logic, dimensional models, tests, and documentation. You will also support the data engineering group on Fivetran and Snowflake setup as needed. This is a hands-on individual contributor role with real ownership of production data models.<strong><br></strong></p><p><strong>Ideal Candidate Profile:</strong></p><p>You have 4–6 years of experience building scalable, production-ready analytics models, with strong SQL, dbt, and Snowflake skills. You prioritize data quality, reusable models, testing, documentation, and clean, peer-reviewed code. You collaborate effectively with data engineers, BI developers, and business stakeholders to translate complex requirements into reliable datasets and consistent metrics. You embrace AI coding assistants and agents to accelerate development, testing, and  documentation while maintaining high engineering standards.</p><p><strong>Key Responsibilities:</strong></p><p>• dbt Transformation Models: Design, build, test, and document dbt models that turn raw Snowflake data into clean, reliable, analytics-ready datasets across Finance, Production, Supply Chain, and Engineering.<br>• Dimensional Modeling: Build conformed dimensions, fact tables, and reporting models that balance performance, maintainability, and business user accessibility for Tableau dashboards and ad-hoc analysis.<br>• Data Quality: Author and maintain dbt tests, monitor freshness, investigate data quality issues end-to-end, and own resolution through to root cause.<br>• Business Partnership: Partner with cross-functional stakeholders and the Business Intelligence team (Finance, Production, Supply Chain, Engineering) to translate operational needs into scalable data models and reliable metrics.<br>• Semantic Consistency: Establish and document standardized metric definitions and reusable data models to ensure consistency, accuracy, and alignment across all reporting.<br>• Documentation: Maintain clear model descriptions, column-level documentation, and lineage notes that the team and downstream BI developers actually use.<br>• Engineering Standards: Participate in code reviews, follow Git workflows and CI/CD practices, and contribute to evolving the team's modeling conventions and deployment standards.<br>• Source Integration Support: Support the data engineering group on Fivetran connector setup, Snowflake configuration, and custom ingestion as needed, so raw data lands in shapes that downstream models can rely on.<br>• BI Enablement: Collaborate with BI developers and analysts to structure datasets for optimal Tableau performance and effective self-service analytics.<br>• AI-Assisted Development: Use AI coding assistants and agent-based tools to accelerate model development, test generation, refactoring, and documentation. Manage AI agents as part of your daily workflow to increase throughput and quality.<br>• Continuous Learning: Stay current with the modern data stack and analytics engineering practices, bringing ideas back to the team and helping raise the bar over time.</p><p><strong>Qualifications:</strong></p><p>• Bachelor's degree in computer science, Information Systems, Data Science, Engineering, or a related field (or equivalent experience), with 4–6 years of experience in analytics engineering, data engineering, or BI development, including ownership of production data models.<br>• Strong SQL skills with experience in data transformation, complex querying, and performance optimization on large datasets.<br>• Hands-on experience with dbt, including incremental models, tests, macros, snapshots, and documentation.<br>• Experience working with Snowflake or a comparable cloud data warehouse, along with familiarity with ELT tools (e.g., Fivetran).<br>• Solid understanding of dimensional modeling (grain, surrogate keys, slowly changing dimensions, star schemas).<br>• Working knowledge of Python for data processing, scripting, or lightweight integrations.<br>• Familiarity with Tableau or similar BI tools, with an understanding of how data structure impacts performance.<br>• Experience with Git and modern development practices, including code reviews and CI/CD workflows.<br>• Strong communication skills, with the ability to translate technical concepts for business stakeholders and gather requirements effectively.<br>• A collaborative team player who is open to training, mentoring, and working closely with non-technical stakeholders.<br>• Self-motivated and able to work independently while collaborating across distributed teams.<br>• Experience leveraging AI coding assistants (e.g., Copilot, Claude) to support analytics engineering tasks such as SQL development, dbt modeling, testing, and documentation.</p><p><strong>Preferred Qualifications:</strong></p><p>• Experience with manufacturing, construction, or project-based systems (e.g., Procore, ERP platforms like Infor, SAP, Oracle)<br>• Familiarity with semantic layers, metrics frameworks, or data cataloging and lineage tools<br>• Hands-on Fivetran or Snowflake administration experience (connectors, sync troubleshooting, roles and grants, warehouse configuration), or a certification in either.</p><p><strong>Location:</strong></p><p>Fully remote within the United States. May require up to 10% travel to IEM facilities for team collaboration, project kickoffs, and stakeholder meetings.</p><p><strong>Why Join IEM</strong></p><p>At IEM, you’ll join a team that powers some of the world’s most ambitious projects. We’re engineers, makers, and problem-solvers who thrive on tackling complex challenges and delivering solutions that keep industries moving forward. If you’re driven, collaborative, and ready to make an impact, we’d love to hear from you. Your creativity and passion can help us achieve great things—come be part of the journey.</p><p>Learn more about IEM at <a href=\"https://www.iemfg.com\">https://www.iemfg.com</a></p><p>We offer comprehensive and competitive benefits package designed to support our employees' well-being, growth, and long-term success. View a snapshot of our benefits at <a href=\"https://www.iemfg.com/careers\">https://www.iemfg.com/careers</a></p><p><strong>Recruiting Scams</strong></p><p>Beware of recruiting scams. IEM never charges candidates fees, and all recruiter emails come from an @iemfg.com address. If you suspect fraudulent activity, do not share personal information and report it to us at <a href=\"https://www.iemfg.com/contact/\">iemfg.com/contact</a></p><p><strong>Non-Discrimination Statement</strong></p><p>IEM does not discriminate against any applicant based on any characteristic protected by law.</p><p><strong>Privacy</strong></p><p>Information collected and processed as part of your IEM Careers profile, and any job applications you choose to submit is subject to IEM's <a href=\"https://www.iemfg.com/ccpa/\">Workforce Member Privacy Policy.</a></p><p><strong>Use of AI</strong></p><p>At IEM, we are committed to a fair and transparent hiring process. Use the link below to view how we use artificial intelligence (AI) technology to assist in reviewing job applications and your rights as an applicant.</p><p><a href=\"https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.iemfg.com%2Fsystem%2Fuploads%2Ffae%2Ffile%2Fasset%2F230%2FAI_Use_In_IEMs_Hiring_Process_-_Applicant_Notice.pdf&#x26;data=05%7C02%7Cthomas.young%40iemfg.com%7Cb3cd884a34174f95ace708df0db5bf43%7C8a049edbe19b4651aeb61e238422b6c6%7C0%7C0%7C639244746581651387%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&#x26;sdata=OuABt1%2FXzO2WvIE1uasFLCXc9hd2cW%2F5Lvfktq0pD1w%3D&#x26;reserved=0\">AI Use in IEM's Hiring Process</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/analytics-engineer-industrial-electric-manufacturing</p>",
-      "posted_at": "2026-12-01T16:28:06+00:00",
       "is_translated": false,
       "original_language": null
     }
