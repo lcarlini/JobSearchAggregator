@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T16:48:38.545Z",
-  "count": 1041,
+  "generatedAt": "2026-12-16T23:50:05.629Z",
+  "count": 1039,
   "jobs": [
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -30,6 +30,21 @@
         "programming"
       ],
       "postedAt": "Wed, 18 Nov 2026 00:12:31 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Director, Solutions Engineering",
+      "company": "Fin",
+      "url": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: NYC, Remote; San Francisco, California Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action",
+      "location": "Anywhere in the World",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Thu, 19 Nov 2026 18:31:23 +0000",
       "category": "programming"
     },
     {
@@ -363,21 +378,6 @@
       "category": "programming"
     },
     {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Director of Content Strategy",
-      "company": "WeVote",
-      "url": "https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Remote URL: http://wevote.us Help Shape How Millions of Voters Engage with Reliable Civic Information WeVote is a nonpartisan civic technology nonprofit dedicated to increasing voter participation through innovative digital tools and trusted voter education resources. As a Fast Forward nonprofit technology grantee, WeVote empowers voters with the information they need to make informed decisions and participate confidently in democracy. We are seeking a strategic and innovative Director of Content Strategy to lead the development and execution of WeVote's content vision across digital channels. This volunteer leadership role is ideal for an experienced content strategist, communications leader, digital marketer, or media professional who is passionate about civic engagement an",
-      "location": "California",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 18:32:12 +0000",
-      "category": "programming"
-    },
-    {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "weworkremotely",
       "title": "MSP Mac Help Desk Guru (work from home)",
@@ -390,6 +390,36 @@
         "devops"
       ],
       "postedAt": "Tue, 27 Oct 2026 03:42:29 +0000",
+      "category": "devops"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/lyra-health-data-integration-senior-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "title": "Data Integration Senior Associate",
+      "company": "Lyra Health",
+      "url": "https://weworkremotely.com/remote-jobs/lyra-health-data-integration-senior-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "description": "Headquarters: United States About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness, and cost efficiency. Extensive peer-reviewed research confirms Lyra’s transformative care model helps people recover twice as fast and results in a 26% annual reduction in overall healthcare claims costs. Lyra is transforming access to life-changing mental health care through Lyra Empower, the only fully integrated, AI-powered pla",
+      "location": "USA Only",
+      "tags": [
+        "DevOps and Sysadmin",
+        "devops"
+      ],
+      "postedAt": "Wed, 16 Dec 2026 20:40:08 +0000",
+      "category": "devops"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "weworkremotely",
+      "title": "GTM AI Systems, Revenue Ops",
+      "company": "TRM Labs",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "description": "Headquarters: São Paulo, Brazil Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. You will join GTM Revenue Operations as an AI systems builder. You build the agents, tools and integrations that our Sales, Customer Success, Marketing and Partnerships teams use every day, so they spend their time with customers. This is an AI engineer who understands revenue operations, not an admin who uses AI on the side. The impact you'll have here: Ship AI agents and MCP tools (Claude,",
+      "location": "Latin America Only",
+      "tags": [
+        "DevOps and Sysadmin",
+        "devops"
+      ],
+      "postedAt": "Wed, 16 Dec 2026 17:00:30 +0000",
       "category": "devops"
     },
     {
@@ -1095,21 +1125,6 @@
         "devops"
       ],
       "postedAt": "Tue, 08 Dec 2026 06:02:57 +0000",
-      "category": "devops"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/coder-technologies-inc-enterprise-account-manager-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "title": "Enterprise Account Manager (EMEA)",
-      "company": "Coder Technologies Inc.",
-      "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-enterprise-account-manager-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "description": "Headquarters: United Kingdom Coder is looking for an Enterprise Account Manager (EMEA) to grow our diverse customer base. You’ll help bring Coder’s platform to some of the largest companies in the world, who are focused on executing AI-centric software development at scale. This role is about building trusted relationships, shaping deals, and making sure enterprise customers clearly see the value we deliver. Day to day, you will manage the full sales cycle, from sourcing opportunities to closing contracts. You’ll work side by side with engineers, buyers, and internal partners to remove friction and move complex deals forward. &nbsp; What you’ll do here Build and close a strong pipeline of enterprise accounts with large engineering organizations Generate qualified opportunities through outb",
-      "location": "UK Only",
-      "tags": [
-        "DevOps and Sysadmin",
-        "devops"
-      ],
-      "postedAt": "Mon, 07 Dec 2026 23:40:07 +0000",
       "category": "devops"
     },
     {
@@ -3333,66 +3348,6 @@
       "category": "devops"
     },
     {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "title": "Senior DevOps Engineer",
-      "company": "EPAM Systems",
-      "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "description": "Headquarters: Croatia URL: http://epam.com We are seeking a Senior DevOps Engineer . Elevate your career with EPAM, a global leader in digital transformation. Apply today to explore this exciting opportunity and be part of a dynamic project. Responsibilities Develop cloud solutions with Azure/AWS Implement container platforms like Docker and Kubernetes Enable continuous integration and delivery using CI/CD tools Write scripts for system automation with relevant coding languages Monitor system performance and address issues using appropriate tools Collaborate effectively with both team members and stakeholders Use English for communication in a global team setting Requirements 3+ years experience with Azure or AWS (AKS/EKS, API Management, Virtual Machines, Cloud Databases, networking/VPC, ",
-      "location": "Anywhere in the World",
-      "tags": [
-        "DevOps and Sysadmin",
-        "devops"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 18:32:34 +0000",
-      "category": "devops"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dl-remote-microsoft-endpoint-intune-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "title": "Microsoft Endpoint / Intune Consultant",
-      "company": "DL Remote",
-      "url": "https://weworkremotely.com/remote-jobs/dl-remote-microsoft-endpoint-intune-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "description": "Headquarters: Spittelwiese 6 Linz, 4020 Austria URL: http://dl-remote.com Wir besetzen aktuell eine Rolle als Senior IT-Consultant&nbsp;mit Microsoft Endpoint/ Intune&nbsp;Fokus bei einem führenden Anbieter von IT Services in Österreich. In dieser Rolle verantwortest du&nbsp;die Analyse, Konzeption und Implementierung moderner Endpoint Lösungen, primär mit Microsoft Produkten. Du berätst Kunden zu Cloud-, Hybrid- und On-Prem-Optionen, führst Workshops durch und übernimmst die technische Umsetzung sowie das Projektmanagement. Wir suchen erfahrene IT-Experten mit fundierten Kenntnissen in Microsoft Workplace / Endpoint Technologien. Du solltest also sowohl Windows 10/11 als auch Intune Configuration und Mobile Device Management Erfahrung mitbringen. Zudem solltest du Spaß an der Betreuung un",
-      "location": "Anywhere in the World",
-      "tags": [
-        "DevOps and Sysadmin",
-        "devops"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 18:32:34 +0000",
-      "category": "devops"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer-dhdp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "title": "Senior DevOps Engineer (DHDP)",
-      "company": "EPAM Systems",
-      "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-devops-engineer-dhdp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "description": "Headquarters: Armenia, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Uzbekistan URL: http://epam.com We are looking for a Senior DevOps Engineer to support the Digital Health Data Platform (DHDP) by driving CI/CD, infrastructure automation, deployment, environment configuration, monitoring, and operational support across DEV, QA, PRE-PROD, and PROD. In this role, you will work closely with Data Engineering, Data Architecture, Cloud/Infrastructure, Security, and QA teams to ensure DHDP changes are deployed securely, consistently, and according to established architecture, security, and change-management requirements. Responsibilities Design and maintain CI/CD pipelines across DHDP environments Automate deployment and controlled promotion across DEV, QA, PRE-PROD, and PROD Maintain environment-s",
-      "location": "Anywhere in the World",
-      "tags": [
-        "DevOps and Sysadmin",
-        "devops"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 18:32:34 +0000",
-      "category": "devops"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/bloomreach-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "title": "Staff DevOps Engineer",
-      "company": "Bloomreach",
-      "url": "https://weworkremotely.com/remote-jobs/bloomreach-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "description": "Headquarters: Czechia URL: http://bloomreach.com Bloomreach is building the world’s premier&nbsp; agentic platform for personalization .We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the&nbsp; entire &nbsp;customer journey. We're taking&nbsp; autonomous search &nbsp;mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making&nbsp; conversational shopping &nbsp;a reality, connecting every shopper with tailored guidance and product expertise — available on demand, at every touchpoint in their journey. We're designing the future of&nbsp; autonomous marketing , taking the work out of workflows, and reclaiming the creative, strategic, and customer-first ",
-      "location": "Anywhere in the World",
-      "tags": [
-        "DevOps and Sysadmin",
-        "devops"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 18:32:34 +0000",
-      "category": "devops"
-    },
-    {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "weworkremotely",
       "title": "Graphic Designer",
@@ -4111,6 +4066,21 @@
       ],
       "postedAt": "Wed, 18 Nov 2026 11:31:38 +0000",
       "category": "design"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/ecp-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "weworkremotely",
+      "title": "Director, Product Design",
+      "company": "ECP",
+      "url": "https://weworkremotely.com/remote-jobs/ecp-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "description": "Headquarters: Milwaukee, Wisconsin, United States About ECP ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities.&nbsp;We're&nbsp;looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products.&nbsp; Senior living is deeply under-penetrated with&nbsp;software&nbsp;and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in our product, technology, and go-to-market. Our mission is to build world-class software that improves the quality of life for seniors and improves clinical, business, compli",
+      "location": "USA Only",
+      "tags": [
+        "Product",
+        "product"
+      ],
+      "postedAt": "Wed, 16 Dec 2026 20:20:07 +0000",
+      "category": "product"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/crossfit-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
@@ -7245,6 +7215,21 @@
         "full-stack"
       ],
       "postedAt": "Tue, 15 Dec 2026 14:02:13 +0000",
+      "category": "full-stack"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Software Engineer (Remote)",
+      "company": "M3USA",
+      "url": "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Creve Coeur, MO, United States Company Description About M3: &nbsp;A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 Inc. is a publicly traded company on the Tokyo Stock Exchange (jp:2413, NIKKEI 225) with subsidiaries in major markets including the US, UK, Japan, South Korea, and China, and in 2020 was ranked in Forbes’ Global 2000 list. The M3 Group provides services to healthcare and the life science industry. In addition to market research, these services inclu",
+      "location": "USA Only",
+      "tags": [
+        "Full-Stack Programming",
+        "full-stack"
+      ],
+      "postedAt": "Wed, 16 Dec 2026 17:20:07 +0000",
       "category": "full-stack"
     },
     {
@@ -12843,21 +12828,6 @@
       "category": "full-stack"
     },
     {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Director, Solutions Engineering",
-      "company": "Fin",
-      "url": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: NYC, Remote; San Francisco, California Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Thu, 19 Nov 2026 18:31:23 +0000",
-      "category": "full-stack"
-    },
-    {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "source": "weworkremotely",
       "title": "Remote Market Mentor (Training)",
@@ -13155,6 +13125,51 @@
         "management"
       ],
       "postedAt": "Wed, 09 Dec 2026 21:39:02 +0000",
+      "category": "management"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/juniper-square-finance-director-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "source": "weworkremotely",
+      "title": "Finance Director, GTM",
+      "company": "Juniper Square",
+      "url": "https://weworkremotely.com/remote-jobs/juniper-square-finance-director-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "description": "Headquarters: USA About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, we’re reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the",
+      "location": "USA Only",
+      "tags": [
+        "Management and Finance",
+        "management"
+      ],
+      "postedAt": "Wed, 16 Dec 2026 20:00:07 +0000",
+      "category": "management"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/everyday-electric-director-utility-partnerships-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "source": "weworkremotely",
+      "title": "Director, Utility Partnerships (Remote, US)",
+      "company": "Everyday Electric",
+      "url": "https://weworkremotely.com/remote-jobs/everyday-electric-director-utility-partnerships-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "description": "Headquarters: United States Who We Are Everyday Electric (formerly Renew Home) is on a mission to change how we power the world by making it easier for customers to save energy and money at home as part of the largest residential virtual power plant in North America. We partner with industry-leading brands to better manage residential energy for users by prioritizing efficiency, savings, and comfort — and cleaner energy for everyone. We are an Equal Opportunity employer striving to create a diverse, equitable, and inclusive work environment where everyone feels that they have a voice that is heard. We strongly encourage candidates to check out our website at www.everydayelectric.com to learn more about the world-changing work we are doing. Role Summary We are seeking a Director, Utility Pa",
+      "location": "USA Only",
+      "tags": [
+        "Management and Finance",
+        "management"
+      ],
+      "postedAt": "Wed, 16 Dec 2026 18:20:21 +0000",
+      "category": "management"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/juniper-square-people-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "source": "weworkremotely",
+      "title": "People Operations Manager",
+      "company": "Juniper Square",
+      "url": "https://weworkremotely.com/remote-jobs/juniper-square-people-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "description": "Headquarters: USA About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, we’re reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the",
+      "location": "USA Only",
+      "tags": [
+        "Management and Finance",
+        "management"
+      ],
+      "postedAt": "Wed, 16 Dec 2026 18:00:07 +0000",
       "category": "management"
     },
     {
@@ -15570,51 +15585,6 @@
         "management"
       ],
       "postedAt": "Tue, 17 Nov 2026 18:02:10 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/hometap-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "Underwriter",
-      "company": "Hometap",
-      "url": "https://weworkremotely.com/remote-jobs/hometap-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: URL: http://www.hometap.com Here at Hometap, we’re collaborative, passionate, and always ready to roll up our sleeves to create solutions that help people get more out of homeownership — and out of life. Our first product, a home equity investment, gives homeowners the opportunity to quickly access the equity they’ve built in their home to pay for what’s most important to them, from handling debt to finally making much-needed renovations, without taking on debt.&nbsp;&nbsp; We work hard, and have some fun along the way, too. You don’t have to take our word for it:&nbsp; The Boston Globe and Forbes have recognized us as a great place to work, and we’ve been honored for our commitment to innovation in the fintech space by Inc. , HousingWire , and more!&nbsp; In case you need an",
-      "location": "USA Only",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 17:02:52 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/deepseas-lead-incident-response-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "Lead Incident Response Analyst",
-      "company": "DeepSeas",
-      "url": "https://weworkremotely.com/remote-jobs/deepseas-lead-incident-response-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: California, United States URL: https://deepseas.com DeepSeas owns cyber risk for its clients: autonomously, continuously, and with proof. The company brings security technology, threat intelligence, and expert practitioners together to deliver coordinated cyber defense, helping organizations strengthen protection while reducing the work required of their internal teams. Combining agentic AI with human judgment, DeepSeas automates threat analysis and response within client-defined boundaries, continuously improves defenses through threat hunting and detection engineering, and provides visibility into investigations, actions taken, and service performance. Its technology-agnostic approach works with the security investments clients already have. DeepSeas connects 24/7 managed d",
-      "location": "Americas Only",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 17:02:48 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/elend-mortgage-servicing-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "Mortgage Servicing Analyst",
-      "company": "eLEND",
-      "url": "https://weworkremotely.com/remote-jobs/elend-mortgage-servicing-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: URL: http://www.elendtpo.com 🏡 About Us At eLEND, we are committed to delivering an exceptional mortgage experience through innovation, technology, operational excellence, and client-focused partnership. Our Mortgage Servicing team plays a critical role in maintaining accurate loan records, supporting borrowers, managing servicing activities, and ensuring operational consistency throughout the servicing lifecycle. The Mortgage Servicing Analyst is responsible for executing daily servicing activities, including loan boarding, servicing data maintenance, reconciliations, borrower inquiries, servicing transfers, operational reporting, and exception resolution. This position works closely with Servicing leadership, Finance, Operations, internal departments, and third-party servi",
-      "location": "USA Only",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Mon, 16 Nov 2026 17:02:46 +0000",
       "category": "management"
     }
   ]
