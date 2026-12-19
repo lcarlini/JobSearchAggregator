@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:39:44.241Z",
+  "generatedAt": "2026-12-19T20:55:50.591Z",
   "count": 150,
   "data": [
     {
@@ -8260,6 +8260,314 @@
       "original_language": null
     },
     {
+      "id": "7e2678a3-49fd-48a6-8cd6-9d0633b08287",
+      "title": "Senior Data Scientist (growth-stage startup)",
+      "url": "https://remotejobs.org/remote-jobs/senior-data-scientist-growth-stage-startup-jerry",
+      "apply_url": "https://remotejobs.org/remote-jobs/senior-data-scientist-growth-stage-startup-jerry",
+      "company": {
+        "name": "Jerry",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/6d76d60b0491aff4bf82b8d6e724ae66ad582ad0c1dd81fbfc9a527c615b94b2.webp",
+        "website": "https://jerry.co",
+        "url": "https://remotejobs.org/companies/jerry"
+      },
+      "category": {
+        "name": "Data Science",
+        "slug": "data-science"
+      },
+      "location": "New York, New York",
+      "location_normalization": {
+        "raw": "New York, New York",
+        "input": {
+          "workArrangement": "remote"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "US"
+        ],
+        "allowed_subdivisions": [
+          "US-NY"
+        ],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": "senior",
+        "role_family": "data-science",
+        "required_skills": [],
+        "mentioned_skills": [
+          "python",
+          "sql"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": [
+          {
+            "text": "4+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment",
+            "maximum_years": null,
+            "minimum_years": 4,
+            "classification": "mentioned"
+          }
+        ]
+      },
+      "salary_min": 160000,
+      "salary_max": 190000,
+      "salary_text": "USD 160,000–190,000/year",
+      "salary_source_text": null,
+      "salary_currency": "USD",
+      "salary_period": "year",
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "1cbcc6c9-6aba-4d06-8d59-1069d0dcc665",
+      "direct_apply": null,
+      "description": "<p><strong>About us</strong></p>\n<p><a href=\"http://Jerry.ai\">Jerry.ai</a> is a profitable, Series C, YC-backed tech startup with 5M+ customers and $240M in funding. We’re building the first AI-powered advisor to manage all your physical assets. We started with the car in 2019, now we’re expanding into new verticals (e.g. home, motorcycle, RV, boat) and accelerating our growth.</p>\n<p><strong>About the team</strong></p>\n<p>The Data Science &#x26; Analytics team is the strategic and analytical horsepower behind our relentless growth in a highly competitive market and despite headwinds. They’re primarily ex-BCG, McKinsey, and Bain consultants. Every product vertical or critical initiative has a Data Science &#x26; Analytics team member embedded — they own data analysis, insights &#x26; strategy, and drive our teams towards our next goal: reach 50M customers and become a $10B business in the next 4 years.</p>\n<p>In 2026, we launched 5 new products — home insurance, property tax, motorcycle insurance, car repair shop bids, and roadside assistance. We’re adding 1-2 Data Science and Analytics team members to drive impact in one of these key areas:</p>\n<ul>\n<li>\n<p>Growth — paid and organic marketing, market expansion, supply and distribution partnerships</p>\n</li>\n<li>\n<p>Product — building 0-1 products, scaling existing products</p>\n</li>\n</ul>\n<p>Note: Our priority is finding the right people, we are flexible on job leveling/title.</p>\n<p><strong>About the role</strong></p>\n<p>You'll be embedded in a product team or a business unit that sits across products, and own the following:</p>\n<ul>\n<li>\n<p><strong>Strategy</strong>: Define what business questions we should answer. Develop a hypothesis and next steps, prioritize, and create solutions with cross-functional partners.</p>\n</li>\n<li>\n<p><strong>Data and insights: </strong>Define metrics, build reports, run analyses, design experiments, and surface data insights that move your team's key metrics.</p>\n</li>\n<li>\n<p><strong>Build</strong>: Scope, validate and pursue new levers to accelerate our business. This could be building new products, testing new growth channels, launching new partnerships, or finding new ways to apply AI/automation.</p>\n</li>\n<li>\n<p><strong>Drive outcomes: </strong>Bring recommendations to your counterparts in product, growth, finance or operations, tell them what's happening and why, and what next steps should be.</p>\n</li>\n</ul>\n<p><strong>Why you will (or won't) like working here</strong></p>\n<ul>\n<li>\n<p><strong>No corporate fluff:</strong> We’re a team of insatiable learners and overachievers who care deeply about solving interesting problems and making a real impact. Every person owns a critical domain. There is no bloat, unnecessary meetings, or layers of approvals.</p>\n</li>\n<li>\n<p><strong>No slides:</strong> If you've worked in consulting, you know what it feels like to be up at 3am reformatting a deck. That doesn't exist here. The only work that gets done at Jerry is work that will materially change the trajectory of our business — an important product, a new growth channel, a key metric, a critical partner relationship, etc.</p>\n</li>\n<li>\n<p><strong>Hands-on: </strong>This is not a pure strategy role, you will own execution. Your day-to-day will be surfacing analytical insights, driving decisions, and seeing them through end-to-end.</p>\n</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<ul>\n<li>\n<p><strong>Structured thinker: </strong>You break ambiguous problems into clear hypotheses before touching data. You're analytically strong (comfortable with SQL or Python) but your instinct is to ask \"what are we trying to solve here?\" before jumping to \"what should I build?\"</p>\n</li>\n<li>\n<p><strong>Direct communicator:</strong> You can walk a skeptical stakeholder through a complex finding and get buy-in quickly. You write clearly, speak precisely, and don't bury the lede.</p>\n</li>\n<li>\n<p><strong>Owner/driver: </strong>You act like your name is on the door. If something is broken, you feel responsible for fixing it, even if it’s outside of your swim lane. You’re a driver, not a passenger.</p>\n</li>\n</ul>\n<p><strong>What you bring</strong></p>\n<ul>\n<li>\n<p>4+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment.</p>\n</li>\n<li>\n<p>Strong analytical skills; ability to pull, structure, and interpret data independently.</p>\n</li>\n<li>\n<p>Track record of owning ambiguous problems and delivering impact.</p>\n</li>\n<li>\n<p>Clear, persuasive communicator who can influence decisions at the leadership level.</p>\n</li>\n</ul>\n<p><strong>Our tools</strong></p>\n<p>SQL (Clickhouse), Metabase, Python, Jupyter Hub, GitHub.</p>\n<p><em>Not necessary to have experience with the specific tech listed above. Thinking ability matters more to us than technical proficiency with any particular tool/language.</em></p>\n<p><strong>Compensation</strong></p>\n<p>This position offers base salary and stock options. The base salary for this position within New York and San Francisco is $160,000—$190,000 USD, but we can be flexible based on your prior experience, leveling and location. We also offer comprehensive benefits including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with 4% employer matching, and wellness benefits, among others.</p>\n<p><strong>Location</strong></p>\n<p>We support remote work from AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, and Ontario, but if you prefer in-person or hybrid, we also have offices in New York City, Palo Alto, Chicago, and Toronto. We also spend a week together as a company twice a year.</p>\n<p><em>While we appreciate your interest and application, due to the volume of applications we receive, only applicants under consideration will be contacted.</em></p>\n<p><em><strong>Please note: </strong></em><a href=\"http://Jerry.ai\"><em><strong>Jerry.ai</strong></em></a><em><strong> is only able to hire full-time salaried employees who currently reside in AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, or Ontario, Canada, and full-time hourly employees who currently reside in AZ, FL, GA, NV, NY, NC, TN, TX, UT, or VA. Unfortunately, we cannot accept applications from candidates residing elsewhere at this time.</strong></em></p>\n<p><em>Jerry.ai is proud to be an Equal Employment Opportunity employer. We prohibit discrimination based on race, religion, color, national origin, sex, pregnancy, reproductive health decisions or related medical conditions, sexual orientation, gender identity, gender expression, age, veteran status, disability, genetic information, or other characteristics protected by applicable local, state or federal laws.</em></p>\n<p><em>Jerry.ai is committed to providing reasonable accommodations for individuals with disabilities in our job application process. If you need assistance or an accommodation due to a disability, please contact us at </em><a href=\"mailto:recruiting@getjerry.com\"><em>recruiting@jerry.ai</em></a></p>\n<p><em>The successful candidate’s starting pay will fall within the pay range listed on this job posting, determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation may include opportunities for equity grants.</em></p>\n<p><em>We offer a comprehensive benefits package to regular employees, including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with employer matching, and wellness benefits, among others. Equity opportunities may also be part of your total rewards package. Part-time, contract, or freelance roles may not be eligible for certain benefits.</em></p>\n<p><strong>About Jerry.ai</strong></p>\n<p>Jerry is building the first AI-powered advisor to manage all your physical assets.</p>\n<p>Your car, home, and motorcycle aren't just purchases, they're the physical embodiment of the life you've worked hard to build. Yet the experience of owning them is stuck in the 90s. Every step of the journey — buying, insuring, maintaining, repairing, selling — is fragmented, complicated, and expensive.</p>\n<p>Imagine having a trusted friend in your pocket who takes care of everything: they find you the right car or home at the right price, lock in the best insurance rate without you lifting a finger, remind you before that service appointment turns into an expensive repair, and help you sell at the best price when the time is right. That friend is Jerry.</p>\n<p>We started with car insurance in 2019, became one of the top 3 brokers in the U.S., then added driving insights, diagnostics, and a repair marketplace. We've reached 5M+ customers, raised $240M+, and achieved profitability in 2024. We're now expanding into home, motorcycle, RV, and beyond.</p>\n<p>Led by serial entrepreneurs and backed by Y Combinator, our team comprises talented and big-hearted leaders from places like Nvidia, Meta, Amazon, BCG, McKinsey, Bain, and GEICO. Our culture is the #1 reason people join Jerry and stay — we are a small and mighty team of competitive but kind people who think and act like owners, care deeply about the quality and impact of our work, and are relentless in our pursuit of learning and mastery over our craft.</p>\n<p>We are proud to consistently rank as one of Y Combinator's Top Companies, Forbes and Statista's Best Startup Employers, and to have received other accolades in fintech and insurtech innovation, workplace culture, and leadership.</p>\n<p>We support remote work for most roles, but if you prefer in-person or hybrid, we also have offices in Palo Alto, New York City, Chicago, and Toronto.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-data-scientist-growth-stage-startup-jerry</p>",
+      "posted_at": "2026-12-14T16:59:54.915+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "75a15764-77c7-49a4-8e2c-73bf7c7c1392",
+      "title": "Staff Data Scientist (growth-stage startup)",
+      "url": "https://remotejobs.org/remote-jobs/staff-data-scientist-growth-stage-startup-jerry",
+      "apply_url": "https://remotejobs.org/remote-jobs/staff-data-scientist-growth-stage-startup-jerry",
+      "company": {
+        "name": "Jerry",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/6d76d60b0491aff4bf82b8d6e724ae66ad582ad0c1dd81fbfc9a527c615b94b2.webp",
+        "website": "https://jerry.co",
+        "url": "https://remotejobs.org/companies/jerry"
+      },
+      "category": {
+        "name": "Data Science",
+        "slug": "data-science"
+      },
+      "location": "New York, New York",
+      "location_normalization": {
+        "raw": "New York, New York",
+        "input": {
+          "workArrangement": "remote"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "US"
+        ],
+        "allowed_subdivisions": [
+          "US-NY"
+        ],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": "staff",
+        "role_family": "data-science",
+        "required_skills": [],
+        "mentioned_skills": [
+          "python",
+          "sql"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": [
+          {
+            "text": "6+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment",
+            "maximum_years": null,
+            "minimum_years": 6,
+            "classification": "mentioned"
+          }
+        ]
+      },
+      "salary_min": 200000,
+      "salary_max": 230000,
+      "salary_text": "USD 200,000–230,000/year",
+      "salary_source_text": null,
+      "salary_currency": "USD",
+      "salary_period": "year",
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "3967a27e-69bf-4450-aee8-32165a9f9ccd",
+      "direct_apply": null,
+      "description": "<p><strong>About us</strong></p>\n<p><a href=\"http://Jerry.ai\">Jerry.ai</a> is a profitable, Series C, YC-backed tech startup with 5M+ customers and $240M in funding. We’re building the first AI-powered advisor to manage all your physical assets. We started with the car in 2019, now we’re expanding into new verticals (e.g. home, motorcycle, RV, boat) and accelerating our growth.</p>\n<p><strong>About the team</strong></p>\n<p>The Data Science &#x26; Analytics team is the strategic and analytical horsepower behind our relentless growth in a highly competitive market and despite headwinds. They’re primarily ex-BCG, McKinsey, and Bain consultants. Every product vertical or critical initiative has a Data Science &#x26; Analytics team member embedded — they own data analysis, insights &#x26; strategy, and drive our teams towards our next goal: reach 50M customers and become a $10B business in the next 4 years.</p>\n<p>In 2026, we launched 5 new products — home insurance, property tax, motorcycle insurance, car repair shop bids, and roadside assistance. We’re adding 1-2 Data Science and Analytics team members to drive impact in one of these key areas:</p>\n<ul>\n<li>\n<p>Growth — paid and organic marketing, market expansion, supply and distribution partnerships</p>\n</li>\n<li>\n<p>Product — building 0-1 products, scaling existing products</p>\n</li>\n</ul>\n<p>Note: Our priority is finding the right people, we are flexible on job leveling/title.</p>\n<p><strong>About the role</strong></p>\n<p>You'll be embedded in a product team or a business unit that sits across products, and own the following:</p>\n<ul>\n<li>\n<p><strong>Strategy</strong>: Define what business questions we should answer. Develop a hypothesis and next steps, prioritize, and create solutions with cross-functional partners.</p>\n</li>\n<li>\n<p><strong>Data and insights: </strong>Define metrics, build reports, run analyses, design experiments, and surface data insights that move your team's key metrics.</p>\n</li>\n<li>\n<p><strong>Build</strong>: Scope, validate and pursue new levers to accelerate our business. This could be building new products, testing new growth channels, launching new partnerships, or finding new ways to apply AI/automation.</p>\n</li>\n<li>\n<p><strong>Drive outcomes: </strong>Bring recommendations to your counterparts in product, growth, finance or operations, tell them what's happening and why, and what next steps should be.</p>\n</li>\n</ul>\n<p><strong>Why you will (or won't) like working here</strong></p>\n<ul>\n<li>\n<p><strong>No corporate fluff:</strong> We’re a team of insatiable learners and overachievers who care deeply about solving interesting problems and making a real impact. Every person owns a critical domain. There is no bloat, unnecessary meetings, or layers of approvals.</p>\n</li>\n<li>\n<p><strong>No slides:</strong> If you've worked in consulting, you know what it feels like to be up at 3am reformatting a deck. That doesn't exist here. The only work that gets done at Jerry is work that will materially change the trajectory of our business — an important product, a new growth channel, a key metric, a critical partner relationship, etc.</p>\n</li>\n<li>\n<p><strong>Hands-on: </strong>This is not a pure strategy role, you will own execution. Your day-to-day will be surfacing analytical insights, driving decisions, and seeing them through end-to-end.</p>\n</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<ul>\n<li>\n<p><strong>Structured thinker: </strong>You break ambiguous problems into clear hypotheses before touching data. You're analytically strong (comfortable with SQL or Python) but your instinct is to ask \"what are we trying to solve here?\" before jumping to \"what should I build?\"</p>\n</li>\n<li>\n<p><strong>Direct communicator:</strong> You can walk a skeptical stakeholder through a complex finding and get buy-in quickly. You write clearly, speak precisely, and don't bury the lede.</p>\n</li>\n<li>\n<p><strong>Owner/driver: </strong>You act like your name is on the door. If something is broken, you feel responsible for fixing it, even if it’s outside of your swim lane. You’re a driver, not a passenger.</p>\n</li>\n</ul>\n<p><strong>What you bring</strong></p>\n<ul>\n<li>\n<p>6+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment.</p>\n</li>\n<li>\n<p>Strong analytical skills; ability to pull, structure, and interpret data independently.</p>\n</li>\n<li>\n<p>Track record of owning ambiguous problems and delivering impact.</p>\n</li>\n<li>\n<p>Clear, persuasive communicator who can influence decisions at the leadership level.</p>\n</li>\n</ul>\n<p><strong>Our tools</strong></p>\n<p>SQL (Clickhouse), Metabase, Python, Jupyter Hub, GitHub.</p>\n<p><em>Not necessary to have experience with the specific tech listed above. Thinking ability matters more to us than technical proficiency with any particular tool/language.</em></p>\n<p><strong>Compensation</strong></p>\n<p>This position offers base salary and stock options. The base salary for this position within New York and San Francisco is $200,000—$230,000 USD, but we can be flexible based on your prior experience, leveling and location. We also offer comprehensive benefits including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with 4% employer matching, and wellness benefits, among others.</p>\n<p><strong>Location</strong></p>\n<p>We support remote work from AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, and Ontario, but if you prefer in-person or hybrid, we also have offices in New York City, Palo Alto, Chicago, and Toronto. We also spend a week together as a company twice a year.</p>\n<p><em>While we appreciate your interest and application, due to the volume of applications we receive, only applicants under consideration will be contacted.</em></p>\n<p><em><strong>Please note: </strong></em><a href=\"http://Jerry.ai\"><em><strong>Jerry.ai</strong></em></a><em><strong> is only able to hire full-time salaried employees who currently reside in AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, or Ontario, Canada, and full-time hourly employees who currently reside in AZ, FL, GA, NV, NY, NC, TN, TX, UT, or VA. Unfortunately, we cannot accept applications from candidates residing elsewhere at this time.</strong></em></p>\n<p><em>Jerry.ai is proud to be an Equal Employment Opportunity employer. We prohibit discrimination based on race, religion, color, national origin, sex, pregnancy, reproductive health decisions or related medical conditions, sexual orientation, gender identity, gender expression, age, veteran status, disability, genetic information, or other characteristics protected by applicable local, state or federal laws.</em></p>\n<p><em>Jerry.ai is committed to providing reasonable accommodations for individuals with disabilities in our job application process. If you need assistance or an accommodation due to a disability, please contact us at </em><a href=\"mailto:recruiting@getjerry.com\"><em>recruiting@jerry.ai</em></a></p>\n<p><em>The successful candidate’s starting pay will fall within the pay range listed on this job posting, determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation may include opportunities for equity grants.</em></p>\n<p><em>We offer a comprehensive benefits package to regular employees, including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with employer matching, and wellness benefits, among others. Equity opportunities may also be part of your total rewards package. Part-time, contract, or freelance roles may not be eligible for certain benefits.</em></p>\n<p><strong>About Jerry.ai</strong></p>\n<p>Jerry is building the first AI-powered advisor to manage all your physical assets.</p>\n<p>Your car, home, and motorcycle aren't just purchases, they're the physical embodiment of the life you've worked hard to build. Yet the experience of owning them is stuck in the 90s. Every step of the journey — buying, insuring, maintaining, repairing, selling — is fragmented, complicated, and expensive.</p>\n<p>Imagine having a trusted friend in your pocket who takes care of everything: they find you the right car or home at the right price, lock in the best insurance rate without you lifting a finger, remind you before that service appointment turns into an expensive repair, and help you sell at the best price when the time is right. That friend is Jerry.</p>\n<p>We started with car insurance in 2019, became one of the top 3 brokers in the U.S., then added driving insights, diagnostics, and a repair marketplace. We've reached 5M+ customers, raised $240M+, and achieved profitability in 2024. We're now expanding into home, motorcycle, RV, and beyond.</p>\n<p>Led by serial entrepreneurs and backed by Y Combinator, our team comprises talented and big-hearted leaders from places like Nvidia, Meta, Amazon, BCG, McKinsey, Bain, and GEICO. Our culture is the #1 reason people join Jerry and stay — we are a small and mighty team of competitive but kind people who think and act like owners, care deeply about the quality and impact of our work, and are relentless in our pursuit of learning and mastery over our craft.</p>\n<p>We are proud to consistently rank as one of Y Combinator's Top Companies, Forbes and Statista's Best Startup Employers, and to have received other accolades in fintech and insurtech innovation, workplace culture, and leadership.</p>\n<p>We support remote work for most roles, but if you prefer in-person or hybrid, we also have offices in Palo Alto, New York City, Chicago, and Toronto.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/staff-data-scientist-growth-stage-startup-jerry</p>",
+      "posted_at": "2026-12-14T16:59:30.067+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "bcdd75d1-6141-4167-ba1c-b7de2fd52a4e",
+      "title": "Senior Associate, Business Operations (growth-stage startup)",
+      "url": "https://remotejobs.org/remote-jobs/senior-associate-business-operations-growth-stage-startup-jerry",
+      "apply_url": "https://remotejobs.org/remote-jobs/senior-associate-business-operations-growth-stage-startup-jerry",
+      "company": {
+        "name": "Jerry",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/6d76d60b0491aff4bf82b8d6e724ae66ad582ad0c1dd81fbfc9a527c615b94b2.webp",
+        "website": "https://jerry.co",
+        "url": "https://remotejobs.org/companies/jerry"
+      },
+      "category": {
+        "name": "Data Science",
+        "slug": "data-science"
+      },
+      "location": "New York, New York",
+      "location_normalization": {
+        "raw": "New York, New York",
+        "input": {
+          "workArrangement": "remote"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "US"
+        ],
+        "allowed_subdivisions": [
+          "US-NY"
+        ],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": "senior",
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [
+          "python",
+          "sql"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": [
+          {
+            "text": "2+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment",
+            "maximum_years": null,
+            "minimum_years": 2,
+            "classification": "mentioned"
+          }
+        ]
+      },
+      "salary_min": 140000,
+      "salary_max": 160000,
+      "salary_text": "USD 140,000–160,000/year",
+      "salary_source_text": null,
+      "salary_currency": "USD",
+      "salary_period": "year",
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "4669d506-d201-4a18-aafc-dc3ad0047fcb",
+      "direct_apply": null,
+      "description": "<p><strong>About us</strong></p>\n<p><a href=\"http://Jerry.ai\">Jerry.ai</a> is a profitable, Series C, YC-backed startup with 5M+ customers and $240M in funding. We’re building the first AI-powered advisor to manage all your physical assets. We started with the car in 2019, now we’re expanding into new verticals (e.g. home, motorcycle, RV, boat) and accelerating our growth.</p>\n<p><strong>About the team</strong></p>\n<p>The Business Operations &#x26; Analytics team is the strategic and analytical horsepower behind our relentless growth in a highly competitive market and despite headwinds. They’re primarily ex-BCG, McKinsey, and Bain consultants. Every product vertical or critical initiative has a Business Operations &#x26; Analytics team member embedded — they own data analysis, insights &#x26; strategy, and drive our teams towards our next goal: reach 50M customers and become a $10B business in the next 4 years.</p>\n<p>In 2026, we launched 5 new products — home insurance, property tax, motorcycle insurance, car repair shop bids, and roadside assistance. We’re adding 1-2 BizOps and Analytics team members to drive impact in one of these key areas:</p>\n<ul>\n<li>\n<p>Growth — paid and organic marketing, market expansion, supply and distribution partnerships</p>\n</li>\n<li>\n<p>Product — building 0-1 products, scaling existing products</p>\n</li>\n</ul>\n<p>Note: Our priority is finding the right people, we are flexible on job leveling/title.</p>\n<p><strong>About the role</strong></p>\n<p>You'll be embedded in a product team or a business unit that sits across products, and own the following:</p>\n<ul>\n<li>\n<p><strong>Strategy</strong>: Define what business questions we should answer. Develop a hypothesis and next steps, prioritize, and create solutions with cross-functional partners.</p>\n</li>\n<li>\n<p><strong>Data and insights: </strong>Define metrics, build reports, run analyses, design experiments, and surface data insights that move your team's key metrics.</p>\n</li>\n<li>\n<p><strong>Build</strong>: Scope, validate and pursue new levers to accelerate our business. This could be building new products, testing new growth channels, launching new partnerships, or finding new ways to apply AI/automation.</p>\n</li>\n<li>\n<p><strong>Drive outcomes: </strong>Bring recommendations to your counterparts in product, growth, finance or operations, tell them what's happening and why, and what next steps should be.</p>\n</li>\n</ul>\n<p><strong>Why you will (or won't) like working here</strong></p>\n<ul>\n<li>\n<p><strong>No corporate fluff:</strong> We’re a team of insatiable learners and overachievers who care deeply about solving interesting problems and making a real impact. Every person owns a critical domain. There is no bloat, unnecessary meetings, or layers of approvals.</p>\n</li>\n<li>\n<p><strong>No slides:</strong> If you've worked in consulting, you know what it feels like to be up at 3am reformatting a deck. That doesn't exist here. The only work that gets done at Jerry is work that will materially change the trajectory of our business — an important product, a new growth channel, a key metric, a critical partner relationship, etc.</p>\n</li>\n<li>\n<p><strong>Hands-on: </strong>This is not a pure strategy role, you will own execution. Your day-to-day will be surfacing analytical insights, driving decisions, and seeing them through end-to-end.</p>\n</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<ul>\n<li>\n<p><strong>Structured thinker: </strong>You break ambiguous problems into clear hypotheses before touching data. You're analytically strong (comfortable with SQL or Python) but your instinct is to ask \"what are we trying to solve here?\" before jumping to \"what should I build?\"</p>\n</li>\n<li>\n<p><strong>Direct communicator:</strong> You can walk a skeptical stakeholder through a complex finding and get buy-in quickly. You write clearly, speak precisely, and don't bury the lede.</p>\n</li>\n<li>\n<p><strong>Owner/driver: </strong>You act like your name is on the door. If something is broken, you feel responsible for fixing it, even if it’s outside of your swim lane. You’re a driver, not a passenger.</p>\n</li>\n</ul>\n<p><strong>What you bring</strong></p>\n<ul>\n<li>\n<p>2+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment.</p>\n</li>\n<li>\n<p>Strong analytical skills; ability to pull, structure, and interpret data independently.</p>\n</li>\n<li>\n<p>Track record of owning ambiguous problems and delivering impact.</p>\n</li>\n<li>\n<p>Clear, persuasive communicator who can influence decisions at the leadership level.</p>\n</li>\n</ul>\n<p><strong>Our tools</strong></p>\n<p>SQL (Clickhouse), Metabase, Python, Jupyter Hub, GitHub.</p>\n<p><em>Not necessary to have experience with the specific tech listed above. Thinking ability matters more to us than technical proficiency with any particular tool/language.</em></p>\n<p><strong>Compensation</strong></p>\n<p>This position offers base salary and stock options. The base salary for this position within New York and San Francisco is $140,000—160,000 USD, but we can be flexible based on your prior experience, leveling and location. We also offer comprehensive benefits including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with 4% employer matching, and wellness benefits, among others.</p>\n<p><strong>Location</strong></p>\n<p>We support remote work from AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, and Ontario, but if you prefer in-person or hybrid, we also have offices in New York City, Palo Alto, Chicago, and Toronto. We also spend a week together as a company twice a year.</p>\n<p><em>While we appreciate your interest and application, due to the volume of applications we receive, only applicants under consideration will be contacted.</em></p>\n<p><em><strong>Please note: </strong></em><a href=\"http://Jerry.ai\"><em><strong>Jerry.ai</strong></em></a><em><strong> is only able to hire full-time salaried employees who currently reside in AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, or Ontario, Canada, and full-time hourly employees who currently reside in AZ, FL, GA, NV, NY, NC, TN, TX, UT, or VA. Unfortunately, we cannot accept applications from candidates residing elsewhere at this time.</strong></em></p>\n<p><em>Jerry.ai is proud to be an Equal Employment Opportunity employer. We prohibit discrimination based on race, religion, color, national origin, sex, pregnancy, reproductive health decisions or related medical conditions, sexual orientation, gender identity, gender expression, age, veteran status, disability, genetic information, or other characteristics protected by applicable local, state or federal laws.</em></p>\n<p><em>Jerry.ai is committed to providing reasonable accommodations for individuals with disabilities in our job application process. If you need assistance or an accommodation due to a disability, please contact us at </em><a href=\"mailto:recruiting@getjerry.com\"><em>recruiting@jerry.ai</em></a></p>\n<p><em>The successful candidate’s starting pay will fall within the pay range listed on this job posting, determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation may include opportunities for equity grants.</em></p>\n<p><em>We offer a comprehensive benefits package to regular employees, including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with employer matching, and wellness benefits, among others. Equity opportunities may also be part of your total rewards package. Part-time, contract, or freelance roles may not be eligible for certain benefits.</em></p>\n<p><strong>About Jerry.ai</strong></p>\n<p>Jerry is building the first AI-powered advisor to manage all your physical assets.</p>\n<p>Your car, home, and motorcycle aren't just purchases, they're the physical embodiment of the life you've worked hard to build. Yet the experience of owning them is stuck in the 90s. Every step of the journey — buying, insuring, maintaining, repairing, selling — is fragmented, complicated, and expensive.</p>\n<p>Imagine having a trusted friend in your pocket who takes care of everything: they find you the right car or home at the right price, lock in the best insurance rate without you lifting a finger, remind you before that service appointment turns into an expensive repair, and help you sell at the best price when the time is right. That friend is Jerry.</p>\n<p>We started with car insurance in 2019, became one of the top 3 brokers in the U.S., then added driving insights, diagnostics, and a repair marketplace. We've reached 5M+ customers, raised $240M+, and achieved profitability in 2024. We're now expanding into home, motorcycle, RV, and beyond.</p>\n<p>Led by serial entrepreneurs and backed by Y Combinator, our team comprises talented and big-hearted leaders from places like Nvidia, Meta, Amazon, BCG, McKinsey, Bain, and GEICO. Our culture is the #1 reason people join Jerry and stay — we are a small and mighty team of competitive but kind people who think and act like owners, care deeply about the quality and impact of our work, and are relentless in our pursuit of learning and mastery over our craft.</p>\n<p>We are proud to consistently rank as one of Y Combinator's Top Companies, Forbes and Statista's Best Startup Employers, and to have received other accolades in fintech and insurtech innovation, workplace culture, and leadership.</p>\n<p>We support remote work for most roles, but if you prefer in-person or hybrid, we also have offices in Palo Alto, New York City, Chicago, and Toronto.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-associate-business-operations-growth-stage-startup-jerry</p>",
+      "posted_at": "2026-12-14T16:57:45.729+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "2fa77e09-7084-4c74-8d89-146efe18844f",
+      "title": "Senior Manager, Business Operations (growth-stage startup)",
+      "url": "https://remotejobs.org/remote-jobs/senior-manager-business-operations-growth-stage-startup-jerry",
+      "apply_url": "https://remotejobs.org/remote-jobs/senior-manager-business-operations-growth-stage-startup-jerry",
+      "company": {
+        "name": "Jerry",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/6d76d60b0491aff4bf82b8d6e724ae66ad582ad0c1dd81fbfc9a527c615b94b2.webp",
+        "website": "https://jerry.co",
+        "url": "https://remotejobs.org/companies/jerry"
+      },
+      "category": {
+        "name": "Data Science",
+        "slug": "data-science"
+      },
+      "location": "New York, New York",
+      "location_normalization": {
+        "raw": "New York, New York",
+        "input": {
+          "workArrangement": "remote"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "US"
+        ],
+        "allowed_subdivisions": [
+          "US-NY"
+        ],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "partial",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [
+          "python",
+          "sql"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": [
+          {
+            "text": "6+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment",
+            "maximum_years": null,
+            "minimum_years": 6,
+            "classification": "mentioned"
+          }
+        ]
+      },
+      "salary_min": 200000,
+      "salary_max": 230000,
+      "salary_text": "USD 200,000–230,000/year",
+      "salary_source_text": null,
+      "salary_currency": "USD",
+      "salary_period": "year",
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "9557212a-f2ce-4992-a4de-0580cb37e845",
+      "direct_apply": null,
+      "description": "<p><strong>About us</strong></p>\n<p><a href=\"http://Jerry.ai\">Jerry.ai</a> is a profitable, Series C, YC-backed tech startup with 5M+ customers and $240M in funding. We’re building the first AI-powered advisor to manage all your physical assets. We started with the car in 2019, now we’re expanding into new verticals (e.g. home, motorcycle, RV, boat) and accelerating our growth.</p>\n<p><strong>About the team</strong></p>\n<p>The Business Operations &#x26; Analytics team is the strategic and analytical horsepower behind our relentless growth in a highly competitive market and despite headwinds. They’re primarily ex-BCG, McKinsey, and Bain consultants. Every product vertical or critical initiative has a Business Operations &#x26; Analytics team member embedded — they own data analysis, insights &#x26; strategy, and drive our teams towards our next goal: reach 50M customers and become a $10B business in the next 4 years.</p>\n<p>In 2026, we launched 5 new products — home insurance, property tax, motorcycle insurance, car repair shop bids, and roadside assistance. We’re adding 1-2 BizOps and Analytics team members to drive impact in one of these key areas:</p>\n<ul>\n<li>\n<p>Growth — paid and organic marketing, market expansion, supply and distribution partnerships</p>\n</li>\n<li>\n<p>Product — building 0-1 products, scaling existing products</p>\n</li>\n</ul>\n<p>Note: Our priority is finding the right people, we are flexible on job leveling/title.</p>\n<p><strong>About the role</strong></p>\n<p>You'll be embedded in a product team or a business unit that sits across products, and own the following:</p>\n<ul>\n<li>\n<p><strong>Strategy</strong>: Define what business questions we should answer. Develop a hypothesis and next steps, prioritize, and create solutions with cross-functional partners.</p>\n</li>\n<li>\n<p><strong>Data and insights: </strong>Define metrics, build reports, run analyses, design experiments, and surface data insights that move your team's key metrics.</p>\n</li>\n<li>\n<p><strong>Build</strong>: Scope, validate and pursue new levers to accelerate our business. This could be building new products, testing new growth channels, launching new partnerships, or finding new ways to apply AI/automation.</p>\n</li>\n<li>\n<p><strong>Drive outcomes: </strong>Bring recommendations to your counterparts in product, growth, finance or operations, tell them what's happening and why, and what next steps should be.</p>\n</li>\n</ul>\n<p><strong>Why you will (or won't) like working here</strong></p>\n<ul>\n<li>\n<p><strong>No corporate fluff:</strong> We’re a team of insatiable learners and overachievers who care deeply about solving interesting problems and making a real impact. Every person owns a critical domain. There is no bloat, unnecessary meetings, or layers of approvals.</p>\n</li>\n<li>\n<p><strong>No slides:</strong> If you've worked in consulting, you know what it feels like to be up at 3am reformatting a deck. That doesn't exist here. The only work that gets done at Jerry is work that will materially change the trajectory of our business — an important product, a new growth channel, a key metric, a critical partner relationship, etc.</p>\n</li>\n<li>\n<p><strong>Hands-on: </strong>This is not a pure strategy role, you will own execution. Your day-to-day will be surfacing analytical insights, driving decisions, and seeing them through end-to-end.</p>\n</li>\n</ul>\n<p><strong>Who you are</strong></p>\n<ul>\n<li>\n<p><strong>Structured thinker: </strong>You break ambiguous problems into clear hypotheses before touching data. You're analytically strong (comfortable with SQL or Python) but your instinct is to ask \"what are we trying to solve here?\" before jumping to \"what should I build?\"</p>\n</li>\n<li>\n<p><strong>Direct communicator:</strong> You can walk a skeptical stakeholder through a complex finding and get buy-in quickly. You write clearly, speak precisely, and don't bury the lede.</p>\n</li>\n<li>\n<p><strong>Owner/driver: </strong>You act like your name is on the door. If something is broken, you feel responsible for fixing it, even if it’s outside of your swim lane. You’re a driver, not a passenger.</p>\n</li>\n</ul>\n<p><strong>What you bring</strong></p>\n<ul>\n<li>\n<p>6+ years of experience in management/strategy consulting, venture capital, or high-growth startup environment.</p>\n</li>\n<li>\n<p>Strong analytical skills; ability to pull, structure, and interpret data independently.</p>\n</li>\n<li>\n<p>Track record of owning ambiguous problems and delivering impact.</p>\n</li>\n<li>\n<p>Clear, persuasive communicator who can influence decisions at the leadership level.</p>\n</li>\n</ul>\n<p><strong>Our tools</strong></p>\n<p>SQL (Clickhouse), Metabase, Python, Jupyter Hub, GitHub.</p>\n<p><em>Not necessary to have experience with the specific tech listed above. Thinking ability matters more to us than technical proficiency with any particular tool/language.</em></p>\n<p><strong>Compensation</strong></p>\n<p>This position offers base salary and stock options. The base salary for this position within New York and San Francisco is $200,000—$230,000 USD, but we can be flexible based on your prior experience, leveling and location. We also offer comprehensive benefits including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with 4% employer matching, and wellness benefits, among others.</p>\n<p><strong>Location</strong></p>\n<p>We support remote work from AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, and Ontario, but if you prefer in-person or hybrid, we also have offices in New York City, Palo Alto, Chicago, and Toronto. We also spend a week together as a company twice a year.</p>\n<p><em>While we appreciate your interest and application, due to the volume of applications we receive, only applicants under consideration will be contacted.</em></p>\n<p><em><strong>Please note: </strong></em><a href=\"http://Jerry.ai\"><em><strong>Jerry.ai</strong></em></a><em><strong> is only able to hire full-time salaried employees who currently reside in AZ, CA, CO, FL, GA, IL, MA, NC, NJ, NV, NY, OR, TN, TX, UT, VA, or Ontario, Canada, and full-time hourly employees who currently reside in AZ, FL, GA, NV, NY, NC, TN, TX, UT, or VA. Unfortunately, we cannot accept applications from candidates residing elsewhere at this time.</strong></em></p>\n<p><em>Jerry.ai is proud to be an Equal Employment Opportunity employer. We prohibit discrimination based on race, religion, color, national origin, sex, pregnancy, reproductive health decisions or related medical conditions, sexual orientation, gender identity, gender expression, age, veteran status, disability, genetic information, or other characteristics protected by applicable local, state or federal laws.</em></p>\n<p><em>Jerry.ai is committed to providing reasonable accommodations for individuals with disabilities in our job application process. If you need assistance or an accommodation due to a disability, please contact us at </em><a href=\"mailto:recruiting@getjerry.com\"><em>recruiting@jerry.ai</em></a></p>\n<p><em>The successful candidate’s starting pay will fall within the pay range listed on this job posting, determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation may include opportunities for equity grants.</em></p>\n<p><em>We offer a comprehensive benefits package to regular employees, including health, dental, and vision coverage, paid time off, paid parental leave, 401(K) plan with employer matching, and wellness benefits, among others. Equity opportunities may also be part of your total rewards package. Part-time, contract, or freelance roles may not be eligible for certain benefits.</em></p>\n<p><strong>About Jerry.ai</strong></p>\n<p>Jerry is building the first AI-powered advisor to manage all your physical assets.</p>\n<p>Your car, home, and motorcycle aren't just purchases, they're the physical embodiment of the life you've worked hard to build. Yet the experience of owning them is stuck in the 90s. Every step of the journey — buying, insuring, maintaining, repairing, selling — is fragmented, complicated, and expensive.</p>\n<p>Imagine having a trusted friend in your pocket who takes care of everything: they find you the right car or home at the right price, lock in the best insurance rate without you lifting a finger, remind you before that service appointment turns into an expensive repair, and help you sell at the best price when the time is right. That friend is Jerry.</p>\n<p>We started with car insurance in 2019, became one of the top 3 brokers in the U.S., then added driving insights, diagnostics, and a repair marketplace. We've reached 5M+ customers, raised $240M+, and achieved profitability in 2024. We're now expanding into home, motorcycle, RV, and beyond.</p>\n<p>Led by serial entrepreneurs and backed by Y Combinator, our team comprises talented and big-hearted leaders from places like Nvidia, Meta, Amazon, BCG, McKinsey, Bain, and GEICO. Our culture is the #1 reason people join Jerry and stay — we are a small and mighty team of competitive but kind people who think and act like owners, care deeply about the quality and impact of our work, and are relentless in our pursuit of learning and mastery over our craft.</p>\n<p>We are proud to consistently rank as one of Y Combinator's Top Companies, Forbes and Statista's Best Startup Employers, and to have received other accolades in fintech and insurtech innovation, workplace culture, and leadership.</p>\n<p>We support remote work for most roles, but if you prefer in-person or hybrid, we also have offices in Palo Alto, New York City, Chicago, and Toronto.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-manager-business-operations-growth-stage-startup-jerry</p>",
+      "posted_at": "2026-12-14T16:57:09.874+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
       "id": "cca602a0-010e-43da-a5bc-b5e74860bd6a",
       "title": "Associate Principal, US Market Access Pricing & Analytics",
       "url": "https://remotejobs.org/remote-jobs/associate-principal-us-market-access-pricing-analytics-avalere-health",
@@ -10107,307 +10415,6 @@
       "direct_apply": null,
       "description": "<h2><strong>Senior Data Engineer</strong></h2><p><strong>Location: </strong>Remote. (Eastern &#x26; Central time zones only. Some travel required.)</p><h2><strong>About Us</strong></h2><p><a href=\"https://jobicy.com/company/clasp\">Clasp</a> is a mission-driven, venture-backed startup transforming access to education and career pathways. A college education was always meant to lead to economic mobility. But with rising costs and shrinking loan availability, many working-class and first-generation students don’t have the money they need to finish school. That’s where Clasp comes in. We’re the market leader in institutionally funded gap loan programs. We partner with schools to design, launch and manage lending programs that keep students enrolled, graduating and thriving.</p><p>Fresh off our Series B, Clasp is entering its next phase of growth. Recent recognition includes:</p><ul>\n<li>\n<p>TIME’s Best Inventions of 2026 (Loan-Linked Hiring)</p>\n</li>\n<li>\n<p>Forbes Fintech 50</p>\n</li>\n<li>\n<p>Business Insider: Top 14 Healthcare Startups to Watch in 2026 and 43 Startups to Bet Your Career On in 2025</p>\n</li>\n</ul><p>Our work spans two business lines:</p><p>Clasp Talent helps healthcare employers attract and retain critical talent by connecting them with diverse candidates and using student loan repayment as a powerful recruiting and retention tool. We meaningfully connect employers, educational institutions, and learners to drive mutual benefit.</p><p>Clasp Student Finance equips colleges and universities with lending technology to launch and operate their own private student loan programs, enabling schools to step in and support their students directly with financial aid. Recent federal financial aid changes are reshaping how institutions think about supporting their students, and Clasp Student Finance is poised to meet this moment. </p><h2><strong>Who We Need</strong></h2><p>Clasp is hiring a Senior Data Engineer to be a technical owner of our data platform. You'll design, scale, and evolve the pipelines and architecture that deliver reliable data on student loans, educational enrollment, and employment to teams across Clasp Student Finance and Clasp Talent, and to our partners. You'll take on complex, ambiguous problems on your own, make sound architectural tradeoffs, and think ahead to how those decisions affect downstream teams, systems, and the business. You'll also mentor teammates and build the patterns, tooling, and AI-supported workflows that raise the bar for the whole data team. The payoff for Clasp is a data platform that scales with the business: fewer outages, faster answers, and higher-quality data behind better decisions.</p><h2><strong>What You’ll Do</strong></h2><ul>\n<li>\n<p>Own the reliability, scalability, and long-term direction of Clasp's data pipeline end to end</p>\n</li>\n<li>\n<p>Design, build, and maintain DAGs and dbt models, and set the modeling standards and patterns the team follows</p>\n</li>\n<li>\n<p>Architect ETL/ELT pipelines that integrate data from third-party APIs, databases, and flat files, with monitoring, testing, and failure handling built in</p>\n</li>\n<li>\n<p>Lead design for new data sources and models, and evolve our cloud data architecture so data stays secure, accessible, cost-efficient, and well-governed</p>\n</li>\n<li>\n<p>Diagnose complex pipeline failures across upstream sources, transformation logic, and infrastructure, then put systemic fixes, alerting, and runbooks in place so issues don't recur</p>\n</li>\n<li>\n<p>Partner with stakeholders to anticipate their data needs, navigate competing priorities, and deliver reliable, well-documented data products</p>\n</li>\n<li>\n<p>Identify business continuity risks and single points of failure in the platform, and lead improvements to developer experience and platform architecture</p>\n</li>\n<li>\n<p>Raise the quality bar through thorough design and code reviews, and mentor teammates formally and informally</p>\n</li>\n<li>\n<p>Take an AI-first approach to documentation, tooling, and workflows so the team's knowledge of the codebase scales beyond any one person</p>\n</li>\n</ul><h2><strong>What You’ll Need</strong></h2><ul>\n<li>\n<p>Bachelor’s degree in Computer Science, Engineering, Mathematics, or a related field, or equivalent practical experience</p>\n</li>\n<li>\n<p>5+ years of hands-on data engineering experience, including ownership of production pipelines and architecture decisions</p>\n</li>\n<li>\n<p>Deep expertise designing, building, and maintaining DAGs and dbt models, including setting the modeling standards and patterns others follow</p>\n</li>\n<li>\n<p>Proven experience architecting ETL/ELT pipelines that integrate data from third-party APIs, databases, and flat files, with monitoring, testing, and failure handling built in</p>\n</li>\n<li>\n<p>Experience designing cloud-based data architecture and making explicit tradeoffs between security, accessibility, cost efficiency, and governance</p>\n</li>\n<li>\n<p>Strong judgment in ambiguous situations: you make pragmatic architectural decisions that balance speed, quality, and long-term impact, and you set new patterns when existing ones fall short</p>\n</li>\n<li>\n<p>A track record of owning relationships with non-technical stakeholders and turning their needs into reliable, well-documented data products</p>\n</li>\n<li>\n<p>Clear, early communication, both synchronous and asynchronous, especially around risks, tradeoffs, and technical decisions</p>\n</li>\n<li>\n<p>Experience mentoring engineers and giving thorough design and code reviews</p>\n</li>\n<li>\n<p>Comfort with high autonomy on a fast-paced, high-performing team, with the ownership and follow-through to set the pace for others</p>\n</li>\n<li>\n<p>Experience leveraging AI tools to improve documentation, tooling, and engineering workflows</p>\n</li>\n</ul><h2><strong>What We Give In Return</strong></h2><ul>\n<li>\n<p>Competitive cash and equity compensation</p>\n</li>\n<li>\n<p>Health benefits (health, dental, &#x26; vision)</p>\n</li>\n<li>\n<p>401k + match</p>\n</li>\n<li>\n<p>Flexible PTO policy</p>\n</li>\n<li>\n<p>Opportunities to grow and perform in a fast-paced environment alongside a stellar team</p>\n</li>\n</ul><h2><strong>Salary</strong></h2><p>The salary range for this position is competitive and will be commensurate with the candidate’s experience, qualifications, and industry knowledge, ranging between $135,000 to $165,000 annually. In addition to the base salary, we offer an attractive equity component as part of our compensation package, providing an opportunity for eligible employees to share in the success and growth of our company. We are committed to offering competitive compensation and benefits packages to attract and retain top talent.</p><p><strong>Working at Clasp<br></strong>Clasp is moving to a remote-first model in 2027. We've built our tools and norms to support flexible, focused work wherever you do your best thinking. To keep collaboration real-time, we hire team members based in the Eastern and Central time zones. Remote-first doesn't mean remote-only. We invest in intentional in-person time to strengthen relationships and stay connected to our mission. Team members should expect company-paid travel up to seven times per year, typically two to four days at a time, for team and company-wide gatherings, in addition to any role-specific travel.</p><p><strong>Work authorization<br></strong>This role is not eligible for immigration sponsorship, now or in the future. Candidates must be authorized to work in the United States for any employer.</p><p><strong>How we use AI in hiring<br></strong>Clasp uses AI-assisted tools in parts of our hiring process, such as AI notetakers transcribing or summarizing interviews, scheduling, and supporting evaluation in technical assessments. Humans review applications and make every hiring decision. AI tools don't make final decisions about any candidate. You're welcome to use AI to research Clasp and prepare, but during live interviews and assessments we want to hear your own thinking, so please don't use AI tools that generate or feed you responses in real time. If you'd like to be evaluated without AI tools, need an accommodation, or have questions about how we use these tools, email recruiting@clasp.com and we'll arrange another process where we can.</p><p><strong>Equal opportunity<br></strong>Clasp is an Equal Opportunity Employer. We don't discriminate based on race, color, religion, creed, sex (including pregnancy, childbirth, and related conditions), sexual orientation, gender identity or expression, national origin, ancestry, age, disability, genetic information, marital status, veteran or military status, citizenship status (except as required by law), or any other status protected by federal, state, or local law. Qualified applicants with arrest or conviction records will be considered in line with applicable fair chance laws. If you need a reasonable accommodation during the hiring process, email recruiting@clasp.com.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/senior-data-engineer-clasp</p>",
       "posted_at": "2026-12-12T09:31:28+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "20e78493-5bad-4f8d-b486-7c3616f34b6d",
-      "title": "Applied Scientist",
-      "url": "https://remotejobs.org/remote-jobs/applied-scientist-upstart-0fd7ffdf7a2b4734a6660371fabdc0aa",
-      "apply_url": "https://remotejobs.org/remote-jobs/applied-scientist-upstart-0fd7ffdf7a2b4734a6660371fabdc0aa",
-      "company": {
-        "name": "Upstart",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/e25f03c12f48168b7f0076767552272111981c9a17766c5174367d8441dbadce.jpeg",
-        "website": "https://upstart.com",
-        "url": "https://remotejobs.org/companies/upstart"
-      },
-      "category": {
-        "name": "Data Science",
-        "slug": "data-science"
-      },
-      "location": "Canada,  USA",
-      "location_normalization": {
-        "raw": "Canada,  USA",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "CA",
-          "US"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [
-          "python",
-          "sql"
-        ],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "0–2 years of experience in machine learning, applied statistics, or a related quantitative field",
-            "maximum_years": 2,
-            "minimum_years": 0,
-            "classification": "required"
-          }
-        ]
-      },
-      "salary_min": 141500,
-      "salary_max": 196000,
-      "salary_text": "USD 141,500–196,000/year",
-      "salary_source_text": "USD 141500 - 196000",
-      "salary_currency": "USD",
-      "salary_period": "year",
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><strong>About <a href=\"https://jobicy.com/company/upstart\">Upstart</a></strong></p><p>At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.</p><p>As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress.</p><p>We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you’ll have the support to work in the way that works best for you.</p><p>If you’re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we’d love to hear from you.</p><p><strong>The Team</strong></p><p>Upstart’s Machine Learning team applies machine learning and statistical methods to improve how we evaluate risk and make lending decisions. The team combines scientific research, experimentation, and engineering to develop models that support Upstart’s mission of expanding access to affordable credit.</p><p>As an Applied Scientist at Upstart, you will develop and evaluate machine learning models that address meaningful business problems. You will collaborate with scientists, engineers, and cross-functional partners to translate complex data into modeling improvements and measurable outcomes.</p><p><strong>How you’ll make an impact</strong></p><ul>\n<li>Develop, train, and evaluate machine learning models to improve predictive performance and support lending decisions.</li>\n<li>Analyze large datasets to identify patterns, develop features, and inform modeling approaches.</li>\n<li>Design and execute experiments to assess model performance, validate hypotheses, and identify opportunities for improvement.</li>\n<li>Collaborate with scientists and engineers to implement, monitor, and refine models in production environments.</li>\n<li>Document methodologies, communicate findings, and contribute to reproducible scientific workflows.</li>\n</ul><p><strong>Minimum Qualifications</strong></p><ul>\n<li>Bachelor’s degree in Computer Science, Engineering, Mathematics, Statistics, or a related field, or equivalent practical experience.</li>\n<li>0–2 years of experience in machine learning, applied statistics, or a related quantitative field.</li>\n<li>Experience developing or evaluating machine learning models using Python.</li>\n<li>Experience applying statistical methods, including hypothesis testing, regression, or predictive modeling, to quantitative datasets.</li>\n</ul><p><strong>Preferred Qualifications</strong></p><ul>\n<li>Advanced degree, ideally a PhD, in mathematics, applied mathematics, statistics, physics, econometrics, operations research, computer science, or a related quantitative field.</li>\n<li>Knowledge of supervised learning techniques, model evaluation, and feature engineering.</li>\n<li>Familiarity with machine learning frameworks such as PyTorch, TensorFlow, or scikit-learn.</li>\n<li>Experience working with large-scale datasets using SQL or distributed data processing tools.</li>\n<li>Ability to communicate modeling approaches and experimental results to technical and nontechnical audiences.</li>\n</ul><p><strong>Position location</strong> This role is available in the following locations: Remote</p><p><strong>Travel requirements</strong> As a digital first company, the majority of your work can be accomplished remotely. The majority of our employees can live and work anywhere in the U.S but are encouraged to to still spend high quality time in-person collaborating via regular onsites. The in-person sessions’ cadence varies depending on the team and role; most teams meet once or twice per quarter for 2-4 consecutive days at a time.</p><p>#LI-REMOTE</p><p>#LI-Associate </p><p>At Upstart, your base pay is one part of your total compensation package. The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.</p><p>In addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).</p><p>United States | Remote - Anticipated Base Salary Range</p><p>$141,500—$196,000 USD</p><p>At Upstart, your base pay is one part of your total compensation package. The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.</p><p>In addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).</p><p>Canada | Remote - Anticipated Base Salary Range</p><p>$130,900—$160,000 CAD</p><p><strong>What you'll love</strong></p><p>At Upstart, our benefits for full-time employees are designed to support your health, financial well-being, family, and personal growth. Here’s what you can expect:</p><ul>\n<li>Competitive compensation, including base pay, bonus opportunities, and annual equity grants that vest quarterly </li>\n<li>Retirement benefits to help you plan for the future, including a 401(k) or Group Retirement Savings Plan with a company match of $2 for every $1 contributed, up to $15,000 annually (USD in the US, CAD in Canada)</li>\n<li>Employee Stock Purchase Plan (ESPP) with discounted stock purchase options for eligible employees (US only)</li>\n<li>Comprehensive health coverage designed to support you and your family, including medical, dental, vision, and wellness resources for US and supplemental health coverage for Canada.</li>\n<li>Health Savings Account contributions from Upstart for eligible plans (US only)</li>\n<li>Income protection benefits, including life insurance and disability coverage for added financial security</li>\n<li>Paid time off, sick leave, and company holidays, in line with local requirements</li>\n<li>Paid family and parental leave to support caregiving and major life moments (duration varies by country)</li>\n<li>Family-centered benefits to support fertility, parenthood, and caregiving needs</li>\n<li>Employee Assistance Program (EAP) offering mental health support and life-centered resources</li>\n<li>Financial wellness resources, including access to financial planning tools and a financial concierge service (US Only)</li>\n<li>Annual wellness allowance to support your physical and emotional well-being and personal development, based on what matters most to you</li>\n<li>Annual productivity allowance to invest in relevant tools and resources you need to do your best work, no matter where you work from</li>\n<li>Connection and community through team events, all-company updates, and employee resource groups (ERGs)</li>\n<li>Onsite perks, including catered lunches and fully stocked micro-kitchens when working from one of our offices in the Bay Area, Austin, Columbus, and New York City</li>\n</ul><p>For roles based in Canada, please note that we are not currently able to hire in Quebec.</p><p>Upstart is a proud Equal Opportunity Employer. Just as we are dedicated to improving access to affordable credit for all, we are committed to inclusive and fair hiring practices.</p><p><em>If you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email candidate_accommodations@upstart.com</em></p><p><a href=\"https://www.upstart.com/candidate_privacy_policy\">https://www.upstart.com/candidate_privacy_policy</a></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/applied-scientist-upstart-0fd7ffdf7a2b4734a6660371fabdc0aa</p>",
-      "posted_at": "2026-12-12T09:31:07+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "42eb9a1c-8463-416b-9b4c-4f36b20b8a4b",
-      "title": "SAP Data & Analytics Developer",
-      "url": "https://remotejobs.org/remote-jobs/sap-data-analytics-developer-lingaro-615a121b4c4f47c19ba3b2485c453edd",
-      "apply_url": "https://remotejobs.org/remote-jobs/sap-data-analytics-developer-lingaro-615a121b4c4f47c19ba3b2485c453edd",
-      "company": {
-        "name": "Lingaro",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/bdb0b080defb9a00ae0740f5e72919c016afec300444e71ee94bda99c6205653.webp",
-        "website": "https://lingaro.com",
-        "url": "https://remotejobs.org/companies/lingaro"
-      },
-      "category": {
-        "name": "Data Science",
-        "slug": "data-science"
-      },
-      "location": "Poland",
-      "location_normalization": {
-        "raw": "Poland",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "PL"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "4+ years of experience in a similar position",
-            "maximum_years": null,
-            "minimum_years": 4,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><em>Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics.</em></p>\n<h2>What You’ll Be Doing</h2>\n<ul>\n<li>Preparation of architecture of BI solutions leveraging SAP technology stack.</li>\n<li>Building and enhancing Stories in SAP Analytics Cloud. </li>\n<li>Ensuring quality and best practices regarding performance of SAC dashboards.</li>\n<li>Design and implementation of the E2E data processing within SAP Datasphere or BW4HANA.</li>\n<li>Creation of data loading from various sources of data into SAP Datasphere or BW4HANA, including ECC/S4 extractors.</li>\n<li>Modeling Calculation Views on SAP HANA.</li>\n<li>Developing HANA scripts / database procedures.</li>\n<li>Working with ABAP on both ECC and BW side.</li>\n<li>Building BW queries.</li>\n<li>Consultancy in terms of SAP Data &#x26; Analytics area.</li>\n<li>Preparing the workshops and conducting training sessions for the end users and other developers.</li>\n<li>Integration of SAP with external Data Platforms.</li>\n<li>Testing data flows.</li>\n<li>Constant upskilling within SAP Data &#x26; Analytics area.</li>\n</ul>\n<h2>What We’re Looking For</h2>\n<ul>\n<li>At least 4+ years of experience in a similar position.</li>\n<li>Experience with SAP Analytics Cloud.</li>\n<li>Experience in the advanced stories creation – SAC Reporting.</li>\n<li>Experience with SAP Datasphere / DWC (experience in the implementation, data foundation for SAC).</li>\n<li>Experience with SAP BW / HANA / ABAP (solutions development) is plus.</li>\n<li>Experience in developing extractors (ABAP and CDS Views) for SAP BW is a plus.</li>\n<li>Ability to combine technical and business topics.</li>\n<li>Strong analytical and problem-solving skills, with attention to detail.</li>\n<li>Very good presentation skills.</li>\n<li>Effective communication skills to collaborate with cross-functional teams and convey technical concepts to non-technical stakeholders.</li>\n<li>Experience with Azure Platform or Google Cloud Platform is a plus.</li>\n<li>Experience in CPG industry is a plus.</li>\n<li>English at least B2.</li>\n</ul>\n<p><em>Missing one or two of these qualifications? We still want to hear from you! If you bring a positive mindset, we'll provide an environment where you feel valued and empowered to learn and grow.</em></p>\n<h2>Offer</h2>\n<ul>\n<li><strong>Stable employment</strong>. On the market since 2008, 1500+ talents currently on board in 7 global sites.</li>\n<li><strong>“Office as an option” model.</strong> You can choose to work remotely or in the office.</li>\n<li><strong>Workation</strong>.<strong> </strong>Enjoy working from inspiring locations in line with our workation policy.</li>\n<li><strong>Great Place to Work® certified employer</strong>.</li>\n<li><strong>Flexibility regarding working hours and your preferred form of contract.</strong></li>\n<li><strong>Comprehensive online onboarding program with a “Buddy” from day 1.</strong></li>\n<li><strong>Cooperation with top-tier engineers and experts.</strong></li>\n<li><strong>Unlimited access to the Udemy learning platform</strong> from day 1.</li>\n<li><strong>Certificate training programs.</strong> Lingarians earn 500+ technology certificates yearly.</li>\n<li><strong>Upskilling support. </strong>Capability development programs, Competency Centers, knowledge sharing sessions, community webinars, 110+ training opportunities yearly.</li>\n<li><strong>Grow as we grow as a company.</strong> 76% of our managers are internal promotions.</li>\n<li><strong>A diverse, inclusive, and values-driven community.</strong></li>\n<li><strong>Autonomy to choose the way you work</strong>. We trust your ideas.</li>\n<li><strong>Create our community together</strong>. Refer your friends to receive bonuses.</li>\n<li>Activities to support your <strong>well-being and health.</strong></li>\n<li><strong>Plenty of opportunities to donate to charities and support the environment.</strong></li>\n<li><strong>Modern office equipment.</strong>M Purchased for you or available to borrow, depending on your location.</li>\n</ul>\n<h2>Compensation</h2>\n<h2>Additional Information</h2><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/sap-data-analytics-developer-lingaro-615a121b4c4f47c19ba3b2485c453edd</p>",
-      "posted_at": "2026-12-12T09:25:17+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "be002d7c-7b6b-402c-8737-71d95146d8f0",
-      "title": "GCP Data Engineer",
-      "url": "https://remotejobs.org/remote-jobs/gcp-data-engineer-lingaro",
-      "apply_url": "https://remotejobs.org/remote-jobs/gcp-data-engineer-lingaro",
-      "company": {
-        "name": "Lingaro",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/bdb0b080defb9a00ae0740f5e72919c016afec300444e71ee94bda99c6205653.webp",
-        "website": "https://lingaro.com",
-        "url": "https://remotejobs.org/companies/lingaro"
-      },
-      "category": {
-        "name": "Data Science",
-        "slug": "data-science"
-      },
-      "location": "Poland",
-      "location_normalization": {
-        "raw": "Poland",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "PL"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": "data-engineering",
-        "required_skills": [
-          "python",
-          "sql"
-        ],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "4 years of experience as a Data Engineer working with GCP cloud-based infrastructure & systems",
-            "maximum_years": null,
-            "minimum_years": 4,
-            "classification": "required"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><em><strong>Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics.</strong></em></p>\n<h2>Tasks</h2>\n<ul>\n<li></li>\n<li>You will be a part of the team accountable for design, model and development of whole GCP data ecosystem for one of our Client’s (Cloud Storage, Cloud Functions, BigQuery).</li>\n<li>Involvement throughout the whole process starting with the gathering, analyzing, modelling, and documenting business/technical requirements will be needed. The role will include direct contact with clients.</li>\n<li>Modelling the data from various sources and technologies. Troubleshooting and supporting the most complex and high impact problems, to deliver new features and functionalities.</li>\n<li>Designing and optimizing data storage architectures, including data lakes, data warehouses, or distributed file systems. Implementing techniques like partitioning, compression, or indexing to optimize data storage and retrieval. Identifying and resolving bottlenecks, tuning queries, and implementing caching strategies to enhance data retrieval speed and overall system efficiency.</li>\n<li>Identifying and resolving issues related to data processing, storage, or infrastructure. Monitoring system performance, identifying anomalies, and conducting root cause analysis to ensure smooth and uninterrupted data operations.</li>\n<li>Train and mentor less experienced data engineers, providing guidance and knowledge transfer.</li>\n</ul>\n<h2>Requirements</h2>\n<h2><strong>Must have:</strong></h2>\n<ul>\n<li></li>\n<li>At least 4 years of experience as a Data Engineer working with GCP cloud-based infrastructure &#x26; systems.</li>\n<li>Deep knowledge of Google Cloud Platform and cloud computing services.</li>\n<li>Extensive experience in design, build, and deploy data pipelines in the cloud, to ingest data from various sources like databases, APIs or streaming platforms.</li>\n<li>Proficient in database management systems such as SQL (Big Query is a must), NoSQL. Candidate should be able to design, configure, and manage databases to ensure optimal performance and reliability.</li>\n<li>Programming skills (SQL, Python, other scripting).</li>\n<li>Proficient in data modeling techniques and database optimization. Knowledge of query optimization, indexing, and performance tuning is necessary for efficient data retrieval and processing.</li>\n<li>Knowledge of at least one orchestration and scheduling tool (Airflow is a must).</li>\n<li>Experience with data integration tools and techniques, such as ETL and ELT Candidate should be able to integrate data from multiple sources and transform it into a format that is suitable for analysis.</li>\n<li>Knowledge of modern data transformation tools (such as DBT, Dataform).</li>\n<li>Excellent communication skills to effectively collaborate with cross-functional teams, including data scientists, analysts, and business stakeholders. Ability to convey technical concepts to non-technical stakeholders in a clear and concise manner.</li>\n<li>Ability to actively participate/lead discussions with clients to identify and assess concrete and ambitious avenues for improvement.</li>\n<li>Tools knowledge: Git, Jira, Confluence, etc.</li>\n<li>Open to learn new technologies and solutions.</li>\n<li>Experience in multinational environment and distributed teams.</li>\n</ul>\n<h2><strong>Good to have:</strong></h2>\n<ul>\n<li></li>\n<li>Certifications in big data technologies or/and cloud platforms.</li>\n<li>Experience with BI solutions (e.g. Looker, Power BI, Tableau).</li>\n<li>Experience with ETL tools: e.g. Talend, Alteryx</li>\n<li>Experience with Apache Spark, especially in GCP environment.</li>\n<li>Experience with Databricks.</li>\n<li>Experience with Azure cloud-based infrastructure &#x26; systems.</li>\n</ul>\n<p><em>Missing one or two of these qualifications? We still want to hear from you! If you bring a positive mindset, we'll provide an environment where you feel valued and empowered to learn and grow.</em></p>\n<h2>Compensation</h2>\n<h2>Additional Information</h2>\n<h2><strong>We offer:</strong></h2>\n<ul>\n<li>\n<ul>\n<li><strong>Stable employment.</strong> On the market since 2008, 1800+ talents currently on board in 7 global sites.</li>\n<li><strong>“Office as an option” model.</strong> You can choose to work remotely or in the office.</li>\n<li><strong>Workation. </strong>Enjoy working from inspiring locations in line with our workation policy.</li>\n<li><strong>Great Place to Work® certified employer.</strong></li>\n<li><strong>Flexibility regarding working hours and your preferred form of contract.</strong></li>\n<li><strong>Comprehensive online onboarding program with a “Buddy” from day 1.</strong></li>\n<li><strong>Cooperation with top-tier engineers and experts.</strong></li>\n<li><strong>Unlimited access to the Udemy</strong> <strong>learning platform</strong> from day 1.</li>\n<li><strong>Certificate training programs.</strong> Lingarians earn 500+ technology certificates yearly.</li>\n<li><strong>Upskilling support.</strong> Capability development programs, Competency Centers, knowledge sharing sessions, community webinars, 110+ training opportunities yearly.</li>\n<li><strong>Grow as we grow as a company.</strong> 76% of our managers are internal promotions.</li>\n<li><strong>A diverse, inclusive, and values-driven community.</strong></li>\n<li><strong>Autonomy to choose the way you work.</strong> We trust your ideas.</li>\n<li><strong>Create our community together.</strong> Refer your friends to receive bonuses.</li>\n<li>Activities to support your <strong>well-being and health.</strong></li>\n<li><strong>Plenty of opportunities to donate to charities and support the environment.</strong></li>\n<li><strong>Modern office equipment.</strong> Purchased for you or available to borrow, depending on your location.</li>\n</ul>\n</li>\n</ul><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/gcp-data-engineer-lingaro</p>",
-      "posted_at": "2026-12-12T09:24:05+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "97d2992b-51b5-4205-a8cb-ac7ad3a2f412",
-      "title": "Fullstack Senior Data Scientist",
-      "url": "https://remotejobs.org/remote-jobs/fullstack-senior-data-scientist-lingaro",
-      "apply_url": "https://remotejobs.org/remote-jobs/fullstack-senior-data-scientist-lingaro",
-      "company": {
-        "name": "Lingaro",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/bdb0b080defb9a00ae0740f5e72919c016afec300444e71ee94bda99c6205653.webp",
-        "website": "https://lingaro.com",
-        "url": "https://remotejobs.org/companies/lingaro"
-      },
-      "category": {
-        "name": "Data Science",
-        "slug": "data-science"
-      },
-      "location": "Poland",
-      "location_normalization": {
-        "raw": "Poland",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "PL"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": "senior",
-        "role_family": "data-science",
-        "required_skills": [],
-        "mentioned_skills": [
-          "docker",
-          "kubernetes",
-          "python"
-        ],
-        "preferred_skills": [
-          "aws"
-        ],
-        "experience_requirements": [
-          {
-            "text": "6+ years of experience in Data Science/AI engineering",
-            "maximum_years": null,
-            "minimum_years": 6,
-            "classification": "mentioned"
-          },
-          {
-            "text": "4+ years of experience in production-ready Python AI-related code development",
-            "maximum_years": null,
-            "minimum_years": 4,
-            "classification": "mentioned"
-          },
-          {
-            "text": "2+ years of experience in production-ready LLM-related code development, preferably based on the Retrieval-Augmented Generation (RAG) concept",
-            "maximum_years": null,
-            "minimum_years": 2,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p><em>Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics.</em></p>\n<h2>What You Will Be Doing:</h2>\n<ul>\n<li>\n<p>Lead discovery and solution design for GenAI use cases, translating business problems into concrete architectures (LLM decision, RAGs, fine-tuning, agents, guardrails).</p>\n</li>\n<li>\n<p>Build end-to-end GenAI applications: data ingestion, retrieval layer, orchestration (e.g. LangChain/LlamaIndex/LangGraph), API/backend, and simple UI where needed.</p>\n</li>\n<li>\n<p>Design and implement RAG pipelines with vector databases, hybrid search, rerankers, query transformation, and evaluation frameworks for relevance and robustness.</p>\n</li>\n<li>\n<p>Perform model selection, prompting strategies, and fine-tuning (LoRA/QLoRA/SFT) for text, code, and multimodal models, including evaluation and A/B testing.</p>\n</li>\n<li>\n<p>Implement safety, compliance, and governance controls (input/output filters, PII handling, audit logs, human-in-the-loop review where required).</p>\n</li>\n<li>\n<p>Collaborate with data engineers, product owners, and full-stack developers on scalable architectures, SLAs, and integration with existing enterprise systems.</p>\n</li>\n<li>\n<p>Gather technical requirements and estimate planned work.</p>\n</li>\n<li>\n<p>Mentor other data scientists/engineers in GenAI patterns, code quality, and best practices; contribute to internal libraries, templates, and reusable components.</p>\n</li>\n<li>\n<p>Stay current with GenAI landscape (new open and hosted models, agentic frameworks, evaluation techniques) and perform targeted PoCs to validate them.</p>\n</li>\n</ul>\n<h2>What We're Looking For:</h2>\n<ul>\n<li>\n<p>6+ years of experience in Data Science/AI engineering.</p>\n</li>\n<li>\n<p>At least 4+ years of experience in production-ready Python AI-related code development.</p>\n</li>\n<li>\n<p>At least 2+ years of experience in production-ready LLM-related code development, preferably based on the Retrieval-Augmented Generation (RAG) concept.</p>\n</li>\n<li>\n<p>Strong analytical and problem-solving skills with the ability to optimize AI solutions for diverse applications.</p>\n</li>\n<li>\n<p>Strong knowledge and experience in Generative AI, including LLMs, chatbots, AI agents, and RAG mechanisms.</p>\n</li>\n<li>\n<p>Deep understanding of LLM evaluators, validators, and guardrails.</p>\n</li>\n<li>\n<p>Hands-on experience with one or more GenAI frameworks: LangChain, LlamaIndex, LangGraph, or similar orchestration stacks.</p>\n</li>\n<li>\n<p>Hands-on experience designing or operating MCP servers/clients for LLM agents</p>\n</li>\n<li>\n<p>Strong Python skills, including production-grade code, packaging, and testing for data/ML services</p>\n</li>\n<li>\n<p>Solid understanding of ML/AI concepts: types of algorithms, machine learning frameworks, model efficiency metrics, model lifecycle, AI architectures.</p>\n</li>\n<li>\n<p>Proven ability to collaborate effectively across technical and non-technical teams.</p>\n</li>\n<li>\n<p>Familiarity with cloud environments such as Azure (preferred), GCP, or AWS, including AI-related managed services.</p>\n</li>\n<li>\n<p>Familiarity with CI/CD, testing, and containerized deployments.</p>\n</li>\n<li>\n<p>Excellent communication skills in English, with the ability to convey complex technical concepts to various audiences.</p>\n</li>\n</ul>\n<h2>What WIll Set You Apart:</h2>\n<ul>\n<li>\n<p>Experience in designing and programming ML algorithms and data processing pipelines using Python.</p>\n</li>\n<li>\n<p>Good understanding of CI/CD and DevOps concepts, with experience working with selected tools (preferably GitHub Actions, GitLab, or Azure DevOps).</p>\n</li>\n<li>\n<p>Experience in productizing ML solutions using technologies like Spark/Databricks or Docker/Kubernetes.</p>\n</li>\n<li>\n<p>Experience with agentic AI development frameworks (e.g., BMAD, multi-agent orchestration, spec-driven AI workflows).</p>\n</li>\n</ul>\n<p><em>Missing one or two of these qualifications? We still want to hear from you! If you bring a positive mindset, we'll provide an environment where you feel valued and empowered to learn and grow.</em></p>\n<h2>We offer:</h2>\n<ul>\n<li><strong>Stable employment.</strong> On the market since 2008, 1800+ talents currently on board in 7 global sites.</li>\n<li><strong>“Office as an option” model.</strong> You can choose to work remotely or in the office.</li>\n<li><strong>Workation. </strong>Enjoy working from inspiring locations in line with our workation policy.</li>\n<li><strong>Great Place to Work® certified employer.</strong></li>\n<li><strong>Flexibility regarding working hours and your preferred form of contract.</strong></li>\n<li><strong>Comprehensive online onboarding program with a “Buddy” from day 1.</strong></li>\n<li><strong>Cooperation with top-tier engineers and experts.</strong></li>\n<li>Possibility of access to the <strong>Udemy learning platform.</strong></li>\n<li><strong>Certificate training programs.</strong> Lingarians earn 500+ technology certificates yearly.</li>\n<li><strong>Upskilling support.</strong> Capability development programs, Competency Centers, knowledge sharing sessions, community webinars, 110+ training opportunities yearly.</li>\n<li><strong>Grow as we grow as a company.</strong> 76% of our managers are internal promotions.</li>\n<li><strong>A diverse, inclusive, and values-driven community.</strong></li>\n<li><strong>Autonomy to choose the way you work.</strong> We trust your ideas.</li>\n<li><strong>Create our community together.</strong> Refer your friends to receive bonuses.</li>\n<li>Activities to support your <strong>well-being and health.</strong></li>\n<li><strong>Plenty of opportunities to donate to charities and support the environment.</strong></li>\n<li><strong>Modern office equipment.</strong> Purchased for you or available to borrow, depending on your location.</li>\n</ul>\n<h2>Compensation</h2>\n<h2>Additional Information</h2><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/fullstack-senior-data-scientist-lingaro</p>",
-      "posted_at": "2026-12-12T09:24:01+00:00",
       "is_translated": false,
       "original_language": null
     }
