@@ -1,7 +1,295 @@
 {
-  "generatedAt": "2026-12-20T16:56:37.250Z",
+  "generatedAt": "2026-12-20T21:11:59.023Z",
   "count": 150,
   "data": [
+    {
+      "id": "1debf888-c3b3-4355-8340-fb6f319fd1cf",
+      "title": "Forward Deployed Engineer - Cybersecurity - AU",
+      "url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-au-deploy",
+      "apply_url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-au-deploy",
+      "company": {
+        "name": "Deploy",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/9e8a13b4c7f0403d0384172e2cb69d27600039b00059915f0cb7e48c7c22470e.png",
+        "website": "https://deploy.co",
+        "url": "https://remotejobs.org/companies/deploy"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Melbourne, Australia",
+      "location_normalization": {
+        "raw": "Melbourne, Australia",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "restricted",
+        "status": "partial",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [
+          "melbourne"
+        ],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [
+          "AU"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "AU"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [
+          "javascript",
+          "python",
+          "swift"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "eaf9d9af-ef60-4258-8ae1-206a90895af7",
+      "direct_apply": null,
+      "description": "<h2>About the Company</h2>\n<p>The OpenAI Deployment Company (“DeployCo”) is the deployment arm of OpenAI, purpose-built to deliver enterprise AI transformation at scale. As model capabilities accelerate, deployment has become the primary constraint to realising the value of AI within large enterprises. DeployCo bridges that gap.</p>\n<p>Our ambition is to build the company that defines AI deployment. We operate at the intersection of cutting-edge AI, enterprise transformation and scaled services delivery. We partner with enterprise customers to identify where AI can transform their businesses and build solutions leveraging OpenAI’s models and products. We work with many of the world’s largest and most influential companies to solve their most complex business challenges using the latest advances in AI.</p>\n<p>People who thrive at DeployCo get excited about ambitious and complex work. We are deep believers in the future with AI. We execute quickly, value intellectual honesty and obsess over the solutions we build for our customers.</p>\n<p>DeployCo is being built from the ground up as a subsidiary of OpenAI and funded through a partnership with outside investors.</p>\n<h2>About the Role</h2>\n<p>As a Forward Deployed Engineer, you will operate as a technical lead on high-stakes, ambiguous customer cybersecurity deployments and own both technical and business value outcomes end to end. You will set the bar for customer engagement and deployments of our technology, helping establish the foundation for OpenAI Deployment.</p>\n<p>You will progress quickly towards management responsibilities and help grow a team that can operate under pressure to deliver meaningful outcomes for customers.</p>\n<p>You will also help shape how AI can be leveraged to strengthen cybersecurity detection and response, support secure deployment and drive real-world impact, as well as how the team organises to deliver that impact. You will partner closely with OpenAI’s core functions to ensure fieldwork informs roadmap priorities, drives new exploration and supports safe deployment at scale.</p>\n<p>This role is based in Sydney or Melbourne, Australia.</p>\n<h2>In this role, you will</h2>\n<ul>\n<li>\n<p>Act as the technical lead for customer engagements, owning problems end to end from definition to resolution.</p>\n</li>\n<li>\n<p>Operate with strong agency, delivering outcomes through clarity, speed, tight coordination and high technical quality.</p>\n</li>\n<li>\n<p>Guide deployment strategy and help define DeployCo’s operating model for swift, safe execution.</p>\n</li>\n<li>\n<p>Define and build reusable deployment components that increase both customer impact and delivery speed.</p>\n</li>\n<li>\n<p>Build and evaluate AI-powered security workflows for detection and response, integrating customer security systems with appropriate access controls and human oversight.</p>\n</li>\n<li>\n<p>Operate as a player-coach, setting a high bar for execution while helping grow the team through direct, actionable feedback.</p>\n</li>\n<li>\n<p>Codify successful patterns into tools, playbooks and roadmap inputs that create leverage for DeployCo.</p>\n</li>\n<li>\n<p>Identify early signals and escalate them with urgency, whether in product behaviour, customer environments or delivery practices.</p>\n</li>\n</ul>\n<h2>You may thrive in this role if you</h2>\n<ul>\n<li>\n<p>Bring 4+ years of engineering experience.</p>\n</li>\n<li>\n<p>Can credibly discuss both established and emerging threats, including AI-enabled attack and defence, translating them into practical detection and response workflows for both practitioners and customer leadership.</p>\n</li>\n<li>\n<p>Have 0→1 experience building reusable capabilities under ambiguity and can make disciplined decisions about when to standardise and when to customise.</p>\n</li>\n<li>\n<p>Have built and deployed cybersecurity solutions in Fortune 500 companies or similarly complex enterprises, from prototype to production.</p>\n</li>\n<li>\n<p>Write and review production-grade code across frontend and backend using JavaScript or Python.</p>\n</li>\n<li>\n<p>Simplify complex work and make fast, sound decisions under pressure.</p>\n</li>\n<li>\n<p>Elevate team performance through clarity while minimising process overhead.</p>\n</li>\n<li>\n<p>Operate with urgency in ambiguous or evolving environments.</p>\n</li>\n<li>\n<p>Translate field experience into clear, actionable feedback for Product and Research.</p>\n</li>\n<li>\n<p>Build deep trust with teammates by modelling calm, focus and strong judgement when it matters most.</p>\n</li>\n</ul>\n<p><strong>For applicants to U.S.-based roles, please note the following:</strong><br>\n<br>\nOpenAI Deployment Company is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status.<br>\n<br>\nOpenAI Deployment Company participates in E-Verify to confirm employment eligibility after a job offer has been accepted. For more information, please review the <a href=\"https://app.notion.com/p/US-E-Verify-Participation-Right-to-Work-424fc088ecaa8124bd76c5e6c29e7825?source=copy_link\">E-Verify and Right to Work posters</a> prior to submitting your application.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-au-deploy</p>",
+      "posted_at": "2026-12-17T16:41:25.528+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "c812e1c7-4643-40e2-8d3d-35919f86d36c",
+      "title": "Forward Deployed Engineer - Cybersecurity - SGP",
+      "url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-sgp-deploy",
+      "apply_url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-sgp-deploy",
+      "company": {
+        "name": "Deploy",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/9e8a13b4c7f0403d0384172e2cb69d27600039b00059915f0cb7e48c7c22470e.png",
+        "website": "https://deploy.co",
+        "url": "https://remotejobs.org/companies/deploy"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Singapore",
+      "location_normalization": {
+        "raw": "Singapore",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [
+          "SG"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "SG"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [
+          "javascript",
+          "python",
+          "swift"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "189cd33d-2795-46d0-8308-40969e69cbc8",
+      "direct_apply": null,
+      "description": "<h2>About the Company</h2>\n<p>The OpenAI Deployment Company (“DeployCo”) is the deployment arm of OpenAI, purpose-built to deliver enterprise AI transformation at scale. As model capabilities accelerate, deployment has become the primary constraint to realising the value of AI within large enterprises. DeployCo bridges that gap.</p>\n<p>Our ambition is to build the company that defines AI deployment. We operate at the intersection of cutting-edge AI, enterprise transformation and scaled services delivery. We partner with enterprise customers to identify where AI can transform their businesses and build solutions leveraging OpenAI’s models and products. We work with many of the world’s largest and most influential companies to solve their most complex business challenges using the latest advances in AI.</p>\n<p>People who thrive at DeployCo get excited about ambitious and complex work. We are deep believers in the future with AI. We execute quickly, value intellectual honesty and obsess over the solutions we build for our customers.</p>\n<p>DeployCo is being built from the ground up as a subsidiary of OpenAI and funded through a partnership with outside investors.</p>\n<h2>About the Role</h2>\n<p>As a Forward Deployed Engineer, you will operate as a technical lead on high-stakes, ambiguous customer cybersecurity deployments and own both technical and business value outcomes end to end. You will set the bar for customer engagement and deployments of our technology, helping establish the foundation for OpenAI Deployment.</p>\n<p>You will progress quickly towards management responsibilities and help grow a team that can operate under pressure to deliver meaningful outcomes for customers.</p>\n<p>You will also help shape how AI can be leveraged to strengthen cybersecurity detection and response, support secure deployment and drive real-world impact, as well as how the team organises to deliver that impact. You will partner closely with OpenAI’s core functions to ensure fieldwork informs roadmap priorities, drives new exploration and supports safe deployment at scale.</p>\n<p>This role is based in Singapore.</p>\n<h2>In this role, you will</h2>\n<ul>\n<li>\n<p>Act as the technical lead for customer engagements, owning problems end to end from definition to resolution.</p>\n</li>\n<li>\n<p>Operate with strong agency, delivering outcomes through clarity, speed, tight coordination and high technical quality.</p>\n</li>\n<li>\n<p>Guide deployment strategy and help define DeployCo’s operating model for swift, safe execution.</p>\n</li>\n<li>\n<p>Define and build reusable deployment components that increase both customer impact and delivery speed.</p>\n</li>\n<li>\n<p>Build and evaluate AI-powered security workflows for detection and response, integrating customer security systems with appropriate access controls and human oversight.</p>\n</li>\n<li>\n<p>Operate as a player-coach, setting a high bar for execution while helping grow the team through direct, actionable feedback.</p>\n</li>\n<li>\n<p>Codify successful patterns into tools, playbooks and roadmap inputs that create leverage for DeployCo.</p>\n</li>\n<li>\n<p>Identify early signals and escalate them with urgency, whether in product behaviour, customer environments or delivery practices.</p>\n</li>\n</ul>\n<h2>You may thrive in this role if you</h2>\n<ul>\n<li>\n<p>Bring 4+ years of engineering experience.</p>\n</li>\n<li>\n<p>Can credibly discuss both established and emerging threats, including AI-enabled attack and defence, translating them into practical detection and response workflows for both practitioners and customer leadership.</p>\n</li>\n<li>\n<p>Have 0→1 experience building reusable capabilities under ambiguity and can make disciplined decisions about when to standardise and when to customise.</p>\n</li>\n<li>\n<p>Have built and deployed cybersecurity solutions in Fortune 500 companies or similarly complex enterprises, from prototype to production.</p>\n</li>\n<li>\n<p>Write and review production-grade code across frontend and backend using JavaScript or Python.</p>\n</li>\n<li>\n<p>Simplify complex work and make fast, sound decisions under pressure.</p>\n</li>\n<li>\n<p>Elevate team performance through clarity while minimising process overhead.</p>\n</li>\n<li>\n<p>Operate with urgency in ambiguous or evolving environments.</p>\n</li>\n<li>\n<p>Translate field experience into clear, actionable feedback for Product and Research.</p>\n</li>\n<li>\n<p>Build deep trust with teammates by modelling calm, focus and strong judgement when it matters most.</p>\n</li>\n</ul>\n<p><strong>For applicants to U.S.-based roles, please note the following:</strong><br>\n<br>\nOpenAI Deployment Company is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status.<br>\n<br>\nOpenAI Deployment Company participates in E-Verify to confirm employment eligibility after a job offer has been accepted. For more information, please review the <a href=\"https://app.notion.com/p/US-E-Verify-Participation-Right-to-Work-424fc088ecaa8124bd76c5e6c29e7825?source=copy_link\">E-Verify and Right to Work posters</a> prior to submitting your application.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-sgp-deploy</p>",
+      "posted_at": "2026-12-17T15:59:10.179+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "8cda056a-91e8-47c7-8b09-f53554d19030",
+      "title": "Forward Deployed Engineer - Cybersecurity - UK",
+      "url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-uk-deploy",
+      "apply_url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-uk-deploy",
+      "company": {
+        "name": "Deploy",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/9e8a13b4c7f0403d0384172e2cb69d27600039b00059915f0cb7e48c7c22470e.png",
+        "website": "https://deploy.co",
+        "url": "https://remotejobs.org/companies/deploy"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "London, UK",
+      "location_normalization": {
+        "raw": "London, UK",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "restricted",
+        "status": "partial",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [
+          "london"
+        ],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [
+          "GB"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "GB"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [
+          "javascript",
+          "python",
+          "swift"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "6df31a76-d9e3-4fe0-969b-c01cef1eeaa3",
+      "direct_apply": null,
+      "description": "<h2>About the Company</h2>\n<p>The OpenAI Deployment Company (“DeployCo”) is the deployment arm of OpenAI, purpose-built to deliver enterprise AI transformation at scale. As model capabilities accelerate, deployment has become the primary constraint to realising the value of AI within large enterprises. DeployCo bridges that gap.</p>\n<p>Our ambition is to build the company that defines AI deployment. We operate at the intersection of cutting-edge AI, enterprise transformation and scaled services delivery. We partner with enterprise customers to identify where AI can transform their businesses and build solutions leveraging OpenAI’s models and products. We work with many of the world’s largest and most influential companies to solve their most complex business challenges using the latest advances in AI.</p>\n<p>People who thrive at DeployCo get excited about ambitious and complex work. We are deep believers in the future with AI. We execute quickly, value intellectual honesty and obsess over the solutions we build for our customers.</p>\n<p>DeployCo is being built from the ground up as a subsidiary of OpenAI and funded through a partnership with outside investors.</p>\n<h2>About the Role</h2>\n<p>As a Forward Deployed Engineer, you will operate as a technical lead on high-stakes, ambiguous customer cybersecurity deployments and own both technical and business value outcomes end to end. You will set the bar for customer engagement and deployments of our technology, helping establish the foundation for OpenAI Deployment.</p>\n<p>You will progress quickly towards management responsibilities and help grow a team that can operate under pressure to deliver meaningful outcomes for customers.</p>\n<p>You will also help shape how AI can be leveraged to strengthen cybersecurity detection and response, support secure deployment and drive real-world impact, as well as how the team organises to deliver that impact. You will partner closely with OpenAI’s core functions to ensure fieldwork informs roadmap priorities, drives new exploration and supports safe deployment at scale.</p>\n<p>This role is based in London or Edinburgh, United Kingdom.</p>\n<h2>In this role, you will</h2>\n<ul>\n<li>\n<p>Act as the technical lead for customer engagements, owning problems end to end from definition to resolution.</p>\n</li>\n<li>\n<p>Operate with strong agency, delivering outcomes through clarity, speed, tight coordination and high technical quality.</p>\n</li>\n<li>\n<p>Guide deployment strategy and help define DeployCo’s operating model for swift, safe execution.</p>\n</li>\n<li>\n<p>Define and build reusable deployment components that increase both customer impact and delivery speed.</p>\n</li>\n<li>\n<p>Build and evaluate AI-powered security workflows for detection and response, integrating customer security systems with appropriate access controls and human oversight.</p>\n</li>\n<li>\n<p>Operate as a player-coach, setting a high bar for execution while helping grow the team through direct, actionable feedback.</p>\n</li>\n<li>\n<p>Codify successful patterns into tools, playbooks and roadmap inputs that create leverage for DeployCo.</p>\n</li>\n<li>\n<p>Identify early signals and escalate them with urgency, whether in product behaviour, customer environments or delivery practices.</p>\n</li>\n</ul>\n<h2>You may thrive in this role if you</h2>\n<ul>\n<li>\n<p>Bring 4+ years of engineering experience.</p>\n</li>\n<li>\n<p>Can credibly discuss both established and emerging threats, including AI-enabled attack and defence, translating them into practical detection and response workflows for both practitioners and customer leadership.</p>\n</li>\n<li>\n<p>Have 0→1 experience building reusable capabilities under ambiguity and can make disciplined decisions about when to standardise and when to customise.</p>\n</li>\n<li>\n<p>Have built and deployed cybersecurity solutions in Fortune 500 companies or similarly complex enterprises, from prototype to production.</p>\n</li>\n<li>\n<p>Write and review production-grade code across frontend and backend using JavaScript or Python.</p>\n</li>\n<li>\n<p>Simplify complex work and make fast, sound decisions under pressure.</p>\n</li>\n<li>\n<p>Elevate team performance through clarity while minimising process overhead.</p>\n</li>\n<li>\n<p>Operate with urgency in ambiguous or evolving environments.</p>\n</li>\n<li>\n<p>Translate field experience into clear, actionable feedback for Product and Research.</p>\n</li>\n<li>\n<p>Build deep trust with teammates by modelling calm, focus and strong judgement when it matters most.</p>\n</li>\n</ul>\n<p><strong>For applicants to U.S.-based roles, please note the following:</strong><br>\n<br>\nOpenAI Deployment Company is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status.<br>\n<br>\nOpenAI Deployment Company participates in E-Verify to confirm employment eligibility after a job offer has been accepted. For more information, please review the <a href=\"https://app.notion.com/p/US-E-Verify-Participation-Right-to-Work-424fc088ecaa8124bd76c5e6c29e7825?source=copy_link\">E-Verify and Right to Work posters</a> prior to submitting your application.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-uk-deploy</p>",
+      "posted_at": "2026-12-17T15:49:22.13+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "60a68db0-02f2-40e4-b2ba-a96ea3127841",
+      "title": "Forward Deployed Engineer - Cybersecurity - EU",
+      "url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-eu-deploy",
+      "apply_url": "https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-eu-deploy",
+      "company": {
+        "name": "Deploy",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/9e8a13b4c7f0403d0384172e2cb69d27600039b00059915f0cb7e48c7c22470e.png",
+        "website": "https://deploy.co",
+        "url": "https://remotejobs.org/companies/deploy"
+      },
+      "category": {
+        "name": "Programming",
+        "slug": "programming"
+      },
+      "location": "Paris, France",
+      "location_normalization": {
+        "raw": "Paris, France",
+        "input": {
+          "workArrangement": "hybrid"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "hybrid",
+        "allowed_countries": [],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "FR"
+        ],
+        "allowed_subdivisions": [
+          "FR-75C"
+        ],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "known",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [
+          "javascript",
+          "python",
+          "swift"
+        ],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_source_text": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "cf5e0da6-fdd1-456c-a37c-74957510c6b5",
+      "direct_apply": null,
+      "description": "<h2>About the Company</h2>\n<p>The OpenAI Deployment Company (“DeployCo”) is the deployment arm of OpenAI, purpose-built to deliver enterprise AI transformation at scale. As model capabilities accelerate, deployment has become the primary constraint to realising the value of AI within large enterprises. DeployCo bridges that gap.</p>\n<p>Our ambition is to build the company that defines AI deployment. We operate at the intersection of cutting-edge AI, enterprise transformation and scaled services delivery. We partner with enterprise customers to identify where AI can transform their businesses and build solutions using OpenAI’s models and products. We work with many of the world’s largest and most influential companies to solve their most complex business challenges using the latest advances in AI.</p>\n<p>People who thrive at DeployCo get excited about ambitious and complex work. We are deep believers in the future with AI. We execute quickly, value intellectual honesty and obsess over the solutions we build for our customers.</p>\n<p>DeployCo is being built from the ground up as a subsidiary of OpenAI and funded through a partnership with outside investors.</p>\n<h2>About the Role</h2>\n<p>As a Forward Deployed Engineer, you will operate as a technical lead on high-stakes, ambiguous customer cybersecurity deployments and own both technical and business outcomes end to end. You will set the bar for customer engagement and the deployment of our technology, helping establish the foundation for OpenAI Deployment.</p>\n<p>You will progress quickly towards management responsibilities and help grow a team that can operate under pressure to deliver meaningful outcomes for customers.</p>\n<p>You will also help shape how AI can strengthen cybersecurity detection and response, how it can be deployed securely and how the team organises to deliver that impact. You will partner closely with OpenAI’s core functions to ensure fieldwork informs roadmap priorities, drives new exploration and supports safe deployment at scale.</p>\n<p>This role is based in Paris, France.</p>\n<h2>In this role, you will</h2>\n<ul>\n<li>\n<p>Act as the technical lead for customer engagements, owning problems end to end from definition to resolution.</p>\n</li>\n<li>\n<p>Operate with strong agency, delivering outcomes through clarity, speed, close coordination and high technical quality.</p>\n</li>\n<li>\n<p>Guide deployment strategy and help define DeployCo’s operating model for swift, safe execution.</p>\n</li>\n<li>\n<p>Define and build reusable deployment components that increase customer impact and accelerate delivery.</p>\n</li>\n<li>\n<p>Build and evaluate AI-powered security workflows for detection and response, integrating customer security systems with appropriate access controls and human oversight.</p>\n</li>\n<li>\n<p>Operate as a player-coach, setting a high bar for execution while helping grow the team through direct, actionable feedback.</p>\n</li>\n<li>\n<p>Codify successful approaches into tools, playbooks and roadmap recommendations that benefit DeployCo across customer engagements.</p>\n</li>\n<li>\n<p>Identify early warning signs and escalate them with urgency, whether in product behaviour, customer environments or delivery practices.</p>\n</li>\n</ul>\n<h2>You may thrive in this role if you</h2>\n<ul>\n<li>\n<p>Bring 4+ years of engineering experience.</p>\n</li>\n<li>\n<p>Can credibly discuss both established and emerging threats, including AI-enabled attack and defence, and translate them into practical detection and response workflows for security practitioners and customer leadership.</p>\n</li>\n<li>\n<p>Have experience building reusable capabilities from the ground up in ambiguous environments and can make disciplined decisions about when to standardise and when to customise.</p>\n</li>\n<li>\n<p>Have built and deployed cybersecurity solutions in Fortune 500 companies or similarly complex enterprises, from prototype to production.</p>\n</li>\n<li>\n<p>Write and review production-grade code across the front end and back end using JavaScript or Python.</p>\n</li>\n<li>\n<p>Simplify complex work and make fast, sound decisions under pressure.</p>\n</li>\n<li>\n<p>Improve team performance through clarity while keeping processes lightweight.</p>\n</li>\n<li>\n<p>Operate with urgency in ambiguous or evolving environments.</p>\n</li>\n<li>\n<p>Translate field experience into clear, actionable feedback for Product and Research.</p>\n</li>\n<li>\n<p>Build deep trust with teammates by modelling calm, focus and sound judgement when it matters most.</p>\n</li>\n</ul>\n<p><strong>For applicants to U.S.-based roles, please note the following:</strong><br>\n<br>\nOpenAI Deployment Company is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status.<br>\n<br>\nOpenAI Deployment Company participates in E-Verify to confirm employment eligibility after a job offer has been accepted. For more information, please review the <a href=\"https://app.notion.com/p/US-E-Verify-Participation-Right-to-Work-424fc088ecaa8124bd76c5e6c29e7825?source=copy_link\">E-Verify and Right to Work posters</a> prior to submitting your application.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/forward-deployed-engineer-cybersecurity-eu-deploy</p>",
+      "posted_at": "2026-12-17T15:44:29.244+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
     {
       "id": "b3bb3693-62b4-4748-b78a-b362e8eb69d7",
       "title": "IT ERP Solutions and Development Engineer",
@@ -3242,302 +3530,6 @@
       "original_language": null
     },
     {
-      "id": "adf9c022-0a11-4381-a02d-6a1c1965a29c",
-      "title": "Solutions Architect, Integrations",
-      "url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-ad94110c56c6450ca59176a17f83a7ed",
-      "apply_url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-ad94110c56c6450ca59176a17f83a7ed",
-      "company": {
-        "name": "MaintainX",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/2335005d4d1688f8fa88e740fea95aa333d421c5c24d49591b30725e09872242.png",
-        "website": "https://maintainx.com",
-        "url": "https://remotejobs.org/companies/maintainx"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Austin",
-      "location_normalization": {
-        "raw": "Austin",
-        "input": {
-          "workArrangement": "hybrid"
-        },
-        "scope": "unknown",
-        "status": "unknown",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [
-          "austin"
-        ],
-        "work_arrangement": "hybrid",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "worksite_countries": [
-          "US"
-        ],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role",
-            "maximum_years": null,
-            "minimum_years": 4,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": "86df6677-d766-4c83-bc3a-6b938886d96c",
-      "direct_apply": null,
-      "description": "<p><em><strong>MaintainX is a leading mobile-first work execution platform</strong> for industrial and frontline teams. <strong>More than 15,000 customers</strong>, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders.</em></p>\n<p><em><strong>In August 2026 MaintainX became part of Autodesk, joining </strong></em><a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\"><em><strong>Autodesk Operations Solutions</strong></em></a><em><strong>, the organization unifying Autodesk's operations platform alongside Tandem, FlexSim and Fusion Operations. </strong>Autodesk's strategy is to converge design, make and operate into one continuous lifecycle: design an asset, build it, run it, then feed what you learn running it back into the next design. Autodesk had design and make. Operate is the phase that tells you what actually happened, and it is ours.</em></p>\n<p>As our first dedicated Solutions Architect for Integrations, you'll sit at the intersection of Sales and our post-sales Integrations team, ensuring every customer commitment is technically sound before a contract is signed. You'll be the person who turns vague integration requirements into clear, scoped blueprints that the implementation team can execute on day one.</p>\n<p><strong>What you’ll do:</strong></p>\n<ul>\n<li>\n<p>Partner with Account Executives in pre-sales cycles to uncover technical and operational pain points related to asset management, and maintenance support.</p>\n</li>\n<li>\n<p>Lead technical discovery conversations with prospects to understand their ERP, CMMS, EAM, and other enterprise systems that need to connect to MaintainX.</p>\n</li>\n<li>\n<p>Produce clear integration scope documents, data-flow diagrams, and effort estimates that serve as the authoritative handoff artifact to the post-sales team.</p>\n</li>\n<li>\n<p>Build and maintain a library of repeatable integration patterns, pre-built assets, and reference architectures to accelerate future deals.</p>\n</li>\n<li>\n<p>Represent integration feasibility and complexity in deal review and pricing conversations, flagging risk proactively to Sales leadership.</p>\n</li>\n<li>\n<p>Collaborate closely with the post-sales Integrations team to refine scoping templates based on what succeeds (and fails) in delivery, and communicate the upcoming pipeline.</p>\n</li>\n<li>\n<p>Deliver live demos and proof-of-concept integrations to prospects when required.</p>\n</li>\n<li>\n<p>Collaborate with Product, Engineering, Legal, and Product to advocate for prospect needs, accelerate deal velocity, and refine value messaging.</p>\n</li>\n</ul>\n<p><strong>About you:</strong></p>\n<ul>\n<li>\n<p>4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role.</p>\n</li>\n<li>\n<p>Deep familiarity with REST APIs, webhooks, OAuth, and modern integration patterns.</p>\n</li>\n<li>\n<p>Extensive hands-on knowledge of APIs, data flows, and systems architecture working across engineering teams and business stakeholders.</p>\n</li>\n<li>\n<p>Experience with iPaaS platforms (Workato, Boomi, MuleSoft, Zapier, or similar).</p>\n</li>\n<li>\n<p>Familiarity with SaaS delivery models, including onboarding, post-sale deployment, and customer success workflows.</p>\n</li>\n<li>\n<p>Experience with enterprise systems like ERP or EAM systems (SAP, Oracle, IBM Maximo, Infor, etc.).</p>\n</li>\n<li>\n<p>Proven ability to scope technical work and translate it into effort estimates.</p>\n</li>\n</ul>\n<p><strong>Our mission is to keep the physical world running. </strong>Factories, fleets, hospitals and campuses stay up because the people who maintain them have tools worth using. That is what we build.</p>\n<p><strong>Compensation and benefits. </strong>Base pay is one part of the package. Depending on the role, compensation may also include commission, an annual bonus and equity. Benefits differ by country. For roles in the United States, Autodesk’s benefits are described at <a href=\"http://benefits.autodesk.com\">benefits.autodesk.com</a>. For roles in Canada and other countries, the plan differs on health coverage, retirement and leave, and your recruiter will walk you through it.</p>\n<p><strong>Belonging. </strong>We take pride in a culture where everyone can thrive. More at <a href=\"http://autodesk.com/company/global-belonging\">autodesk.com/company/global-belonging</a>. More on where this is going: <a href=\"https://adsknews.autodesk.com/en/news/building-the-future-of-connected-operations/\">Autodesk CEO Andrew Anagnost on building the future of connected operations</a>, and <a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\">AOS SVP Stephen Hooper on welcoming MaintainX to Autodesk</a>.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-ad94110c56c6450ca59176a17f83a7ed</p>",
-      "posted_at": "2026-12-16T17:42:38.438+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "e25e576c-2361-42e2-9e01-1b5b1200b7b2",
-      "title": "Solutions Architect, Integrations",
-      "url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-3c7a74205afa4c6fb57e50822fbda7b0",
-      "apply_url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-3c7a74205afa4c6fb57e50822fbda7b0",
-      "company": {
-        "name": "MaintainX",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/2335005d4d1688f8fa88e740fea95aa333d421c5c24d49591b30725e09872242.png",
-        "website": "https://maintainx.com",
-        "url": "https://remotejobs.org/companies/maintainx"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Miami",
-      "location_normalization": {
-        "raw": "Miami",
-        "input": {
-          "workArrangement": "hybrid"
-        },
-        "scope": "unknown",
-        "status": "unknown",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [
-          "miami"
-        ],
-        "work_arrangement": "hybrid",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "worksite_countries": [
-          "US"
-        ],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role",
-            "maximum_years": null,
-            "minimum_years": 4,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": "ba396b15-677a-42e3-8c00-8a31d9fcbe51",
-      "direct_apply": null,
-      "description": "<p><em><strong>MaintainX is a leading mobile-first work execution platform</strong> for industrial and frontline teams. <strong>More than 15,000 customers</strong>, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders.</em></p>\n<p><em><strong>In August 2026 MaintainX became part of Autodesk, joining </strong></em><a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\"><em><strong>Autodesk Operations Solutions</strong></em></a><em><strong>, the organization unifying Autodesk's operations platform alongside Tandem, FlexSim and Fusion Operations. </strong>Autodesk's strategy is to converge design, make and operate into one continuous lifecycle: design an asset, build it, run it, then feed what you learn running it back into the next design. Autodesk had design and make. Operate is the phase that tells you what actually happened, and it is ours.</em></p>\n<p>As our first dedicated Solutions Architect for Integrations, you'll sit at the intersection of Sales and our post-sales Integrations team, ensuring every customer commitment is technically sound before a contract is signed. You'll be the person who turns vague integration requirements into clear, scoped blueprints that the implementation team can execute on day one.</p>\n<p><strong>What you’ll do:</strong></p>\n<ul>\n<li>\n<p>Partner with Account Executives in pre-sales cycles to uncover technical and operational pain points related to asset management, and maintenance support.</p>\n</li>\n<li>\n<p>Lead technical discovery conversations with prospects to understand their ERP, CMMS, EAM, and other enterprise systems that need to connect to MaintainX.</p>\n</li>\n<li>\n<p>Produce clear integration scope documents, data-flow diagrams, and effort estimates that serve as the authoritative handoff artifact to the post-sales team.</p>\n</li>\n<li>\n<p>Build and maintain a library of repeatable integration patterns, pre-built assets, and reference architectures to accelerate future deals.</p>\n</li>\n<li>\n<p>Represent integration feasibility and complexity in deal review and pricing conversations, flagging risk proactively to Sales leadership.</p>\n</li>\n<li>\n<p>Collaborate closely with the post-sales Integrations team to refine scoping templates based on what succeeds (and fails) in delivery, and communicate the upcoming pipeline.</p>\n</li>\n<li>\n<p>Deliver live demos and proof-of-concept integrations to prospects when required.</p>\n</li>\n<li>\n<p>Collaborate with Product, Engineering, Legal, and Product to advocate for prospect needs, accelerate deal velocity, and refine value messaging.</p>\n</li>\n</ul>\n<p><strong>About you:</strong></p>\n<ul>\n<li>\n<p>4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role.</p>\n</li>\n<li>\n<p>Deep familiarity with REST APIs, webhooks, OAuth, and modern integration patterns.</p>\n</li>\n<li>\n<p>Extensive hands-on knowledge of APIs, data flows, and systems architecture working across engineering teams and business stakeholders.</p>\n</li>\n<li>\n<p>Experience with iPaaS platforms (Workato, Boomi, MuleSoft, Zapier, or similar).</p>\n</li>\n<li>\n<p>Familiarity with SaaS delivery models, including onboarding, post-sale deployment, and customer success workflows.</p>\n</li>\n<li>\n<p>Experience with enterprise systems like ERP or EAM systems (SAP, Oracle, IBM Maximo, Infor, etc.).</p>\n</li>\n<li>\n<p>Proven ability to scope technical work and translate it into effort estimates.</p>\n</li>\n</ul>\n<p><strong>Our mission is to keep the physical world running. </strong>Factories, fleets, hospitals and campuses stay up because the people who maintain them have tools worth using. That is what we build.</p>\n<p><strong>Compensation and benefits. </strong>Base pay is one part of the package. Depending on the role, compensation may also include commission, an annual bonus and equity. Benefits differ by country. For roles in the United States, Autodesk’s benefits are described at <a href=\"http://benefits.autodesk.com\">benefits.autodesk.com</a>. For roles in Canada and other countries, the plan differs on health coverage, retirement and leave, and your recruiter will walk you through it.</p>\n<p><strong>Belonging. </strong>We take pride in a culture where everyone can thrive. More at <a href=\"http://autodesk.com/company/global-belonging\">autodesk.com/company/global-belonging</a>. More on where this is going: <a href=\"https://adsknews.autodesk.com/en/news/building-the-future-of-connected-operations/\">Autodesk CEO Andrew Anagnost on building the future of connected operations</a>, and <a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\">AOS SVP Stephen Hooper on welcoming MaintainX to Autodesk</a>.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-3c7a74205afa4c6fb57e50822fbda7b0</p>",
-      "posted_at": "2026-12-16T17:42:21.135+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "56ea5307-5379-4c74-a62e-2c388d3567f9",
-      "title": "Solutions Architect, Integrations",
-      "url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-d9f6c8ae7f9a46e7b6f494e5097f5221",
-      "apply_url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-d9f6c8ae7f9a46e7b6f494e5097f5221",
-      "company": {
-        "name": "MaintainX",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/2335005d4d1688f8fa88e740fea95aa333d421c5c24d49591b30725e09872242.png",
-        "website": "https://maintainx.com",
-        "url": "https://remotejobs.org/companies/maintainx"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Denver",
-      "location_normalization": {
-        "raw": "Denver",
-        "input": {
-          "workArrangement": "hybrid"
-        },
-        "scope": "unknown",
-        "status": "unknown",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [
-          "denver"
-        ],
-        "work_arrangement": "hybrid",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "worksite_countries": [
-          "US"
-        ],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role",
-            "maximum_years": null,
-            "minimum_years": 4,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": "6734bdd0-f192-44a4-a995-df8ed277fe95",
-      "direct_apply": null,
-      "description": "<p><em><strong>MaintainX is a leading mobile-first work execution platform</strong> for industrial and frontline teams. <strong>More than 15,000 customers</strong>, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders.</em></p><p><em><strong>In August 2026 MaintainX became part of Autodesk, joining </strong></em><a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\"><em><strong>Autodesk Operations Solutions</strong></em></a><em><strong>, the organization unifying Autodesk's operations platform alongside Tandem, FlexSim and Fusion Operations. </strong>Autodesk's strategy is to converge design, make and operate into one continuous lifecycle: design an asset, build it, run it, then feed what you learn running it back into the next design. Autodesk had design and make. Operate is the phase that tells you what actually happened, and it is ours.</em></p><p>As our first dedicated Solutions Architect for Integrations, you'll sit at the intersection of Sales and our post-sales Integrations team, ensuring every customer commitment is technically sound before a contract is signed. You'll be the person who turns vague integration requirements into clear, scoped blueprints that the implementation team can execute on day one.</p><p><strong>What you’ll do: </strong></p><ul><li><p>Partner with Account Executives in pre-sales cycles to uncover technical and operational pain points related to asset management, and maintenance support.</p></li><li><p>Lead technical discovery conversations with prospects to understand their ERP, CMMS, EAM, and other enterprise systems that need to connect to MaintainX.</p></li><li><p>Produce clear integration scope documents, data-flow diagrams, and effort estimates that serve as the authoritative handoff artifact to the post-sales team.</p></li><li><p>Build and maintain a library of repeatable integration patterns, pre-built assets, and reference architectures to accelerate future deals.</p></li><li><p>Represent integration feasibility and complexity in deal review and pricing conversations, flagging risk proactively to Sales leadership.</p></li><li><p>Collaborate closely with the post-sales Integrations team to refine scoping templates based on what succeeds (and fails) in delivery, and communicate the upcoming pipeline. </p></li><li><p>Deliver live demos and proof-of-concept integrations to prospects when required.</p></li><li><p>Collaborate with Product, Engineering, Legal, and Product to advocate for prospect needs, accelerate deal velocity, and refine value messaging.</p></li></ul><p><strong>About you:</strong></p><ul><li><p>4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role.</p></li><li><p>Deep familiarity with REST APIs, webhooks, OAuth, and modern integration patterns.</p></li><li><p>Extensive hands-on knowledge of APIs, data flows, and systems architecture working across engineering teams and business stakeholders.</p></li><li><p>Experience with iPaaS platforms (Workato, Boomi, MuleSoft, Zapier, or similar).</p></li><li><p>Familiarity with SaaS delivery models, including onboarding, post-sale deployment, and customer success workflows.</p></li><li><p>Experience with enterprise systems like ERP or EAM systems (SAP, Oracle, IBM Maximo, Infor, etc.).</p></li><li><p>Proven ability to scope technical work and translate it into effort estimates.<br></p></li></ul><p><strong>Our mission is to keep the physical world running. </strong>Factories, fleets, hospitals and campuses stay up because the people who maintain them have tools worth using. That is what we build. </p><p><strong>Compensation and benefits. </strong>Base pay is one part of the package. Depending on the role, compensation may also include commission, an annual bonus and equity. Benefits differ by country. For roles in the United States, Autodesk’s benefits are described at <a href=\"http://benefits.autodesk.com\">benefits.autodesk.com</a>. For roles in Canada and other countries, the plan differs on health coverage, retirement and leave, and your recruiter will walk you through it. </p><p><strong>Belonging. </strong>We take pride in a culture where everyone can thrive. More at <a href=\"http://autodesk.com/company/global-belonging\">autodesk.com/company/global-belonging</a>. More on where this is going: <a href=\"https://adsknews.autodesk.com/en/news/building-the-future-of-connected-operations/\">Autodesk CEO Andrew Anagnost on building the future of connected operations</a>, and <a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\">AOS SVP Stephen Hooper on welcoming MaintainX to Autodesk</a>.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-d9f6c8ae7f9a46e7b6f494e5097f5221</p>",
-      "posted_at": "2026-12-16T17:41:57.895+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "e437b009-549b-4ccd-b5af-d2e9fb9baa1d",
-      "title": "Solutions Architect, Integrations",
-      "url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-1a132c15fbe748038d5e514f24a1bc6b",
-      "apply_url": "https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-1a132c15fbe748038d5e514f24a1bc6b",
-      "company": {
-        "name": "MaintainX",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/2335005d4d1688f8fa88e740fea95aa333d421c5c24d49591b30725e09872242.png",
-        "website": "https://maintainx.com",
-        "url": "https://remotejobs.org/companies/maintainx"
-      },
-      "category": {
-        "name": "Programming",
-        "slug": "programming"
-      },
-      "location": "Raleigh",
-      "location_normalization": {
-        "raw": "Raleigh",
-        "input": {
-          "workArrangement": "hybrid"
-        },
-        "scope": "unknown",
-        "status": "unknown",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [
-          "raleigh"
-        ],
-        "work_arrangement": "hybrid",
-        "allowed_countries": [],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "worksite_countries": [
-          "US"
-        ],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "known",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": [
-          {
-            "text": "4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role",
-            "maximum_years": null,
-            "minimum_years": 4,
-            "classification": "mentioned"
-          }
-        ]
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": null,
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": "6447b4f0-767f-4306-a064-de5a32ba5e6d",
-      "direct_apply": null,
-      "description": "<p><em><strong>MaintainX is a leading mobile-first work execution platform</strong> for industrial and frontline teams. <strong>More than 15,000 customers</strong>, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders.</em></p><p><em><strong>In August 2026 MaintainX became part of Autodesk, joining </strong></em><a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\"><em><strong>Autodesk Operations Solutions</strong></em></a><em><strong>, the organization unifying Autodesk's operations platform alongside Tandem, FlexSim and Fusion Operations. </strong>Autodesk's strategy is to converge design, make and operate into one continuous lifecycle: design an asset, build it, run it, then feed what you learn running it back into the next design. Autodesk had design and make. Operate is the phase that tells you what actually happened, and it is ours.</em></p><p>As our first dedicated Solutions Architect for Integrations, you'll sit at the intersection of Sales and our post-sales Integrations team, ensuring every customer commitment is technically sound before a contract is signed. You'll be the person who turns vague integration requirements into clear, scoped blueprints that the implementation team can execute on day one.</p><p><strong>What you’ll do: </strong></p><ul><li><p>Partner with Account Executives in pre-sales cycles to uncover technical and operational pain points related to asset management, and maintenance support.</p></li><li><p>Lead technical discovery conversations with prospects to understand their ERP, CMMS, EAM, and other enterprise systems that need to connect to MaintainX.</p></li><li><p>Produce clear integration scope documents, data-flow diagrams, and effort estimates that serve as the authoritative handoff artifact to the post-sales team.</p></li><li><p>Build and maintain a library of repeatable integration patterns, pre-built assets, and reference architectures to accelerate future deals.</p></li><li><p>Represent integration feasibility and complexity in deal review and pricing conversations, flagging risk proactively to Sales leadership.</p></li><li><p>Collaborate closely with the post-sales Integrations team to refine scoping templates based on what succeeds (and fails) in delivery, and communicate the upcoming pipeline. </p></li><li><p>Deliver live demos and proof-of-concept integrations to prospects when required.</p></li><li><p>Collaborate with Product, Engineering, Legal, and Product to advocate for prospect needs, accelerate deal velocity, and refine value messaging.</p></li></ul><p><strong>About you:</strong></p><ul><li><p>4+ years of experience in a client-facing Solutions Engineering, Pre-Sales, Technical Consulting, or similar role.</p></li><li><p>Deep familiarity with REST APIs, webhooks, OAuth, and modern integration patterns.</p></li><li><p>Extensive hands-on knowledge of APIs, data flows, and systems architecture working across engineering teams and business stakeholders.</p></li><li><p>Experience with iPaaS platforms (Workato, Boomi, MuleSoft, Zapier, or similar).</p></li><li><p>Familiarity with SaaS delivery models, including onboarding, post-sale deployment, and customer success workflows.</p></li><li><p>Experience with enterprise systems like ERP or EAM systems (SAP, Oracle, IBM Maximo, Infor, etc.).</p></li><li><p>Proven ability to scope technical work and translate it into effort estimates.<br></p></li></ul><p><strong>Our mission is to keep the physical world running. </strong>Factories, fleets, hospitals and campuses stay up because the people who maintain them have tools worth using. That is what we build. </p><p><strong>Compensation and benefits. </strong>Base pay is one part of the package. Depending on the role, compensation may also include commission, an annual bonus and equity. Benefits differ by country. For roles in the United States, Autodesk’s benefits are described at <a href=\"http://benefits.autodesk.com\">benefits.autodesk.com</a>. For roles in Canada and other countries, the plan differs on health coverage, retirement and leave, and your recruiter will walk you through it. </p><p><strong>Belonging. </strong>We take pride in a culture where everyone can thrive. More at <a href=\"http://autodesk.com/company/global-belonging\">autodesk.com/company/global-belonging</a>. More on where this is going: <a href=\"https://adsknews.autodesk.com/en/news/building-the-future-of-connected-operations/\">Autodesk CEO Andrew Anagnost on building the future of connected operations</a>, and <a href=\"https://adsknews.autodesk.com/en/views/inside-autodesk-operations-solutions/\">AOS SVP Stephen Hooper on welcoming MaintainX to Autodesk</a>.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/solutions-architect-integrations-maintainx-1a132c15fbe748038d5e514f24a1bc6b</p>",
-      "posted_at": "2026-12-16T17:40:38.423+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
       "id": "15a6f716-0925-434a-a3dc-d2056bf7c2d7",
       "title": "Senior Engineer, Network",
       "url": "https://remotejobs.org/remote-jobs/senior-engineer-network-ensemble-health-partners",
@@ -4135,6 +4127,73 @@
       "direct_apply": null,
       "description": "<p>KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaboration security, and agent security powered by AIDA (Artificial Intelligence Defense Agents) and a proprietary Risk Score. The platform leverages 15-years of behavioral data to combat advanced threats including social engineering, prompt injection, and shadow AI. By securing humans and agents, KnowBe4 leads the industry in workforce trust and defense.</p><p><strong>To learn more about our team and office culture in England (UK), visit the following links.</strong> <br><strong>Careers Page:</strong> <a href=\"https://www.knowbe4.com/careers/locations/york\">https://www.knowbe4.com/careers/locations/york</a><br><strong>Glassdoor: </strong><a href=\"https://www.glassdoor.com/Location/KnowBe4-York-Location-EI_IE969384.0,7_IL.8,12_IC3297365.htm\">https://www.glassdoor.com/Location/KnowBe4-York-Location-EI_IE969384.0,7_IL.8,12_IC3297365.htm</a><br><strong>LinkedIn</strong>: <a href=\"https://www.linkedin.com/company/knowbe4/life/uk/\">https://www.linkedin.com/company/knowbe4/life/uk/</a></p><p>KnowBe4’s Site Reliability Engineers help ensure that our platforms are reliable, secure, scalable, and efficient. They work alongside other engineers in a fast-paced, agile development environment, and share solutions to advance the technologies running our systems, improve their safety and reliability, and make the complex distributed services that deliver our platforms easy to understand.</p><p>The ideal member of our team gets excited about new AWS service releases, stays up-to-date on industry trends and design patterns, and has excellent time-management and communication skills.</p><p>Some of the technologies we use:</p><ul>\n<li>Programming Languages - Python, Ruby, Rust</li>\n<li>Infrastructure as Code - Terraform, AWS, OpenTofu</li>\n<li>Source Code Management and CI/CD - GitLab, Git</li>\n<li>Observability - DataDog</li>\n<li>Containerized Workloads - Docker</li>\n<li>Cloud-native infrastructure in AWS - ECS, Lambda, Step Functions, SNS/SQS, Transit Gateway, Aurora, DynamoDB, CloudFront, S3, AppSync, API Gateway, and many more.</li>\n</ul><p><strong>Responsibilities:</strong></p><ul>\n<li>Identify and plan future prevention for production incidents</li>\n<li>Design globally distributed systems and processes for the organization</li>\n<li>Identify deficiencies in our current applications and infrastructure and correct them when found</li>\n<li>Define tailored solutions to complex technical problems and effectively share them with your teammates</li>\n<li>Makes significant new contributions in technology, sometimes resulting in patents, trade secrets, and/or professional publications and presentations</li>\n<li>Translates KnowBe4's strategic goals into operational plans</li>\n<li>Provides coordination across functional boundaries.</li>\n<li>May act as team lead for larger sub-projects or entire, small projects</li>\n</ul><p><strong>Minimum Qualifications:</strong></p><ul>\n<li>BS/MS/Ph.D. or equivalent plus 3 years experience</li>\n<li>Training in secure coding practices (preferred)</li>\n<li>Proficient coding in multiple or unfamiliar programming languages (e.g. Python, Ruby, Javascript).</li>\n<li>Experience architecting intricate, high-scale patterns in AWS</li>\n<li>Experience architecting repeatable workflows for continuous integration and continuous deployment (CI/CD) - GitLab is preferred</li>\n<li>Superb communication and documentation skills</li>\n<li>Effectively able to self-manage your time across competing projects</li>\n<li>Ability to quickly understand, debug, and explain complex distributed systems</li>\n<li>AWS Cloud Certification(s) - Associate Level</li>\n</ul><p><strong>Additional Qualifications (Preferred):</strong></p><ul>\n<li>AWS Cloud Certification(s) - Professional Level</li>\n<li>GCP and or Azure</li>\n<li>Experience working for a public company</li>\n<li>Open-source contributions or technical blog experience</li>\n</ul><p><strong>Our Fantastic Benefits</strong></p><p>We offer company-wide bonuses based on monthly sales targets, employee referral bonuses, adoption assistance, tuition reimbursement, certification reimbursement, and certification completion bonuses - all in a modern, high-tech, and fun work environment. For more details about our benefits in each office location, please visit <a href=\"http://www.knowbe4.com/careers/benefits\">www.knowbe4.com/careers/benefits</a>.</p><p><em>Note: An applicant assessment and background check may be part of your hiring procedure.</em></p><p><strong>Individuals seeking employment at KnowBe4 are considered without prejudice to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation or any other characteristic protected under applicable federal, state, or local law. If you require reasonable accommodation in completing this application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please visit www.knowbe4.com/careers/request-accommodation.</strong></p><p>No recruitment agencies, please.</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/site-reliability-engineer-remotelocated-in-the-united-kingdom-knowbe4-inc</p>",
       "posted_at": "2026-12-17T02:44:06+00:00",
+      "is_translated": false,
+      "original_language": null
+    },
+    {
+      "id": "910c2ccd-da0c-409e-828a-527a68e756e6",
+      "title": "IT Support Engineer",
+      "url": "https://remotejobs.org/remote-jobs/it-support-engineer-1password",
+      "apply_url": "https://remotejobs.org/remote-jobs/it-support-engineer-1password",
+      "company": {
+        "name": "1Password",
+        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/32f3b6ef758dff3134b7249f949bd338c1cd4d628fc4a0526da5ac5bacd9509d.webp",
+        "website": "https://1password.com",
+        "url": "https://remotejobs.org/companies/1password"
+      },
+      "category": {
+        "name": "DevOps",
+        "slug": "devops"
+      },
+      "location": "Canada",
+      "location_normalization": {
+        "raw": "Canada",
+        "input": {
+          "workArrangement": "remote"
+        },
+        "scope": "restricted",
+        "status": "known",
+        "regions": [],
+        "version": "job-location/1",
+        "timezones": [],
+        "unresolved": [],
+        "work_arrangement": "remote",
+        "allowed_countries": [
+          "CA"
+        ],
+        "reference_version": "iso-3166@4.4.0",
+        "excluded_countries": [],
+        "worksite_countries": [
+          "CA"
+        ],
+        "allowed_subdivisions": [],
+        "excluded_subdivisions": []
+      },
+      "applicant_location_requirements": null,
+      "search_facts": {
+        "status": "unknown",
+        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
+        "seniority": null,
+        "role_family": null,
+        "required_skills": [],
+        "mentioned_skills": [],
+        "preferred_skills": [],
+        "experience_requirements": []
+      },
+      "salary_min": 75000,
+      "salary_max": 105000,
+      "salary_text": "CAD 75,000–105,000/year",
+      "salary_source_text": null,
+      "salary_currency": "CAD",
+      "salary_period": "year",
+      "type": "Full-time",
+      "employment_types": [
+        "FULL_TIME"
+      ],
+      "employer_job_id": "18e4123e-3edf-4ee5-9b08-f05c9a20b278",
+      "direct_apply": null,
+      "description": "<p><em><strong>1Password is growing.</strong> We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.</em></p><p><strong>About 1Password</strong></p><p><em>At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work.</em></p><p><em>If you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future.</em></p><p>As an IT Support Engineer on the IT Support team, you’ll combine hands-on troubleshooting with practical Artificial Intelligence (AI), automation, and support workflow improvements to resolve employee technology issues and improve the support experience. Reporting to the Team Lead, IT Ops, you’ll help make workplace technology faster, more reliable, and easier to use for a distributed team across multiple time zones. Your work will help advance 1Password’s mission by making secure technology easier for people to use.</p><p><strong>How we’re using AI today</strong></p><p>Our Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iterating with AI-generated mockups. We approach AI the same way we approach security: with clear principles, human accountability at every consequential decision point, and rigorous evaluation before anything ships to customers.</p><p>This is a remote opportunity within Canada.</p><p><strong>What we're looking for:</strong></p><p>• Bring 3 or more years of experience in internal IT support, workplace technology, IT operations, or a related field.</p><p>• Troubleshoot moderately complex issues across identity and access, devices, software, Software as a Service (SaaS) applications, and workplace tools.</p><p>• Apply practical knowledge of IT service management, including ticketing systems, knowledge bases, service catalogs, and support workflows.</p><p>• Use basic scripting, Application Programming Interfaces (APIs), or technical integrations to improve troubleshooting and support workflows.</p><p>• Work with automation platforms such as Console, Workato, Tines, or similar tools.</p><p>• Use AI tools thoughtfully to investigate issues, develop knowledge resources, and reduce routine work while validating outputs and applying sound judgment.</p><p>• Communicate technical issues clearly, collaborate effectively with IT and Security partners, and use support data and employee feedback to improve outcomes.</p><p><strong>What you can expect:</strong></p><p>• Resolve employee support requests independently while meeting team service-level agreements (SLAs) and quality standards.</p><p>• Own moderately complex issues through resolution, escalating higher-risk or ambiguous issues with appropriate context.</p><p>• Follow established troubleshooting, incident, escalation, and change-management processes.</p><p>• Build and maintain AI-assisted playbooks, knowledge resources, triage workflows, and support automations.</p><p>• Identify recurring support problems, investigate root causes, and contribute to durable improvements.</p><p>• Use support data and employee feedback to evaluate the effectiveness of improvements and help teammates adopt effective support practices.</p><p>• Build technical depth in one or more areas of internal IT support while making thoughtful decisions about automation, human review, escalation, access, and privacy controls.</p><p>Canada-based roles only: The annual base salary for this role is between $75,000 CAD and $105,000 CAD, plus immediate participation in 1Password’s generous benefits program (health, dental, RRSP and many others), utilization of our generous paid time off, an equity grant and, where applicable, participation in our incentive programs.</p><p><br><br>At 1Password, we approach each individual's compensation with a promise of fair market value and internal equity commensurate with experience and specific skill set.<br><br><em>This posting is for an existing vacancy.</em><br></p><p><br><strong>Our culture </strong><br>At 1Password, we prioritize collaboration, clear and transparent communication, receptiveness to feedback, and alignment with our core values: keep it simple, lead with honesty, and put people first. <br><br>You’ll be part of a team that challenges the status quo, and is excited to experiment and iterate in search of the best solution. That said, <a href=\"https://blog.1password.com/inside-the-culture-powering-1passwords-next-chapter/\"><em>1Password is not for everyone</em></a>. Our work is demanding, we strive for excellence, and the pace is fast. We need people who are keen to take on challenging problems, who seek feedback to grow, and who are driven to make an impact. If you're looking for a place where you can settle into a comfortable routine, this might not be the right fit for you. We’re looking for individuals who are proven experts in their fields, as well as those who are highly adaptable, can thrive in ambiguity and through change, are curious, and above all deliver results. <br><br><strong>How we work with AI</strong><br>We are committed to leveraging cutting-edge technology—including AI—to achieve our mission. We also understand that thinking critically about AI in its current forms will help us create better solutions for our customers and ourselves with its future forms, which will help us continue to close the gap between security and privacy and achieve our mission. We want team members at all levels to take the approach of actively learning AI best practices, identifying opportunities to apply AI in meaningful ways, and driving innovative solutions in their daily work. Embracing the future of AI isn't just encouraged—it's an essential part of how we will be successful at 1Password.</p><p>This approach extends to our hiring process—candidates are welcome to use AI tools responsibly and thoughtfully during the application process. To us, this means we do ask that you join live interviews without using AI tools so we can get to know how you communicate, solve problems, and collaborate with others.<br><br><strong>Our approach to remote work </strong><br>We believe in the power of remote work, but recognize that in-person connection is important to help us achieve our mission. While we are a remote-first company, travel for in-person engagement is a part of almost all roles, and we require our employees to be ready and willing to take part. Frequency will depend on role and responsibilities, and may include, but is not limited to: annual department-wide offsites, team meetings, and customer/industry events.<br><br><strong>What we offer</strong><br>We believe in working hard, and rewarding that hard work through our benefits. While not an exhaustive list, here is a glance at what we currently offer: <br><br><em>Health and wellbeing</em><br>👶 Maternity and parental leave top-up programs<br>🩺 Competitive health benefits<br>🏝 Generous PTO policy <br><br><em> Growth and future </em><br>📈 RSU program for most employees<br>💸 Retirement matching program<br>🔑 Free 1Password account<br><br><em>Community </em><br>🤝 Paid volunteer days <br>🏆 Peer-to-peer recognition through Bonusly<br>🌎 Remote-first work environment<br><em>*Some roles in our GTM team are currently being hired for in-person hybrid work in Toronto and Austin. These roles will specify on the posting.</em></p><p><strong>You belong here.</strong></p><p><em>1Password is proud to be an equal opportunity employer. We are committed to fostering an inclusive, diverse and equitable workplace that is built on trust, support and respect. We welcome all individuals and do not discriminate on the basis of gender identity and expression, race, ethnicity, disability, sexual orientation, colour, religion, creed, gender, national origin, age, marital status, pregnancy, sex, citizenship, education, languages spoken or veteran status. Be yourself, find your people and share the things you love.</em></p><p><em>Accommodation is available upon request at any point during our recruitment process. If you require an accommodation, please speak to your talent acquisition partner or email us at nextbit@agilebits.com and we’ll work to meet your needs.</em></p><p><em>Remote work is a part of our DNA. Given that our company was founded remotely in 2005, we can safely say we're experts at building remote culture. That said, remote work at 1Password does mean working from your home country. If you've got questions or concerns about this, your talent partner would be happy to address them with you.</em></p><p><em>Successful applicants will be required to complete a background check that may consist of prior employment verification, reference checks, education confirmation, criminal background, publicly available social media, credit history, or other information, as permitted by local law.</em></p><p><em>1Password uses artificial intelligence (AI) and machine learning (ML) technologies, including natural language processing and predictive analytics, to assist in the initial screening of employment applications and improve our recruitment process. See </em><a href=\"https://www.ashbyhq.com/downloadables/ashby-bias-audit-08-2024.pdf\"><em>here</em></a><em> for the latest third party bias audit information. If you prefer not to have your application assessed using AI/ML features, you may opt out by completing </em><a href=\"https://jobs.ashbyhq.com/1password/automation-notice\"><em>this form</em></a><em>. For additional information see our </em><a href=\"https://1password.com/files/candidate-privacy-notice.pdf\"><em>Candidate Privacy Notice</em></a><em>.</em></p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/it-support-engineer-1password</p>",
+      "posted_at": "2026-12-17T00:21:28.83+00:00",
       "is_translated": false,
       "original_language": null
     },
@@ -7019,68 +7078,6 @@
       "direct_apply": null,
       "description": "<p>\n  <strong>Headquarters:</strong> Remote - USA\n</p><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&#x26;utm_source=coinbase\">Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.</p><h2>Security Engineer, Cloud Security</h2><p>Coinbase’s Cloud Security team protects the cloud and compute platforms that power our applications. In this role, you’ll build security controls and help engineering teams design and operate secure systems. You’ll review cloud configurations and architecture, turn security requirements into automated policies, and build guardrails that make Coinbase’s platforms secure by default. Your work will support Coinbase’s mission to increase economic freedom in the world.</p><h3>What you’ll do</h3><ul>\n<li>Develop threat models for standard cloud and compute architectures to identify security risks.</li>\n<li>Apply Google Cloud (GCP) security best practices to recommend fixes and help prioritize new security controls.</li>\n<li>Review configuration changes and write automated policies that flag deviations from security requirements.</li>\n<li>Build guardrails that make cloud and compute platforms secure by default.</li>\n<li>Develop automation for threat detection, incident containment, and network access management.</li>\n<li>Partner with engineering teams to review proposed cloud and compute architecture changes and recommend practical security improvements.</li>\n</ul><h3>What we look for in you</h3><ul>\n<li>At least 2 years of cloud security experience, with deep hands-on expertise in Google Cloud.</li>\n<li>Ability to help align security controls across Google Cloud and Amazon Web Services (AWS).</li>\n<li>Ability to deploy cloud infrastructure with Terraform and build automation or guardrails in Go.</li>\n<li>Ability to make progress when requirements are unclear, prioritize work, and deliver results.</li>\n<li>Ability to use generative AI responsibly, with human review of outputs, and measure its impact on efficiency, cost, or quality.</li>\n</ul><h3>Nice to haves</h3><ul>\n<li>Experience writing Rego policies for Open Policy Agent (OPA) or using a similar policy-as-code tool.</li>\n<li>Experience with cloud security or asset inventory tools such as Wiz or Google Cloud Asset Inventory.</li>\n<li>A cloud security certification such as AWS Certified Security – Specialty or Google Cloud Professional Cloud Security Engineer.</li>\n</ul><p><strong>Before posting:</strong> Confirm the approved title and level, eligible hiring locations and work arrangement, and any required pay, bonus, equity, or benefits disclosures. Use the current Coinbase posting language for equal opportunity, accommodations, candidate privacy, and any applicable AI-in-hiring notice. The generative AI qualification above describes how someone would do the job; it does not replace a candidate-facing hiring disclosure.</p><p>#P79345</p><p><strong>Pay Transparency Notice:</strong><strong><em> </em></strong>Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). </p><p>Annual base salary range (excluding equity and bonus):</p><p>$152,405—$179,300 USD</p><ul>\n<li><strong><em>Application Limit: </em></strong>Candidates may submit a maximum of 3 applications within a 6-month period.</li>\n<li><em><strong>Equal Opportunity Employer: </strong>Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.</em></li>\n<li><em><strong>US Applicants: </strong>View<a href=\"https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf\"> Employee Rights</a>,<a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf\"> Know Your Rights</a>, and<a href=\"https://static-assets.coinbase.com/e-verify.pdf\"> E-Verify</a> Notice of Participation.</em></li>\n<li><em><strong>Accommodations: </strong>If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology?<a href=\"https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn\"> Click here</a> to download a free compatible screen reader and view the<a href=\"http://www.chromevox.com/tutorial/\"><strong> </strong>tutorial</a>.</em></li>\n<li><em><strong>Data Privacy &#x26; Arbitration: </strong>By submitting your application, you agree to our<a href=\"https://www.coinbase.com/legal/applicant_privacy_notice\"> Candidate Privacy Notice</a>. US applicants: By submitting your application, you agree to<a href=\"https://www.coinbase.com/legal/application-arbitration-agreement\"> Arbitration of Disputes</a>.<br></em></li>\n</ul><p><strong>To apply:</strong> https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&#x26;utm_medium=feed&#x26;utm_campaign=remote-devops-sysadmin-jobs</p><p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/security-engineer-infrastructure-coinbase</p>",
       "posted_at": "2026-12-12T18:30:53+00:00",
-      "is_translated": false,
-      "original_language": null
-    },
-    {
-      "id": "47946670-7c7a-4319-896a-0fc0b4d64c3a",
-      "title": "Field Service Technician - Midlands / Lincolnshire / Peterborough",
-      "url": "https://remotejobs.org/remote-jobs/field-service-technician-midlands-lincolnshire-peterborough-diebold-nixdorf",
-      "apply_url": "https://remotejobs.org/remote-jobs/field-service-technician-midlands-lincolnshire-peterborough-diebold-nixdorf",
-      "company": {
-        "name": "Diebold Nixdorf",
-        "logo_url": "https://assets.remotejobs.org/company-logos/scraped/55c4ec7cf45d0b65de01d19f12d93235439025327afa87dcc7ebbac713fcbafd.webp",
-        "website": null,
-        "url": "https://remotejobs.org/companies/diebold-nixdorf"
-      },
-      "category": {
-        "name": "DevOps",
-        "slug": "devops"
-      },
-      "location": "United Kingdom",
-      "location_normalization": {
-        "raw": "United Kingdom",
-        "input": {},
-        "scope": "restricted",
-        "status": "known",
-        "regions": [],
-        "version": "job-location/1",
-        "timezones": [],
-        "unresolved": [],
-        "work_arrangement": "unknown",
-        "allowed_countries": [
-          "GB"
-        ],
-        "reference_version": "iso-3166@4.4.0",
-        "excluded_countries": [],
-        "allowed_subdivisions": [],
-        "excluded_subdivisions": []
-      },
-      "applicant_location_requirements": null,
-      "search_facts": {
-        "status": "unknown",
-        "version": "job-search-enrichment/1|description-presentation/1|description-sanitizer/1",
-        "seniority": null,
-        "role_family": null,
-        "required_skills": [],
-        "mentioned_skills": [],
-        "preferred_skills": [],
-        "experience_requirements": []
-      },
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_source_text": null,
-      "salary_currency": null,
-      "salary_period": "year",
-      "type": "Full-time",
-      "employment_types": [
-        "FULL_TIME"
-      ],
-      "employer_job_id": null,
-      "direct_apply": null,
-      "description": "<p>Expect more. Connect more. Be more at Diebold Nixdorf. Our teams automate, digitize, and transform the way more than 75 million people around the globe bank and shop in this hyper-connected, consumer-centric world. Join us in connecting people to commerce in this vital, rewarding role.</p>\n<p>This is a fully remote job, and it is based in <strong>Midlands / Lincolnshire / Peterborough area.</strong></p>\n<p>We are looking for a motivated Field Technician to join our technical team. This is an excellent opportunity for someone starting their career who has a genuine interest in technology, IT, and gaming, but does not require previous industry experience.</p>\n<p>You will receive full training for the role and ongoing support from a dedicated mentor engineer, helping you build hands-on technical skills and confidence in the field.</p>\n<p>Apply directly on <a href=\"https://remotejobs.org\">RemoteJobs.org</a>: https://remotejobs.org/remote-jobs/field-service-technician-midlands-lincolnshire-peterborough-diebold-nixdorf</p>",
-      "posted_at": "2026-12-12T12:49:41+00:00",
       "is_translated": false,
       "original_language": null
     },
