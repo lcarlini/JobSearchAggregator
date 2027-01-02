@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T05:01:28.486Z",
-  "count": 598,
+  "generatedAt": "2027-01-02T13:09:20.118Z",
+  "count": 581,
   "jobs": [
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -33,18 +33,168 @@
       "category": "programming"
     },
     {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "weworkremotely",
-      "title": "FULL TIME: Software Engineer Position - React and Rest",
-      "company": "Yooli",
-      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare.&nbsp; This critical role involves developing, integrating, and optimising our backend and database systems.&nbsp; You will work closely with our Chief Engineer and CTO to build and refine our software solutions, ensuring they remain at the cutting edge of innovation. &nbsp; Your Role: Develop and maintain robust backend services using NestJS and Node.js , ensuring top-tier performance and security. Design and manage efficient REST API endpoints to optimise interactions with our SQL database. Collaborate with cross-functional teams to define, design, and deploy new features, focusing on backe",
+      "title": "Langfuse - Product Designer",
+      "company": "ClickHouse",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Germany Why Design at Langfuse Your work will shape how engineers build with AI. Langfuse is often the primary interface engineers use to debug, evaluate, and improve their LLM applications. The designs you ship will be used for hours each day by thousands of developers and non-developers. They'll tell you about it in GitHub issues, on X, and in our community Slack channels. Everything we build is open source (MIT-licensed) and immediately visible. The design challenges here are genuinely hard. You're designing for technical users and business users alike who care about information density, speed, and precision. Traces contain dozens of nested LLM calls with massive prompts and completions. Users need to set up evaluators, manage prompt versions, configure integrations, and b",
+      "location": "Europe Only",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 10:20:23 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+      "company": "ClickHouse",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: New York About the team The Connectors team is the bridge between ClickHouse and the broader data ecosystem. We build and maintain the integrations that make ClickHouse accessible to millions of developers, data practitioners and AI agents worldwide: data visualization plugins (Tableau, Power BI, Superset, Metabase), connectors for data frameworks (Apache Spark, Flink, Kafka Connect, Beam, Fivetran), transformation and orchestration tooling (dbt, Airflow, Dagster), and AI tooling. Our work directly shapes how companies process massive datasets: real-time analytics platforms ingesting millions of events per second, observability systems monitoring global infrastructure, and the data warehouses and AI-powered applications redefining how teams work with data. We collaborate clos",
+      "location": "USA Only",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 10:00:05 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Sr. Software Engineer - Control Plane Platform",
+      "company": "ClickHouse",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability. About the role We’re looking for a platform software engineer that will work on developing the shared services and core of the platform. This is a high-impact, technical role at the center of our Cloud product, combining t",
+      "location": "USA Only",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 09:40:04 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Lead IT Systems Engineer - REMOTE",
+      "company": "Reflect Health",
+      "url": "https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Cincinnati, Ohio, United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b6ae5f81-e403-49c5-8081-34d3dad5e298 Reflect Health is the evolution of S&S Health, a trusted independent third-party administrator founded in 1994 to meet the growing need for access, simplified connectivity, and benefits administration. Headquartered in Mason, OH, we have built a reputation based on innovation, service excellence, and a deep understanding of how to drive better outcomes at lower cost. Over the years, we grew into a national presence serving employers, TPAs, health systems, and benefit consultants across all 50 states. We developed proprietary claims technology, expanded our offerings to include level-funded and fully funded programs, and del",
+      "location": "USA Only",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 09:00:08 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Principal Cyber Security Engineer",
+      "company": "MANTECH",
+      "url": "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Chantilly, Virginia, United States URL: https://www.MANTECH.com Description & Requirements Unlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security, providing advanced solutions to government intelligence agencies. Since 1968, we’ve been solving the toughest challenges with groundbreaking tech. Explore thrilling projects in Digital Transformation, Cybersecurity, IT, Data Analytics and Software Development. Elevate your career and make a difference. Your adventure begins now—unleash your potential with MANTECH! MANTECH seeks a motivated, career and customer-oriented Principal Cyber Security Engineer to join our team in Chantilly, VA . The Principal Cyber Security Engineer will leverage their strong technical background and know",
+      "location": "USA Only",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 08:40:06 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Enterprise Tier 2 Service Ops & Data Analyst",
+      "company": "Shadow Objects",
+      "url": "https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=933e9bf8-7451-4e68-ab70-c2e8647fcda5 Enterprise Tier 2 Service Operations & Data Analyst –&nbsp; Multiple Experience Levels Junior, Journeyman, and Senior Employment Type: Full Time Work Location: Remote Clearance Requirement: Active DoD SECRET Clearance Customer: Department of the Navy Salary Range: &nbsp;Junior: $50,000–$90,000 annually &nbsp;Journeyman: $90,000–$140,000 annually &nbsp;Senior: $140,000–$190,000 annually Travel: Occasional travel may be required Placement within each salary range is based on job-related experience, skills, and functional or technical specialization. Position Summary ShadowObjects LLC is seeking Enterprise Tier 2 Service Operations & Data Analysts at the Jun",
+      "location": "USA Only",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 08:20:08 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: Marketplace Data Science enables Airbnb to find the right offerings for every guest . We identify listings to acquire, we personalize their outreach and guidance. We find great listings for every budget, accelerate growth, and evolve good listings into more productive and high-quality ones.&nbsp; You will join the Marketplace Data Science organization, which powers products and d",
       "location": "Anywhere in the World",
       "tags": [
         "Full-Stack Programming",
         "programming"
       ],
-      "postedAt": "Wed, 05 Aug 2026 05:52:46 +0000",
+      "postedAt": "Fri, 04 Dec 2026 06:02:53 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Lead HRBP Sales and Marketing",
+      "company": "Wrike",
+      "url": "https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: US - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. &nbsp; Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you. &nbsp; Our vision:&nbsp; A world where everyone is free to focus on their most purposeful wor",
+      "location": "Anywhere in the World",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 06:02:31 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Senior Analytics Engineer - Marketing",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1989, Tim Berners-Lee wrote a proposal for CERN. CERN lost knowledge when people left because its information was in many systems that did not connect. His solution was simple: link documents so that all people can find them and use them. That proposal became the World Wide Web. Mercury has a similar challenge with data. Teams, models, and AI agents need data that they can find, understand, and trust. We are building an AI-native data platform that enables Mercury to have reliable analytics, accelerate product development, and enable the next generation of AI-powered products and internal tools. We are hiring a Senior Analytics Engineer to help us accelerate growth marketing. You’ll joi",
+      "location": "Anywhere in the World",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 06:02:22 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-art-director-stories?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Art Director - Stories",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-art-director-stories?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1954, Eero Saarinen designed a bank with glass walls, no offices, and a completely open floor plan in Columbus, Indiana. It was surrounded by trees; the furniture was made by Herman Miller; the lobby flooring was thick, rustic brick. It was built with transparency and community at its core. Since then, a lot of things have happened. Saarinen’s branch is now a conference center, people increasingly live on the internet, and it’s hard to think of a single financial institution that holds design thinking as truly core to their company. Mercury is on a mission to defy those expectations. We’re a financial technology company that helps startups spend less time banking* and more time building",
+      "location": "Anywhere in the World",
+      "tags": [
+        "Full-Stack Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 06:02:07 +0000",
+      "category": "programming"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ad-formats-foundation?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "weworkremotely",
+      "title": "Engineering Manager, Ad Formats Foundation",
+      "company": "Reddit",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ad-formats-foundation?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Reddit has a strong following of users who come to Reddit to find content and have deep discussions around their interests. Reddit offers unique and high engagement conversations, we’re the home of communities on the internet. Our communities achieve fun, exciting, and quirky things when they band together.",
+      "location": "Anywhere in the World",
+      "tags": [
+        "Back-End Programming",
+        "programming"
+      ],
+      "postedAt": "Fri, 04 Dec 2026 06:01:32 +0000",
       "category": "programming"
     },
     {
@@ -225,141 +375,6 @@
         "programming"
       ],
       "postedAt": "Thu, 03 Dec 2026 13:40:44 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Senior Credit Manager, US Card",
-      "company": "Tilt",
-      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity: Senior Credit Manager, US Card Tilt is looking for a Senior Credit Manager to join our Card Customer Management team, focused on Line Management. Our existing line increase programs are healthy, but there's significant untapped opportunity beyond them: recovering spend, unlocking underutilized usage, and buildi",
-      "location": "USA Only",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 13:00:26 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Solution Engineer",
-      "company": "Snowflake",
-      "url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: AR-Argentina-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. We are looking for a Solution Engineer who is accustomed to ",
-      "location": "Latin America Only",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 12:40:25 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Lead Forward Deployed Engineer",
-      "company": "Bounteous",
-      "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Frisco, TX Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. The&nbsp;Lead&nbsp;Forward&nbsp;Deployed&nbsp;Engineer&nbsp;(FDE)&nbsp;is&nbsp;the&nbsp;senior&nbsp;technical&nbsp;anchor&nbsp;for&nbsp;Bounteous&nbsp;client&nbsp;engagements&nbsp;built&nbsp;on&nbsp;Claude.&nbsp;Yo",
-      "location": "USA Only",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 10:20:08 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Vice President of Engineering",
-      "company": "Revelation Pharma",
-      "url": "https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2 Overview The VP of Engineering is the first leadership hire on the Evergreen Telehealth engineering team and serves as the CTO's operational counterpart. This person owns engineering execution across all workstreams — managing the vendor partnerships, onboarding and leading internal hires, and establishing the engineering culture, processes, and cadences that will carry the company from beta through scale. They must be equally comfortable reviewing a FHIR resource model, running a sprint retro with an offshore team, and presenting a technical roadmap to the board. Job Activities and Responsibilities : The responsibilitie",
-      "location": "USA Only",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 09:00:11 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Full-Stack Software Engineer, Signals",
-      "company": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Join Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers set up conversion tracking, verify that events are arriving, and troubleshoot issues. You’ll own features across the UI, APIs, data aggregation, and backend services and focus on helping advertisers un",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:03:55 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Integration Engineer (Chicago)",
-      "company": "Stripe",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Chicago, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team Stripe’s Professional Services team works with our most strategic users. You will work on the highest visibility projects to provide technical expertise to our customers to help accelerate their knowledge, solution design and integr",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:03:06 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Senior Database Reliability Engineer",
-      "company": "Sezzle",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re e",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:02:48 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Senior Software Engineer",
-      "company": "Doximity",
-      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role.&nbsp; At Doximity, we’re revolutionizing how doctors connect, collaborate and care for patients. As the largest medical network in the U.S., we’re empowering over a million healthcare professionals with tools that boost their knowledge and productivity. We help our members focus on what matters most: delivering excellent patient care. Doximity Dialer helps healthcare professionals connect with patients through voice, video, and text. We’re looking for a pragmatic senior full-stack Software Engineer to help build and maintain it as part of our fully remote team. About You You have a solid foundation",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:02:28 +0000",
-      "category": "programming"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-engineering-manager-payroll?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Engineering Manager - Payroll",
-      "company": "Mercury",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-engineering-manager-payroll?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Payday is the one day every employee notices whether a system works. When it goes right, nobody thinks about it. When it goes wrong, it’s personal. Mercury’s Payroll, HRIS, and Benefits team is building the tools startups use to pay, manage, and take care of their people, right alongside the banking* they already run on Mercury. It’s one of Mercury’s newest and most strategic product lines, and we’re working to grow it from $5M ARR to $1B+. The team is still early and growing rapidly, so you’ll help shape its culture, technical foundation, and hiring. Payroll started as Central, a YC-backed startup that’s now part of Mercury, and you’ll work directly with Central’s founders. The team has a",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "programming"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:01:24 +0000",
       "category": "programming"
     },
     {
@@ -2220,21 +2235,6 @@
         "devops"
       ],
       "postedAt": "Thu, 03 Dec 2026 18:31:18 +0000",
-      "category": "devops"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "weworkremotely",
-      "title": "Senior Enterprise Security Engineer",
-      "company": "Upstart",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world",
-      "location": "Anywhere in the World",
-      "tags": [
-        "DevOps and Sysadmin",
-        "devops"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:04:56 +0000",
       "category": "devops"
     },
     {
@@ -4338,66 +4338,6 @@
       "category": "product"
     },
     {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/veeva-systems-hcp-access-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "weworkremotely",
-      "title": "HCP Access - Product Manager",
-      "company": "Veeva Systems",
-      "url": "https://weworkremotely.com/remote-jobs/veeva-systems-hcp-access-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "description": "Headquarters: Canada - Toronto Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. &nbsp; At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a&nbsp; public benefit corporation &nbsp;(PBC), legally bound to balancing the interests of customers, employees, society, and investors. &nbsp; As a&nbsp; Work Anywhere &nbsp;company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environmen",
-      "location": "Canada Only",
-      "tags": [
-        "Product",
-        "product"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 11:00:11 +0000",
-      "category": "product"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "weworkremotely",
-      "title": "IT Product Manager",
-      "company": "Affirm",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "description": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About IT The IT team enables Affirmers to work securely and efficiently. We manage internal devices, networks, and systems, ensuring employees can collaborate and perform at their best. Our team supports onboarding, troubleshooting, and scaling technology across locations. We focus on usability, reliability, and security to maintain a productive work environment. The IT team ensures that Affirmers have the tools and support they need—wherever they work. About the role As an IT Product Manager, you'll help Affirmers embrace new ways of working and get more value from the technology they use ",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Product",
-        "product"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:04:45 +0000",
-      "category": "product"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-it-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "weworkremotely",
-      "title": "IT Product Manager",
-      "company": "Affirm",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "description": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About IT The IT team enables Affirmers to work securely and efficiently. We manage internal devices, networks, and systems, ensuring employees can collaborate and perform at their best. Our team supports onboarding, troubleshooting, and scaling technology across locations. We focus on usability, reliability, and security to maintain a productive work environment. The IT team ensures that Affirmers have the tools and support they need—wherever they work. About the role As an IT Product Manager, you'll help Affirmers embrace new ways of working and get more value from the technology they ",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Product",
-        "product"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:04:40 +0000",
-      "category": "product"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "weworkremotely",
-      "title": "Sr. Product Manager, Ads Quality Delivery",
-      "company": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "description": "Headquarters: Palo Alto, CA, US; Seattle, WA, US; Remote, CA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp; flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excite",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Product",
-        "product"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:02:37 +0000",
-      "category": "product"
-    },
-    {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "weworkremotely",
       "title": "Senior Shopify Developer (Remote + Flexible)",
@@ -4470,6 +4410,21 @@
         "full-stack"
       ],
       "postedAt": "Mon, 16 Nov 2026 15:09:29 +0000",
+      "category": "full-stack"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "title": "FULL TIME: Software Engineer Position - React and Rest",
+      "company": "Yooli",
+      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare.&nbsp; This critical role involves developing, integrating, and optimising our backend and database systems.&nbsp; You will work closely with our Chief Engineer and CTO to build and refine our software solutions, ensuring they remain at the cutting edge of innovation. &nbsp; Your Role: Develop and maintain robust backend services using NestJS and Node.js , ensuring top-tier performance and security. Design and manage efficient REST API endpoints to optimise interactions with our SQL database. Collaborate with cross-functional teams to define, design, and deploy new features, focusing on backe",
+      "location": "Anywhere in the World",
+      "tags": [
+        "Full-Stack Programming",
+        "full-stack"
+      ],
+      "postedAt": "Wed, 05 Aug 2026 05:52:46 +0000",
       "category": "full-stack"
     },
     {
@@ -6813,153 +6768,18 @@
       "category": "full-stack"
     },
     {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "weworkremotely",
-      "title": "Langfuse - Product Designer",
-      "company": "ClickHouse",
-      "url": "https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Germany Why Design at Langfuse Your work will shape how engineers build with AI. Langfuse is often the primary interface engineers use to debug, evaluate, and improve their LLM applications. The designs you ship will be used for hours each day by thousands of developers and non-developers. They'll tell you about it in GitHub issues, on X, and in our community Slack channels. Everything we build is open source (MIT-licensed) and immediately visible. The design challenges here are genuinely hard. You're designing for technical users and business users alike who care about information density, speed, and precision. Traces contain dozens of nested LLM calls with massive prompts and completions. Users need to set up evaluators, manage prompt versions, configure integrations, and b",
-      "location": "Europe Only",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 10:20:23 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
-      "company": "ClickHouse",
-      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: New York About the team The Connectors team is the bridge between ClickHouse and the broader data ecosystem. We build and maintain the integrations that make ClickHouse accessible to millions of developers, data practitioners and AI agents worldwide: data visualization plugins (Tableau, Power BI, Superset, Metabase), connectors for data frameworks (Apache Spark, Flink, Kafka Connect, Beam, Fivetran), transformation and orchestration tooling (dbt, Airflow, Dagster), and AI tooling. Our work directly shapes how companies process massive datasets: real-time analytics platforms ingesting millions of events per second, observability systems monitoring global infrastructure, and the data warehouses and AI-powered applications redefining how teams work with data. We collaborate clos",
+      "title": "Senior Credit Manager, US Card",
+      "company": "Tilt",
+      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity: Senior Credit Manager, US Card Tilt is looking for a Senior Credit Manager to join our Card Customer Management team, focused on Line Management. Our existing line increase programs are healthy, but there's significant untapped opportunity beyond them: recovering spend, unlocking underutilized usage, and buildi",
       "location": "USA Only",
       "tags": [
         "Full-Stack Programming",
         "full-stack"
       ],
-      "postedAt": "Fri, 04 Dec 2026 10:00:05 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Sr. Software Engineer - Control Plane Platform",
-      "company": "ClickHouse",
-      "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability. About the role We’re looking for a platform software engineer that will work on developing the shared services and core of the platform. This is a high-impact, technical role at the center of our Cloud product, combining t",
-      "location": "USA Only",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 09:40:04 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Lead IT Systems Engineer - REMOTE",
-      "company": "Reflect Health",
-      "url": "https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Cincinnati, Ohio, United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b6ae5f81-e403-49c5-8081-34d3dad5e298 Reflect Health is the evolution of S&S Health, a trusted independent third-party administrator founded in 1994 to meet the growing need for access, simplified connectivity, and benefits administration. Headquartered in Mason, OH, we have built a reputation based on innovation, service excellence, and a deep understanding of how to drive better outcomes at lower cost. Over the years, we grew into a national presence serving employers, TPAs, health systems, and benefit consultants across all 50 states. We developed proprietary claims technology, expanded our offerings to include level-funded and fully funded programs, and del",
-      "location": "USA Only",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 09:00:08 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Principal Cyber Security Engineer",
-      "company": "MANTECH",
-      "url": "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Chantilly, Virginia, United States URL: https://www.MANTECH.com Description & Requirements Unlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security, providing advanced solutions to government intelligence agencies. Since 1968, we’ve been solving the toughest challenges with groundbreaking tech. Explore thrilling projects in Digital Transformation, Cybersecurity, IT, Data Analytics and Software Development. Elevate your career and make a difference. Your adventure begins now—unleash your potential with MANTECH! MANTECH seeks a motivated, career and customer-oriented Principal Cyber Security Engineer to join our team in Chantilly, VA . The Principal Cyber Security Engineer will leverage their strong technical background and know",
-      "location": "USA Only",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 08:40:06 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Enterprise Tier 2 Service Ops & Data Analyst",
-      "company": "Shadow Objects",
-      "url": "https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=933e9bf8-7451-4e68-ab70-c2e8647fcda5 Enterprise Tier 2 Service Operations & Data Analyst –&nbsp; Multiple Experience Levels Junior, Journeyman, and Senior Employment Type: Full Time Work Location: Remote Clearance Requirement: Active DoD SECRET Clearance Customer: Department of the Navy Salary Range: &nbsp;Junior: $50,000–$90,000 annually &nbsp;Journeyman: $90,000–$140,000 annually &nbsp;Senior: $140,000–$190,000 annually Travel: Occasional travel may be required Placement within each salary range is based on job-related experience, skills, and functional or technical specialization. Position Summary ShadowObjects LLC is seeking Enterprise Tier 2 Service Operations & Data Analysts at the Jun",
-      "location": "USA Only",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 08:20:08 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
-      "company": "Airbnb",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: Marketplace Data Science enables Airbnb to find the right offerings for every guest . We identify listings to acquire, we personalize their outreach and guidance. We find great listings for every budget, accelerate growth, and evolve good listings into more productive and high-quality ones.&nbsp; You will join the Marketplace Data Science organization, which powers products and d",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 06:02:53 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Lead HRBP Sales and Marketing",
-      "company": "Wrike",
-      "url": "https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: US - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. &nbsp; Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you. &nbsp; Our vision:&nbsp; A world where everyone is free to focus on their most purposeful wor",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 06:02:31 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Senior Analytics Engineer - Marketing",
-      "company": "Mercury",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1989, Tim Berners-Lee wrote a proposal for CERN. CERN lost knowledge when people left because its information was in many systems that did not connect. His solution was simple: link documents so that all people can find them and use them. That proposal became the World Wide Web. Mercury has a similar challenge with data. Teams, models, and AI agents need data that they can find, understand, and trust. We are building an AI-native data platform that enables Mercury to have reliable analytics, accelerate product development, and enable the next generation of AI-powered products and internal tools. We are hiring a Senior Analytics Engineer to help us accelerate growth marketing. You’ll joi",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 06:02:22 +0000",
-      "category": "full-stack"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-art-director-stories?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "weworkremotely",
-      "title": "Art Director - Stories",
-      "company": "Mercury",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-art-director-stories?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1954, Eero Saarinen designed a bank with glass walls, no offices, and a completely open floor plan in Columbus, Indiana. It was surrounded by trees; the furniture was made by Herman Miller; the lobby flooring was thick, rustic brick. It was built with transparency and community at its core. Since then, a lot of things have happened. Saarinen’s branch is now a conference center, people increasingly live on the internet, and it’s hard to think of a single financial institution that holds design thinking as truly core to their company. Mercury is on a mission to defy those expectations. We’re a financial technology company that helps startups spend less time banking* and more time building",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Full-Stack Programming",
-        "full-stack"
-      ],
-      "postedAt": "Fri, 04 Dec 2026 06:02:07 +0000",
+      "postedAt": "Thu, 03 Dec 2026 13:00:26 +0000",
       "category": "full-stack"
     },
     {
@@ -8895,81 +8715,6 @@
         "management"
       ],
       "postedAt": "Thu, 03 Dec 2026 18:32:40 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/geospatial-consulting-group-international-geocgi-azure-data-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "Azure Data Manager (Remote)",
-      "company": "Geospatial Consulting Group International (geocgi)",
-      "url": "https://weworkremotely.com/remote-jobs/geospatial-consulting-group-international-geocgi-azure-data-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: Geneva, Geneva, Switzerland URL: http://www.geocgi.com &nbsp; &nbsp; Contract: United Nations International Computing Centre - Contingent Upon UNICC Candidate Acceptance Work Location: Remote - must be in a Western or Northern European Country Reporting Hours: Monday – Friday, Central European Time (CET) Business Hours with potential of On-Call hours requested. Travel: None at this time Application Deadline: Candidacy will not be considered after December 15 th . &nbsp; Geo cgi is seeking an Azure Data Engineer to support the United Nations International Computing Centre (UNICC) Data and AI practice. This role will help the team deliver new Data Strategy and Data Governance projects, collaborating with a multidisciplinary team of data, technology, and professional specialists",
-      "location": "Africa Only",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 10:00:08 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/authenticom-human-resources-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "Human Resources Manager",
-      "company": "Authenticom",
-      "url": "https://weworkremotely.com/remote-jobs/authenticom-human-resources-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=808a276a-83b4-44da-ac6c-8e10b1c26c0b About Authenticom At Authenticom, we're transforming the automotive industry through innovative data connectivity solutions. As a growing, remote-first organization, we believe our people are at the heart of our success. We're building an organization designed to scale, with a focus on innovation, collaboration, accountability, and creating an environment where our people can do their best work. Position Summary We're looking for a Human Resources Manager who is passionate about people, thrives in an evolving environment, and is excited about the opportunity to make a meaningful impact across a growing organization. Reporting to the VP of Hu",
-      "location": "USA Only",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 09:40:07 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "HR Operations Manager & Austria Trade Law Representative",
-      "company": "Justworks",
-      "url": "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: Remote - International Who We Are At Justworks, you’ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our most prized asset - our people. We’re helping businesses get off the ground by enabling them to focus on running their business. We solve HR issues. We’re data-driven and never stop iterating. If you’d like to work in a supportive, entrepreneurial environment, are interested in building something meaningful and having fun while doing it, we’d love to hear from you. We're united by shared goals and shared motivations at Justworks. These are best summed up in our company values, which are reflected in our prod",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:04:16 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clover-health-associate-general-counsel-sec-corporate-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "Associate General Counsel, SEC & Corporate Governance",
-      "company": "Clover Health",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-associate-general-counsel-sec-corporate-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: Remote - USA Clover Health’s legal team is a group of proactive business partners whose mission is to empower the organization to innovate and achieve its goals within a dynamic and fluid regulatory environment. We are committed to supporting continued excellence for our customers while building a sustainable future for the organization. We believe integrity, collaboration, and sustainability ensures Clover Health exceeds its objectives, while upholding the highest standards of legal and ethical responsibility. We are looking for an Associate General Counsel, SEC & Corporate Governance to serve as a senior legal advisor on Clover's public company, securities, disclosure, and corporate governance matters. This role will provide strategic counsel to Executive Leadership, Financ",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:02:27 +0000",
-      "category": "management"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/zscaler-manager-internal-audit-risk-management-investigations?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "source": "weworkremotely",
-      "title": "Manager, Internal Audit, Risk Management & Investigations",
-      "company": "Zscaler",
-      "url": "https://weworkremotely.com/remote-jobs/zscaler-manager-internal-audit-risk-management-investigations?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "description": "Headquarters: Remote - India Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each ",
-      "location": "Anywhere in the World",
-      "tags": [
-        "Management and Finance",
-        "management"
-      ],
-      "postedAt": "Thu, 03 Dec 2026 06:02:00 +0000",
       "category": "management"
     }
   ]
